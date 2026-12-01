@@ -1,6 +1,6 @@
 # 免费 LLM API 一览（自动更新）
 
-生成：2026-11-30　上游数据：未知　有效提供商 34 个，免费模型 317 个
+生成：2026-12-01　上游数据：未知　有效提供商 34 个，免费模型 317 个
 
 | 提供商 | 地区 | 类型 | 免费模型 | 信用卡/验证 | 获取 Key |
 |---|---|---|---|---|---|
@@ -21,8 +21,8 @@
 | Gonka Broker | 🌐 海外 | 永久免费层 | 4 | 无需信用卡 | [获取](zai-org/GLM-5.3-Flash；deepseek-ai/DeepSeek-V4-Flash-0731；MiniMaxAI/MiniMax-M2.7) |
 | Z AI (Zhipu AI) | 🇨🇳 国内 | 永久免费层 | 4 | 无需信用卡 | [获取](GLM-4.7-Flash；GLM-4.6V-Flash；GLM-4.5-Air) |
 | Perch AI | 🌐 海外 | 永久免费层 | 3 | 无需信用卡 | [获取](Crouton Alpha；DeepSeek V4.1 Flash 1017；GLM 5.3 Flash) |
-| Kiro AI | 🌐 海外 | 免费层-S | 3 | 多源确认 | [获取](Kiro AI) |
 | Pollinations | 🌐 海外 | 免费层-S | 3 | 多源确认 | [获取](Pollinations) |
+| Kiro AI | 🌐 海外 | 免费层-S | 3 | 多源确认 | [获取](Kiro AI) |
 | Together AI | 🌐 海外 | 免费层-S | 3 | 多源确认 | [获取](Together AI) |
 | Chutes.ai | 🌐 海外 | 永久免费层 | 2 | 无需信用卡 | [获取](DeepSeek-R1；Llama 3.1 70B) |
 | Grok (xAI) | 🌐 海外 | 永久免费层 | 2 | 需注册 | [获取](Grok-2 Mini；Grok-2) |
@@ -30,17 +30,19 @@
 | Ollama Cloud | 🌐 海外 | 永久免费层 | 2 | 无需信用卡 | [获取](deepseek-v4-pro；minimax-m3) |
 | Cline | 🌐 海外 | 永久免费层 | 2 | 需注册 | [获取](Nemotron 3.5 Lightning；cline-free/nemotron-3.5-super-vl) |
 | DeepSeek | 🇨🇳 国内 | 免费层-S | 2 | 多源确认 | [获取](DeepSeek) |
-| GitHub Models | 🌐 海外 | 免费层-S | 2 | 多源确认 | [获取](GitHub Models) |
-| Hyperbolic | 🌐 海外 | 免费层-S | 2 | 多源确认 | [获取](Hyperbolic) |
 | NLP Cloud | 🌐 海外 | 免费层-S | 2 | 多源确认 | [获取](NLP Cloud) |
-| OpenAI | 🌐 海外 | 免费层-S | 2 | 多源确认 | [获取](OpenAI) |
+| GitHub Models | 🌐 海外 | 免费层-S | 2 | 多源确认 | [获取](GitHub Models) |
 | Upstage | 🌐 海外 | 免费层-S | 2 | 多源确认 | [获取](Upstage) |
-| Fireworks | 🌐 海外 | 免费层-S | 2 | 多源确认 | [获取](Fireworks AI) |
+| OpenAI | 🌐 海外 | 免费层-S | 2 | 多源确认 | [获取](OpenAI) |
 | Anthropic | 🌐 海外 | 免费层-S | 2 | 多源确认 | [获取](Anthropic) |
+| Fireworks | 🌐 海外 | 免费层-S | 2 | 多源确认 | [获取](Fireworks AI) |
+| Hyperbolic | 🌐 海外 | 免费层-S | 2 | 多源确认 | [获取](Hyperbolic) |
 | Modal | 🌐 海外 | 免费层-S | 1 | 多源确认 | [获取](Modal) |
 
 ## 最近变更
 
+- 2026-12-01 **免费模型消失** 15 个：NVIDIA NIM|cosmos-reason2-8b、NVIDIA NIM|cosmos-transfer2_5-2b、NVIDIA NIM|deepseek-v4.1-flash、NVIDIA NIM|diffusiongemma-26b-a4b-it、NVIDIA NIM|gemma-3-12b-it、NVIDIA NIM|gemma-3-4b-it、NVIDIA NIM|gemma-4-
+- 2026-12-01 **新增免费模型** 4 个：NVIDIA NIM|ising-calibration-1.5-31b、NVIDIA NIM|nemotron-3.5-bolt-e4b、NVIDIA NIM|riva-translate-4b-instruct-v2、OpenRouter|toolcall
 - 2026-11-29 **免费模型消失** 3 个：Groq|llama-prompt-guard-2-22m、Groq|llama-prompt-guard-2-86m、Groq|qwen3.8-27b
 - 2026-11-29 **新增免费模型** 5 个：Groq|gpt-oss-120b、Groq|gpt-oss-20b、Groq|gpt-oss-safeguard-20b、NVIDIA NIM|kimi-k3.1-pro、NVIDIA NIM|mistral-large-4-1t-a52b
 - 2026-11-29 **模型数变化** Groq：6 → 9
@@ -54,5 +56,3 @@
 - 2026-11-25 **免费模型消失** 8 个：Google Gemini|gemini-3.7-flash、Google Gemini|gemini-3.8-flash、Groq|llama-prompt-guard-2-22m、Groq|llama-prompt-guard-2-86m、Groq|qwen3.8-27b、Kilo Code|cohere-north-mini-code-free、NVIDIA NIM|kimi-k3.1-pr
 - 2026-11-25 **新增免费模型** 7 个：Google Gemini|gemini-embedding-001、Google Gemini|gemini-embedding-2、Groq|gpt-oss-120b、Groq|gpt-oss-20b、Groq|gpt-oss-safeguard-20b、Kilo Code|xing4.0-29b-a4b、OVHcloud AI Endpoints|olala-v1.0-translate
 - 2026-11-25 **模型数变化** Google Gemini：12 → 14
-- 2026-11-25 **模型数变化** Groq：6 → 9
-- 2026-11-24 **免费模型消失** 3 个：Cloudflare Workers AI|glm-5.3-flash、Mistral AI|labs-devstral-small-2512、Ollama Cloud|nemotron-3-ultra
