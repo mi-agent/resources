@@ -1,14 +1,14 @@
 # 免费 LLM API 一览（自动更新）
 
-生成：2026-12-05　上游数据：未知　有效提供商 34 个，免费模型 320 个
+生成：2026-12-06　上游数据：未知　有效提供商 34 个，免费模型 322 个
 
 | 提供商 | 地区 | 类型 | 免费模型 | 信用卡/验证 | 获取 Key |
 |---|---|---|---|---|---|
-| NVIDIA NIM | 🌐 海外 | 永久免费层 | 82 | 需手机验证 | [获取](poolside/laguna-xs-2.1；nvidia/nemotron-3.5-embed-1b；moonshotai/kimi-k2.6) |
+| NVIDIA NIM | 🌐 海外 | 永久免费层 | 83 | 需手机验证 | [获取](poolside/laguna-xs-2.1；nvidia/nemotron-3.5-embed-1b；moonshotai/kimi-k2.6) |
 | ModelScope | 🇨🇳 国内 | 永久免费层 | 33 | 需注册 | [获取](deepseek-ai/DeepSeek-V4.1-Flash；nex-agi/Nex-N2.5-mini；nex-agi/Nex-N2.5-Pro) |
 | Cloudflare Workers AI | 🌐 海外 | 永久免费层 | 24 | 无需信用卡 | [获取](@cf/thinkingmachines/inkling-2-small；@cf/zai-org/glm-5.3；@cf/deepseek-ai/deepseek-v4.1-flash-1017) |
+| OpenRouter | 🌐 海外 | 可更新额度 | 23 | Free tier + $10 topup → 1K RPD | [获取](NVIDIA: Nemotron 3 Ultra (free)；Crouton Alpha；Baidu: ERNIE-5.5-Flash-Preview (free)) |
 | OpenCode Zen | 🌐 海外 | 永久免费层 | 22 | 需注册 | [获取](Mistral Large 4；DeepSeek V4.1 Flash；space-bunny-free) |
-| OpenRouter | 🌐 海外 | 可更新额度 | 22 | Free tier + $10 topup → 1K RPD | [获取](NVIDIA: Nemotron 3 Ultra (free)；Crouton Alpha；Baidu: ERNIE-5.5-Flash-Preview (free)) |
 | Kilo Code | 🌐 海外 | 永久免费层 | 18 | 无需信用卡 | [获取](dots-studio/dots-3-note-preview:free；recursive/flint-v1.0:free；xingchen-agi/xing4.0-29b-a4b:free) |
 | Google Gemini | 🌐 海外 | 永久免费层 | 14 | 无需信用卡 | [获取](Gemini 4 Hydrogen；Gemini 3.8 Flash；Gemini 3.7 Flash) |
 | LLM7.io | 🌐 海外 | 永久免费层 | 11 | 无需信用卡 | [获取](GLM-5.3-Flash；DeepSeek V4 Pro；DeepSeek-V4-Flash-0731) |
@@ -29,18 +29,20 @@
 | SiliconFlow | 🇨🇳 国内 | 永久免费层 | 2 | 无需信用卡 | [获取](tencent/Hunyuan-MT-7B；XingChenAGI/Xing4.0-29B) |
 | Ollama Cloud | 🌐 海外 | 永久免费层 | 2 | 无需信用卡 | [获取](deepseek-v4-pro；minimax-m3) |
 | Cline | 🌐 海外 | 永久免费层 | 2 | 需注册 | [获取](Nemotron 3.5 Lightning；cline-free/nemotron-3.5-super-vl) |
-| Upstage | 🌐 海外 | 免费层-S | 2 | 多源确认 | [获取](Upstage) |
-| NLP Cloud | 🌐 海外 | 免费层-S | 2 | 多源确认 | [获取](NLP Cloud) |
-| OpenAI | 🌐 海外 | 免费层-S | 2 | 多源确认 | [获取](OpenAI) |
-| Anthropic | 🌐 海外 | 免费层-S | 2 | 多源确认 | [获取](Anthropic) |
-| DeepSeek | 🇨🇳 国内 | 免费层-S | 2 | 多源确认 | [获取](DeepSeek) |
-| Hyperbolic | 🌐 海外 | 免费层-S | 2 | 多源确认 | [获取](Hyperbolic) |
 | GitHub Models | 🌐 海外 | 免费层-S | 2 | 多源确认 | [获取](GitHub Models) |
+| Hyperbolic | 🌐 海外 | 免费层-S | 2 | 多源确认 | [获取](Hyperbolic) |
+| Anthropic | 🌐 海外 | 免费层-S | 2 | 多源确认 | [获取](Anthropic) |
 | Fireworks | 🌐 海外 | 免费层-S | 2 | 多源确认 | [获取](Fireworks AI) |
+| OpenAI | 🌐 海外 | 免费层-S | 2 | 多源确认 | [获取](OpenAI) |
+| NLP Cloud | 🌐 海外 | 免费层-S | 2 | 多源确认 | [获取](NLP Cloud) |
+| Upstage | 🌐 海外 | 免费层-S | 2 | 多源确认 | [获取](Upstage) |
+| DeepSeek | 🇨🇳 国内 | 免费层-S | 2 | 多源确认 | [获取](DeepSeek) |
 | Modal | 🌐 海外 | 免费层-S | 1 | 多源确认 | [获取](Modal) |
 
 ## 最近变更
 
+- 2026-12-06 **模型数变化** NVIDIA NIM：82 → 83
+- 2026-12-06 **模型数变化** OpenRouter：22 → 23
 - 2026-12-05 **免费模型消失** 1 个：OpenRouter|flint-v1.0
 - 2026-12-05 **新增免费模型** 2 个：NVIDIA NIM|nemotron-3.5-embed-1b、OpenRouter|tinsel-alpha
 - 2026-12-05 **模型数变化** OpenRouter：19 → 22
@@ -54,5 +56,3 @@
 - 2026-11-29 **模型数变化** Groq：6 → 9
 - 2026-11-29 **模型数变化** OpenRouter：20 → 19
 - 2026-11-28 **免费模型消失** 1 个：NVIDIA NIM|kimi-k3.1-pro
-- 2026-11-28 **下架提供商** Novita：不再出现在上游列表
-- 2026-11-27 **免费模型消失** 6 个：Google Gemini|gemini-embedding-001、Google Gemini|gemini-embedding-2、Groq|gpt-oss-120b、Groq|gpt-oss-20b、Groq|gpt-oss-safeguard-20b、OpenRouter|ling-3.2-flash
