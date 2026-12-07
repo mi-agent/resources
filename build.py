@@ -105,7 +105,7 @@ UP="https://raw.githubusercontent.com/open-free-llm-api/awesome-freellm-apis/mai
 UA="Mozilla/5.0 (compatible; free-resources-auto/1.0)"
 FAIL_LIMIT=3
 NOW=datetime.datetime.now(datetime.timezone.utc)
-TODAY=NOW.strftime("%Y-%m-%d");STAMP=NOW.strftime("%Y-%m-%d")
+TODAY=os.environ.get("BUILD_TODAY") or NOW.strftime("%Y-%m-%d");STAMP=TODAY
 NOPROBE="--no-probe" in sys.argv
 XLSX="free-resources.xlsx"
 
@@ -281,24 +281,41 @@ def mk(wb,title,banner,sub,headers,widths,rows,tab,links=(),chips=(),status=None
     ws.page_setup.orientation="landscape"
     return ws
 
+OVERRIDE_EVENTS=[]  # 核实层每日整合事件：(类型, 对象, 详情)
+OVERRIDE_META={}
 def apply_overrides(P):
-    """官方核实层（verified_overrides.json）：移除已证伪免费说法、修正字段、补入上游缺失的已核实提供商。"""
+    """官方核实层（verified_overrides.json）：移除已证伪免费说法、修正字段、补入上游缺失的已核实提供商，并按 expires 自动处理到期。"""
+    global OVERRIDE_META
     try:
         ov=json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),"verified_overrides.json"),encoding="utf-8"))
     except Exception:
         return
-    for n in ov.get("remove",{}):
-        P.pop(n,None)
+    OVERRIDE_META=ov.get("_meta",{})
+    for n,reason in ov.get("remove",{}).items():
+        if P.pop(n,None) is not None:
+            OVERRIDE_EVENTS.append(("核实层移除",n,reason))
     for n,fix in ov.get("correct",{}).items():
-        if n in P:
-            for k,v in fix.items():
-                P[n][k]=[tuple(t) for t in v] if k=="top" else v
+        if n not in P: continue
+        fix=dict(fix)
+        top_exp=fix.pop("top_expires",{})
+        tier_after=fix.pop("tier_after_top_expiry",None)
+        for k,v in fix.items():
+            P[n][k]=[tuple(t) for t in v] if k=="top" else v
+        expired=[m for m,d in top_exp.items() if TODAY>d]
+        if expired:
+            P[n]["top"]=[t for t in P[n].get("top",[]) if t[0] not in expired]
+            if tier_after: P[n]["tier"]=tier_after
+            OVERRIDE_EVENTS.append(("核实层到期",n,f"{'、'.join(expired)} 免费期已结束（{top_exp[expired[0]]}），已自动剔除"))
     for p in ov.get("add",[]):
+        exp=p.get("expires")
+        if exp and TODAY>exp:
+            OVERRIDE_EVENTS.append(("核实层到期",p["name"],f"免费活动已于 {exp} 结束，自动移除"))
+            continue
         if p["name"] not in P:
-            q=dict(p); q["top"]=[tuple(t) for t in p.get("top",[])]
+            q={k:v for k,v in p.items() if k!="expires"}; q["top"]=[tuple(t) for t in p.get("top",[])]
             P[p["name"]]=q
     import sys as _s2
-    _s2.stderr.write("overrides applied: total %d providers\n" % len(P))
+    _s2.stderr.write("overrides applied: total %d providers, events %d\n" % (len(P),len(OVERRIDE_EVENTS)))
 
 def main():
     md=fetch(UP);P,M,upd=parse(md)
@@ -334,11 +351,15 @@ def main():
         api.append(row);alive.add(p["name"])
     for r,rs in zip(R,rb):
         st,lo=judge(S["other"],r["name"],rs,log)
+        if r["category"]=="免费Token·限时活动":
+            dm=re.search(r"(\d{4}-\d{2}-\d{2})",r.get("term",""))
+            if dm and TODAY>dm.group(1):
+                dead.append([r["name"],f"限时活动已结束（{dm.group(1)}）",TODAY]);log.append([TODAY,"限时活动结束",r["name"],f"活动截止 {dm.group(1)}，自动下架"]);continue
         if st=="已移除": dead.append([r["name"],"探测连续失败",TODAY]);continue
         other.append([r["category"],r["name"],r["quota"],r["term"],r["fit"],r["url"],r["steps"],st,lo])
     api.sort(key=lambda x:-x[3]);mat.sort(key=lambda x:-x[-2]);dead+=[[n,g["reason"],g["date"]] for n,g in S["gone"].items()]
     other.sort(key=lambda x:list(CAT).index(x[0]) if x[0] in CAT else 99)
-    S["log"]=(log+S["log"])[:300];S["last_run"]=STAMP
+    S["log"]=([[TODAY,t,n,d] for t,n,d in OVERRIDE_EVENTS]+log+S["log"])[:300];S["last_run"]=STAMP
     try: age=(NOW.date()-datetime.date.fromisoformat(upd)).days
     except ValueError: age=0
     if age>7 and not any(l[1]=="上游陈旧" and l[0]==TODAY for l in S["log"]): S["log"].insert(0,[TODAY,"上游陈旧","awesome-freellm-apis",f"README 标注更新日期 {upd}，已超过 7 天"])
@@ -478,6 +499,25 @@ def main():
         w.writerows(r[:13] for r in api)
     L=[f"# 免费 LLM API 一览（自动更新）\n\n生成：{STAMP}　上游数据：{upd}　有效提供商 {len(api)} 个，免费模型 {sum(r[3] for r in api)} 个\n","| 提供商 | 地区 | 类型 | 免费模型 | 信用卡/验证 | 获取 Key |","|---|---|---|---|---|---|"]
     L+=[f"| {r[0]} | {r[1]} | {r[2]} | {r[3]} | {r[4]} | "+(f"[获取]({r[8]})" if r[8] else "-")+" |" for r in api]
+    try:
+        _ov=json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),"verified_overrides.json"),encoding="utf-8"))
+        _soon=[]
+        for p in _ov.get("add",[]):
+            e=p.get("expires")
+            if e and TODAY<=e:
+                _soon.append((e,p["name"],"活动到期自动移除"))
+        for n,fix in _ov.get("correct",{}).items():
+            for m,e in (fix.get("top_expires") or {}).items():
+                if TODAY<=e: _soon.append((e,f"{n} · {m}","免费期结束自动剔除"))
+        _soon.sort()
+        L+=["","## 核实层与到期提醒","",
+            f"官方核实层版本：{_ov.get('_meta',{}).get('date','')}（{_ov.get('_meta',{}).get('source','')}）。每日构建自动应用：移除已证伪 {len(_ov.get('remove',{}))} 家、修正 {len(_ov.get('correct',{}))} 家、补入已核实 {len(_ov.get('add',[]))} 家；到期条目自动下架并记入变更日志。完整报告见 verified/ 文件夹。",""]
+        if _soon:
+            L+=["| 到期日 | 条目 | 处理 |","|---|---|---|"]+[f"| {e} | {n} | {a} |" for e,n,a in _soon]
+        else:
+            L+=["暂无待到期条目。"]
+    except Exception:
+        pass
     L+=["","## 最近变更",""]+[f"- {a} **{b}** {c}：{d}" for a,b,c,d in S["log"][:15]]
     open("README.md","w",encoding="utf-8").write("\n".join(L)+"\n")
     print(f"有效 {len(api)}，下架 {len(dead)}，其他资源 {len(other)}，模型 {len(mods)}，变更 {len(log)}")

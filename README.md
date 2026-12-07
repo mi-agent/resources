@@ -28,15 +28,15 @@
 | 书生·端砚墨点计划(上海AI实验室) | 🇨🇳 国内 | 周/月免费池 | 4 | 注册即领,免绑卡;最多10个Key;Key只显示一次 | [获取](书生-S2；Atria-Dawn-Preview；Agents-A1(0墨点限时免费)) |
 | Runcrate | 🌐 海外 | 周/月免费池 | 4 | GitHub登录免卡(账号≥30天);Google注册需绑卡 | [获取](DeepSeek-V4.1-Flash；GLM-5.3/Flash；Qwen3.8-Flash) |
 | Perch AI | 🌐 海外 | 永久免费层 | 3 | 无需信用卡 | [获取](Crouton Alpha；DeepSeek V4.1 Flash 1017；GLM 5.3 Flash) |
-| Kiro AI | 🌐 海外 | 月免费池 | 3 | 需注册 | [获取](Kiro Free) |
 | Pollinations | 🌐 海外 | 每日免费池 | 3 | 无需信用卡 | [获取](Pollinations) |
+| Kiro AI | 🌐 海外 | 月免费池 | 3 | 需注册 | [获取](Kiro Free) |
 | SEA-LION(AI Singapore) | 🌐 海外 | 每日免费池 | 3 | Google登录领1个Trial Key | [获取](Qwen-SEA-LION-v4.5-27B；Llama-SEA-LION-v3.5-70B；SEA-Guard) |
 | 阿里云百炼 | 🇨🇳 国内 | 一次性额度 | 3 | 实名首次开通,仅华北2(北京) | [获取](Qwen；DeepSeek；Kimi等(逐模型查定价表)) |
 | SiliconFlow | 🇨🇳 国内 | 永久免费层+限时活动 | 2 | 需实名认证 | [获取](XingChenAGI/Xing4.1-Preview；Qwen/Qwen2.5-7B-Instruct；Qwen/Qwen3-8B) |
 | Cline | 🌐 海外 | 客户端限定免费 | 2 | 需注册 | [获取](Nemotron 3.5 Lightning；cline-free/nemotron-3.5-super-vl) |
 | Hyperbolic | 🌐 海外 | 一次性额度 | 2 | 需注册 | [获取](Hyperbolic) |
-| NLP Cloud | 🌐 海外 | 一次性额度 | 2 | 需注册(后付费,须设上限) | [获取](NLP Cloud) |
 | Upstage | 🌐 海外 | 一次性额度 | 2 | 需注册 | [获取](Solar) |
+| NLP Cloud | 🌐 海外 | 一次性额度 | 2 | 需注册(后付费,须设上限) | [获取](NLP Cloud) |
 | 美团 LongCat | 🇨🇳 国内 | 每日免费池 | 2 | 注册建Key | [获取](LongCat-Flash-Lite；LongCat-Flash-Chat) |
 | 商汤 SenseNova Token Plan | 🇨🇳 国内 | 每日免费池 | 2 | 注册建Key(最多20个) | [获取](SenseNova 6.8 Flash Lite；U1 Fast) |
 | 快手 KAT-Coder-Air | 🇨🇳 国内 | 永久免费层 | 2 | 实名开通万擎建推理点 | [获取](KAT-Coder-Air V1；KAT-Coder-Exp-72B) |
@@ -64,20 +64,34 @@
 | Kimi 开放平台新人券 | 🇨🇳 国内 | 一次性额度 | 1 | 大陆手机号+实名认证 | [获取](Kimi K3.1 Pro/K3(适用范围口径冲突)) |
 | Baseten | 🌐 海外 | 一次性额度 | 1 | 注册新工作区 | [获取](目录模型) |
 
+## 核实层与到期提醒
+
+官方核实层版本：2026-12-07（Muse 三轮官方页核实（V1 2026-12-05 / V2 2026-12-05 / V3 2026-12-07））。每日构建自动应用：移除已证伪 11 家、修正 13 家、补入已核实 36 家；到期条目自动下架并记入变更日志。完整报告见 verified/ 文件夹。
+
+| 到期日 | 条目 | 处理 |
+|---|---|---|
+| 2026-12-15 | SiliconFlow · XingChenAGI/Xing4.1-Preview | 免费期结束自动剔除 |
+| 2026-12-15 | 天翼AI星辰 Xing4.1-Preview 10亿券 | 活动到期自动移除 |
+| 2026-12-31 | 七牛云 Conatus Free | 活动到期自动移除 |
+| 2026-12-31 | 国家超算 SCNet MaaS特惠第三期 | 活动到期自动移除 |
+| 2026-12-31 | 移动云 MoMA | 活动到期自动移除 |
+| 2026-12-31 | 腾讯 TokenHub | 活动到期自动移除 |
+| 2026-12-31 | 讯飞 Spark-X2.6 | 活动到期自动移除 |
+
 ## 最近变更
 
+- 2026-12-07 **数据源不可用** OpenRouter：本次未做模型级对比，保留上次快照
+- 2026-12-07 **核实层移除** Mistral AI：官方免费 API 已取消（2026-12-07 官方页复核）
+- 2026-12-07 **核实层移除** Together AI：无免费层/注册金（官方页复核）
+- 2026-12-07 **核实层移除** Chutes.ai：无免费层，调用返回 402（实测）
+- 2026-12-07 **核实层移除** GitHub Models：已于 2026-07-30 退役
+- 2026-12-07 **核实层移除** Ollama Cloud：免费额度已取消
+- 2026-12-07 **核实层移除** Fireworks：无免费层（官方页复核）
+- 2026-12-07 **核实层移除** DeepSeek：官方 API 无公开免费额度
+- 2026-12-07 **核实层移除** Anthropic：无免费 API 层
+- 2026-12-07 **核实层移除** OpenAI：无免费 API 层（数据共享活动已结束）
+- 2026-12-07 **核实层移除** Grok (xAI)：无现行免费 API 层
+- 2026-12-07 **核实层移除** Modal：$30 为计算额度，非 LLM API 免费池
+- 2026-12-07 **限时活动结束** 天翼AI星辰 Xing4.1-Preview 10亿券｜Xing4.1-Preview：活动截止 2026-11-27，自动下架
 - 2026-12-07 **免费模型消失** 13 个：Chutes.ai|deepseek-r1、Chutes.ai|meta-llama-3.1-70b-instruct、Grok (xAI)|grok-2、Grok (xAI)|grok-2-mini、Mistral AI|codestral、Mistral AI|labs-leanstral-1-5-1、Mistral AI|mistral-medium-3-5-128b、Mistral AI|
 - 2026-12-07 **新增免费模型** 3 个：OpenCode Zen|deepseek-v4.1-flash-free、OpenCode Zen|iceman-free、OpenCode Zen|mimo-v2.6-flash-free
-- 2026-12-07 **模型数变化** OpenCode Zen：22 → 18
-- 2026-12-07 **新增提供商** 七牛云 Conatus Free：1 个免费模型，注册+实名认证
-- 2026-12-07 **新增提供商** 美团 LongCat：2 个免费模型，注册建Key
-- 2026-12-07 **新增提供商** 商汤 SenseNova Token Plan：2 个免费模型，注册建Key(最多20个)
-- 2026-12-07 **新增提供商** AMD Radeon Cloud Token Factory：1 个免费模型，注册验证建rc- Key
-- 2026-12-07 **新增提供商** 模力方舟 Moark：1 个免费模型，Gitee登录建免费令牌
-- 2026-12-07 **新增提供商** Inpherio：4 个免费模型，邮箱验证,无需绑卡
-- 2026-12-07 **新增提供商** SEA-LION(AI Singapore)：3 个免费模型，Google登录领1个Trial Key
-- 2026-12-07 **新增提供商** Requesty：4 个免费模型，注册,无需绑卡
-- 2026-12-07 **新增提供商** 讯飞星火 Spark 小模型：4 个免费模型，登录星辰MaaS开通模型/建应用
-- 2026-12-07 **新增提供商** 快手 KAT-Coder-Air：2 个免费模型，实名开通万擎建推理点
-- 2026-12-07 **新增提供商** 白山智算免费模型：2 个免费模型，注册实名
-- 2026-12-07 **新增提供商** StepFun Model Lab 实验模型：2 个免费模型，注册

@@ -2,7 +2,8 @@
  "_meta": {
   "date": "2026-12-07",
   "source": "Muse 三轮官方页核实（V1 2026-12-05 / V2 2026-12-05 / V3 2026-12-07）",
-  "note": "网关目录仅作线索；本文件条目均回厂商官方页核实。remove=官方已证伪的免费说法；correct=修正上游字段；add=上游缺失的已核实提供商。"
+  "note": "网关目录仅作线索；本文件条目均回厂商官方页核实。remove=官方已证伪的免费说法；correct=修正上游字段；add=上游缺失的已核实提供商。",
+  "expiry_rule": "add 条目带 expires 的，到期次日构建自动移除并记入变更日志；correct 的 top_expires 到期后自动剔除该代表模型并切换 tier_after_top_expiry。每日构建自动执行，无需人工。"
  },
  "remove": {
   "Mistral AI": "官方免费 API 已取消（2026-12-07 官方页复核）",
@@ -40,7 +41,11 @@
      "text",
      "¥0"
     ]
-   ]
+   ],
+   "top_expires": {
+    "XingChenAGI/Xing4.1-Preview": "2026-12-15"
+   },
+   "tier_after_top_expiry": "永久免费层"
   },
   "Z AI (Zhipu AI)": {
    "top": [
@@ -178,7 +183,8 @@
      "text",
      "每日1亿Token(单笔充值>100元升10亿/日,不建议为此充值)"
     ]
-   ]
+   ],
+   "expires": "2026-12-31"
   },
   {
    "name": "美团 LongCat",
@@ -472,7 +478,8 @@
      "text",
      "10亿Token资源包券(每账号限领一次,仅主账号)"
     ]
-   ]
+   ],
+   "expires": "2026-12-15"
   },
   {
    "name": "Token Harbor",
@@ -730,7 +737,8 @@
      "text",
      "语言/多模态模型各100万Token"
     ]
-   ]
+   ],
+   "expires": "2026-12-31"
   },
   {
    "name": "移动云 MoMA",
@@ -748,7 +756,8 @@
      "text",
      "2500万Token"
     ]
-   ]
+   ],
+   "expires": "2026-12-31"
   },
   {
    "name": "讯飞 Spark-X2.6",
@@ -766,7 +775,8 @@
      "text",
      "免费领10亿Token额度"
     ]
-   ]
+   ],
+   "expires": "2026-12-31"
   },
   {
    "name": "华为云 MaaS 免费服务",
@@ -868,7 +878,8 @@
      "text",
      "新客1000万Token量包,可开API Key"
     ]
-   ]
+   ],
+   "expires": "2026-12-31"
   },
   {
    "name": "Scaleway Generative APIs",

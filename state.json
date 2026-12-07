@@ -8,10 +8,10 @@
    "models": 83
   },
   "ModelScope": {
-   "fails": 1,
-   "last_ok": "2026-12-06",
+   "fails": 0,
+   "last_ok": "2026-12-07",
    "first_seen": "2026-11-02",
-   "status": "观察中",
+   "status": "有效",
    "models": 33
   },
   "Cloudflare Workers AI": {
@@ -22,24 +22,24 @@
    "models": 24
   },
   "OpenCode Zen": {
-   "fails": 1,
-   "last_ok": "2026-12-06",
+   "fails": 0,
+   "last_ok": "2026-12-07",
    "first_seen": "2026-11-02",
-   "status": "观察中",
+   "status": "有效",
    "models": 18
   },
   "LLM7.io": {
-   "fails": 1,
-   "last_ok": "2026-12-06",
+   "fails": 0,
+   "last_ok": "2026-12-07",
    "first_seen": "2026-11-02",
-   "status": "观察中",
+   "status": "有效",
    "models": 11
   },
   "Kilo Code": {
-   "fails": 1,
-   "last_ok": "2026-12-06",
+   "fails": 0,
+   "last_ok": "2026-12-07",
    "first_seen": "2026-11-02",
-   "status": "观察中",
+   "status": "有效",
    "models": 18
   },
   "Google Gemini": {
@@ -50,45 +50,45 @@
    "models": 14
   },
   "OVHcloud AI Endpoints": {
-   "fails": 1,
-   "last_ok": "2026-12-06",
+   "fails": 0,
+   "last_ok": "2026-12-07",
    "first_seen": "2026-11-02",
-   "status": "观察中",
+   "status": "有效",
    "models": 8
   },
   "Groq": {
-   "fails": 1,
-   "last_ok": "2026-12-06",
+   "fails": 0,
+   "last_ok": "2026-12-07",
    "first_seen": "2026-11-02",
-   "status": "观察中",
+   "status": "有效",
    "models": 9
   },
   "Cohere": {
-   "fails": 1,
-   "last_ok": "2026-12-06",
+   "fails": 0,
+   "last_ok": "2026-12-07",
    "first_seen": "2026-11-02",
-   "status": "观察中",
+   "status": "有效",
    "models": 10
   },
   "Aion Labs": {
-   "fails": 1,
+   "fails": 2,
    "last_ok": "2026-12-06",
    "first_seen": "2026-11-02",
    "status": "观察中",
    "models": 4
   },
   "Z AI (Zhipu AI)": {
-   "fails": 1,
-   "last_ok": "2026-12-06",
+   "fails": 0,
+   "last_ok": "2026-12-07",
    "first_seen": "2026-11-02",
-   "status": "观察中",
+   "status": "有效",
    "models": 4
   },
   "Agnes AI": {
-   "fails": 1,
-   "last_ok": "2026-12-06",
+   "fails": 0,
+   "last_ok": "2026-12-07",
    "first_seen": "2026-11-02",
-   "status": "观察中",
+   "status": "有效",
    "models": 6
   },
   "Cline": {
@@ -99,66 +99,66 @@
    "models": 2
   },
   "SiliconFlow": {
-   "fails": 1,
-   "last_ok": "2026-12-06",
+   "fails": 0,
+   "last_ok": "2026-12-07",
    "first_seen": "2026-11-02",
-   "status": "观察中",
+   "status": "有效",
    "models": 2
   },
   "Glhf.chat": {
-   "fails": 57,
+   "fails": 58,
    "last_ok": null,
    "first_seen": "2026-11-02",
    "status": "已移除",
    "models": 2
   },
   "OpenRouter": {
-   "fails": 1,
-   "last_ok": "2026-12-06",
+   "fails": 0,
+   "last_ok": "2026-12-07",
    "first_seen": "2026-11-02",
-   "status": "观察中",
+   "status": "有效",
    "models": 23
   },
   "NLP Cloud": {
-   "fails": 1,
-   "last_ok": "2026-12-06",
+   "fails": 0,
+   "last_ok": "2026-12-07",
    "first_seen": "2026-11-05",
-   "status": "观察中",
+   "status": "有效",
    "models": 2
   },
   "Upstage": {
-   "fails": 1,
-   "last_ok": "2026-12-06",
+   "fails": 0,
+   "last_ok": "2026-12-07",
    "first_seen": "2026-11-05",
-   "status": "观察中",
+   "status": "有效",
    "models": 2
   },
   "Pollinations": {
-   "fails": 1,
-   "last_ok": "2026-12-06",
+   "fails": 0,
+   "last_ok": "2026-12-07",
    "first_seen": "2026-11-05",
-   "status": "观察中",
+   "status": "有效",
    "models": 3
   },
   "Hyperbolic": {
-   "fails": 1,
-   "last_ok": "2026-12-06",
+   "fails": 0,
+   "last_ok": "2026-12-07",
    "first_seen": "2026-11-05",
-   "status": "观察中",
+   "status": "有效",
    "models": 2
   },
   "Kiro AI": {
-   "fails": 1,
-   "last_ok": "2026-12-06",
+   "fails": 0,
+   "last_ok": "2026-12-07",
    "first_seen": "2026-11-05",
-   "status": "观察中",
+   "status": "有效",
    "models": 3
   },
   "Gonka Broker": {
-   "fails": 1,
-   "last_ok": "2026-12-06",
+   "fails": 0,
+   "last_ok": "2026-12-07",
    "first_seen": "2026-11-07",
-   "status": "观察中",
+   "status": "有效",
    "models": 4
   },
   "Perch AI": {
@@ -169,38 +169,38 @@
    "models": 3
   },
   "七牛云 Conatus Free": {
-   "fails": 1,
-   "last_ok": null,
+   "fails": 0,
+   "last_ok": "2026-12-07",
    "first_seen": "2026-12-07",
-   "status": "观察中",
+   "status": "有效",
    "models": 1
   },
   "美团 LongCat": {
-   "fails": 1,
-   "last_ok": null,
+   "fails": 0,
+   "last_ok": "2026-12-07",
    "first_seen": "2026-12-07",
-   "status": "观察中",
+   "status": "有效",
    "models": 2
   },
   "商汤 SenseNova Token Plan": {
-   "fails": 1,
-   "last_ok": null,
+   "fails": 0,
+   "last_ok": "2026-12-07",
    "first_seen": "2026-12-07",
-   "status": "观察中",
+   "status": "有效",
    "models": 2
   },
   "AMD Radeon Cloud Token Factory": {
-   "fails": 1,
-   "last_ok": null,
+   "fails": 0,
+   "last_ok": "2026-12-07",
    "first_seen": "2026-12-07",
-   "status": "观察中",
+   "status": "有效",
    "models": 1
   },
   "模力方舟 Moark": {
-   "fails": 1,
-   "last_ok": null,
+   "fails": 0,
+   "last_ok": "2026-12-07",
    "first_seen": "2026-12-07",
-   "status": "观察中",
+   "status": "有效",
    "models": 1
   },
   "Inpherio": {
@@ -225,17 +225,17 @@
    "models": 4
   },
   "讯飞星火 Spark 小模型": {
-   "fails": 1,
-   "last_ok": null,
+   "fails": 0,
+   "last_ok": "2026-12-07",
    "first_seen": "2026-12-07",
-   "status": "观察中",
+   "status": "有效",
    "models": 4
   },
   "快手 KAT-Coder-Air": {
-   "fails": 1,
-   "last_ok": null,
+   "fails": 0,
+   "last_ok": "2026-12-07",
    "first_seen": "2026-12-07",
-   "status": "观察中",
+   "status": "有效",
    "models": 2
   },
   "白山智算免费模型": {
@@ -260,42 +260,42 @@
    "models": 1
   },
   "Token Harbor": {
-   "fails": 1,
-   "last_ok": null,
+   "fails": 0,
+   "last_ok": "2026-12-07",
    "first_seen": "2026-12-07",
-   "status": "观察中",
+   "status": "有效",
    "models": 2
   },
   "腾讯 EdgeOne Makers": {
-   "fails": 1,
-   "last_ok": null,
+   "fails": 0,
+   "last_ok": "2026-12-07",
    "first_seen": "2026-12-07",
-   "status": "观察中",
+   "status": "有效",
    "models": 2
   },
   "书生·端砚墨点计划(上海AI实验室)": {
-   "fails": 1,
+   "fails": 2,
    "last_ok": null,
    "first_seen": "2026-12-07",
    "status": "观察中",
    "models": 4
   },
   "Runcrate": {
-   "fails": 1,
+   "fails": 2,
    "last_ok": null,
    "first_seen": "2026-12-07",
    "status": "观察中",
    "models": 4
   },
   "AxForge": {
-   "fails": 1,
+   "fails": 2,
    "last_ok": null,
    "first_seen": "2026-12-07",
    "status": "观察中",
    "models": 2
   },
   "Vercel AI Gateway": {
-   "fails": 1,
+   "fails": 2,
    "last_ok": null,
    "first_seen": "2026-12-07",
    "status": "观察中",
@@ -309,28 +309,28 @@
    "models": 1
   },
   "阿里云百炼": {
-   "fails": 1,
+   "fails": 2,
    "last_ok": null,
    "first_seen": "2026-12-07",
    "status": "观察中",
    "models": 3
   },
   "百度千帆": {
-   "fails": 1,
+   "fails": 2,
    "last_ok": null,
    "first_seen": "2026-12-07",
    "status": "观察中",
    "models": 5
   },
   "腾讯 TokenHub": {
-   "fails": 1,
-   "last_ok": null,
+   "fails": 0,
+   "last_ok": "2026-12-07",
    "first_seen": "2026-12-07",
-   "status": "观察中",
+   "status": "有效",
    "models": 6
   },
   "移动云 MoMA": {
-   "fails": 1,
+   "fails": 2,
    "last_ok": null,
    "first_seen": "2026-12-07",
    "status": "观察中",
@@ -344,80 +344,80 @@
    "models": 1
   },
   "华为云 MaaS 免费服务": {
-   "fails": 1,
+   "fails": 2,
    "last_ok": null,
    "first_seen": "2026-12-07",
    "status": "观察中",
    "models": 5
   },
   "华为云 AgentArts": {
-   "fails": 1,
+   "fails": 2,
    "last_ok": null,
    "first_seen": "2026-12-07",
    "status": "观察中",
    "models": 1
   },
   "网易有道智云体验金": {
-   "fails": 1,
+   "fails": 2,
    "last_ok": null,
    "first_seen": "2026-12-07",
    "status": "观察中",
    "models": 1
   },
   "天翼云息壤": {
-   "fails": 1,
+   "fails": 2,
    "last_ok": null,
    "first_seen": "2026-12-07",
    "status": "观察中",
    "models": 1
   },
   "国家超算 SCNet MaaS特惠第三期": {
-   "fails": 1,
-   "last_ok": null,
+   "fails": 0,
+   "last_ok": "2026-12-07",
    "first_seen": "2026-12-07",
-   "status": "观察中",
+   "status": "有效",
    "models": 1
   },
   "Scaleway Generative APIs": {
-   "fails": 1,
-   "last_ok": null,
+   "fails": 0,
+   "last_ok": "2026-12-07",
    "first_seen": "2026-12-07",
-   "status": "观察中",
+   "status": "有效",
    "models": 1
   },
   "Nebius Builder Program": {
-   "fails": 1,
-   "last_ok": null,
+   "fails": 0,
+   "last_ok": "2026-12-07",
    "first_seen": "2026-12-07",
-   "status": "观察中",
+   "status": "有效",
    "models": 1
   },
   "AI21 Labs(Jamba)": {
-   "fails": 1,
+   "fails": 2,
    "last_ok": null,
    "first_seen": "2026-12-07",
    "status": "观察中",
    "models": 1
   },
   "Novita AI(推荐返利)": {
-   "fails": 1,
-   "last_ok": null,
+   "fails": 0,
+   "last_ok": "2026-12-07",
    "first_seen": "2026-12-07",
-   "status": "观察中",
+   "status": "有效",
    "models": 1
   },
   "Kimi 开放平台新人券": {
-   "fails": 1,
+   "fails": 2,
    "last_ok": null,
    "first_seen": "2026-12-07",
    "status": "观察中",
    "models": 1
   },
   "Baseten": {
-   "fails": 1,
-   "last_ok": null,
+   "fails": 0,
+   "last_ok": "2026-12-07",
    "first_seen": "2026-12-07",
-   "status": "观察中",
+   "status": "有效",
    "models": 1
   }
  },
@@ -447,31 +447,31 @@
    "status": "有效"
   },
   "Render Free Web Service": {
-   "fails": 1,
+   "fails": 2,
    "last_ok": "2026-12-06",
    "first_seen": "2026-11-02",
    "status": "观察中"
   },
   "DigitalPlat FreeDomain": {
-   "fails": 1,
+   "fails": 2,
    "last_ok": "2026-12-06",
    "first_seen": "2026-11-02",
    "status": "观察中"
   },
   "is-a.dev / js.org 子域名": {
-   "fails": 1,
+   "fails": 2,
    "last_ok": "2026-12-06",
    "first_seen": "2026-11-02",
    "status": "观察中"
   },
   "FreeDNS（afraid.org）": {
-   "fails": 1,
+   "fails": 2,
    "last_ok": "2026-12-06",
    "first_seen": "2026-11-02",
    "status": "观察中"
   },
   "eu.org": {
-   "fails": 1,
+   "fails": 2,
    "last_ok": "2026-12-06",
    "first_seen": "2026-11-02",
    "status": "观察中"
@@ -495,19 +495,19 @@
    "status": "有效"
   },
   "VPNGate": {
-   "fails": 1,
+   "fails": 2,
    "last_ok": "2026-12-06",
    "first_seen": "2026-11-02",
    "status": "观察中"
   },
   "Proton VPN Free": {
-   "fails": 1,
+   "fails": 2,
    "last_ok": "2026-12-06",
    "first_seen": "2026-11-02",
    "status": "观察中"
   },
   "Windscribe Free": {
-   "fails": 1,
+   "fails": 2,
    "last_ok": "2026-12-06",
    "first_seen": "2026-11-02",
    "status": "观察中"
@@ -531,25 +531,25 @@
    "status": "有效"
   },
   "Koyeb": {
-   "fails": 1,
+   "fails": 2,
    "last_ok": "2026-12-06",
    "first_seen": "2026-11-02",
    "status": "观察中"
   },
   "Vercel / Netlify": {
-   "fails": 1,
+   "fails": 2,
    "last_ok": "2026-12-06",
    "first_seen": "2026-11-02",
    "status": "观察中"
   },
   "PythonAnywhere 免费账号": {
-   "fails": 1,
+   "fails": 2,
    "last_ok": "2026-12-06",
    "first_seen": "2026-11-02",
    "status": "观察中"
   },
   "国内云新用户试用": {
-   "fails": 1,
+   "fails": 2,
    "last_ok": "2026-12-06",
    "first_seen": "2026-11-02",
    "status": "观察中"
@@ -567,37 +567,37 @@
    "status": "有效"
   },
   "Lightning AI Studios": {
-   "fails": 1,
+   "fails": 2,
    "last_ok": "2026-12-06",
    "first_seen": "2026-11-02",
    "status": "观察中"
   },
   "Modal": {
-   "fails": 1,
+   "fails": 2,
    "last_ok": "2026-12-06",
    "first_seen": "2026-11-02",
    "status": "观察中"
   },
   "魔搭 ModelScope Notebook": {
-   "fails": 1,
-   "last_ok": "2026-12-06",
+   "fails": 0,
+   "last_ok": "2026-12-07",
    "first_seen": "2026-11-02",
-   "status": "观察中"
+   "status": "有效"
   },
   "百度 AI Studio": {
-   "fails": 1,
+   "fails": 2,
    "last_ok": "2026-12-06",
    "first_seen": "2026-11-02",
    "status": "观察中"
   },
   "Supabase Free": {
-   "fails": 1,
+   "fails": 2,
    "last_ok": "2026-12-06",
    "first_seen": "2026-11-02",
    "status": "观察中"
   },
   "Neon Free": {
-   "fails": 1,
+   "fails": 2,
    "last_ok": "2026-12-06",
    "first_seen": "2026-11-02",
    "status": "观察中"
@@ -615,13 +615,13 @@
    "status": "有效"
   },
   "Qdrant Cloud Free": {
-   "fails": 1,
+   "fails": 2,
    "last_ok": "2026-12-06",
    "first_seen": "2026-11-02",
    "status": "观察中"
   },
   "Upstash Redis / Kafka": {
-   "fails": 1,
+   "fails": 2,
    "last_ok": "2026-12-06",
    "first_seen": "2026-11-02",
    "status": "观察中"
@@ -633,13 +633,13 @@
    "status": "有效"
   },
   "Let’s Encrypt / ZeroSSL": {
-   "fails": 1,
+   "fails": 2,
    "last_ok": "2026-12-06",
    "first_seen": "2026-11-02",
    "status": "观察中"
   },
   "托管平台自带子域": {
-   "fails": 1,
+   "fails": 2,
    "last_ok": "2026-12-06",
    "first_seen": "2026-11-02",
    "status": "观察中"
@@ -681,10 +681,10 @@
    "status": "有效"
   },
   "OpenCode": {
-   "fails": 1,
-   "last_ok": "2026-12-06",
+   "fails": 0,
+   "last_ok": "2026-12-07",
    "first_seen": "2026-11-02",
-   "status": "观察中"
+   "status": "有效"
   },
   "Cline / Continue / Aider": {
    "fails": 0,
@@ -693,7 +693,7 @@
    "status": "有效"
   },
   "Ollama / LM Studio": {
-   "fails": 1,
+   "fails": 2,
    "last_ok": "2026-12-06",
    "first_seen": "2026-11-02",
    "status": "观察中"
@@ -705,7 +705,7 @@
    "status": "有效"
   },
   "国内 AI 对话网页": {
-   "fails": 1,
+   "fails": 2,
    "last_ok": "2026-12-06",
    "first_seen": "2026-11-02",
    "status": "观察中"
@@ -735,16 +735,16 @@
    "status": "有效"
   },
   "Kiro AI": {
-   "fails": 1,
+   "fails": 2,
    "last_ok": "2026-12-06",
    "first_seen": "2026-11-05",
    "status": "观察中"
   },
   "OpenCode Free": {
-   "fails": 1,
-   "last_ok": "2026-12-06",
+   "fails": 0,
+   "last_ok": "2026-12-07",
    "first_seen": "2026-11-05",
-   "status": "观察中"
+   "status": "有效"
   },
   "Pollinations (GPT-5 / Claude / Llama)": {
    "fails": 0,
@@ -753,13 +753,13 @@
    "status": "有效"
   },
   "LongCat (LongCat-2.0)": {
-   "fails": 1,
+   "fails": 2,
    "last_ok": "2026-12-06",
    "first_seen": "2026-11-05",
    "status": "观察中"
   },
   "Qoder AI": {
-   "fails": 1,
+   "fails": 2,
    "last_ok": "2026-12-06",
    "first_seen": "2026-11-05",
    "status": "观察中"
@@ -771,7 +771,7 @@
    "status": "有效"
   },
   "七牛云 Conatus Free｜qiniu/conatus-free": {
-   "fails": 1,
+   "fails": 2,
    "last_ok": null,
    "first_seen": "2026-12-07",
    "status": "观察中"
@@ -825,7 +825,7 @@
    "status": "有效"
   },
   "火山方舟协作奖励｜Doubao系列": {
-   "fails": 1,
+   "fails": 2,
    "last_ok": null,
    "first_seen": "2026-12-07",
    "status": "观察中"
@@ -843,13 +843,13 @@
    "status": "有效"
   },
   "Agnes AI(Sapiens AI)｜agnes-3.0-flash": {
-   "fails": 1,
-   "last_ok": null,
+   "fails": 0,
+   "last_ok": "2026-12-07",
    "first_seen": "2026-12-07",
-   "status": "观察中"
+   "status": "有效"
   },
   "OVHcloud AI Endpoints｜gpt-oss-120b/20b": {
-   "fails": 1,
+   "fails": 2,
    "last_ok": null,
    "first_seen": "2026-12-07",
    "status": "观察中"
@@ -873,16 +873,16 @@
    "status": "有效"
   },
   "Aion Labs｜Aion 2.0/3.0/3.5系列(角色扮演向)": {
-   "fails": 1,
-   "last_ok": null,
+   "fails": 0,
+   "last_ok": "2026-12-07",
    "first_seen": "2026-12-07",
-   "status": "观察中"
+   "status": "有效"
   },
   "Kilo Gateway｜:free后缀模型": {
-   "fails": 1,
-   "last_ok": null,
+   "fails": 0,
+   "last_ok": "2026-12-07",
    "first_seen": "2026-12-07",
-   "status": "观察中"
+   "status": "有效"
   },
   "Requesty｜零价模型(Gemma": {
    "fails": 0,
@@ -897,13 +897,13 @@
    "status": "有效"
   },
   "Poe API(Quora)｜Poe平台模型": {
-   "fails": 1,
+   "fails": 2,
    "last_ok": null,
    "first_seen": "2026-12-07",
    "status": "观察中"
   },
   "MonkeyCode(长亭/百智云)｜平台内模型(Pro 100M/天、Ultra 300M/天为付费档)": {
-   "fails": 1,
+   "fails": 2,
    "last_ok": null,
    "first_seen": "2026-12-07",
    "status": "观察中"
@@ -939,10 +939,10 @@
    "status": "有效"
   },
   "腾讯混元 Lite｜Hunyuan Lite": {
-   "fails": 1,
-   "last_ok": null,
+   "fails": 0,
+   "last_ok": "2026-12-07",
    "first_seen": "2026-12-07",
-   "status": "观察中"
+   "status": "有效"
   },
   "StepFun Model Lab 实验模型｜step-5-preview": {
    "fails": 0,
@@ -963,55 +963,55 @@
    "status": "有效"
   },
   "Kimi for Science 科研支持计划｜Kimi API(入选者)": {
-   "fails": 1,
+   "fails": 2,
    "last_ok": null,
    "first_seen": "2026-12-07",
    "status": "观察中"
   },
   "智谱杭州全城 Coding 计划(ZCode)｜GLM(ZCode客户端内)": {
-   "fails": 1,
+   "fails": 2,
    "last_ok": null,
    "first_seen": "2026-12-07",
    "status": "观察中"
   },
   "华为 CodeArts 码道 每日签到｜CodeArts客户端模型": {
-   "fails": 1,
+   "fails": 2,
    "last_ok": null,
    "first_seen": "2026-12-07",
    "status": "观察中"
   },
   "京东云 JoyClaw/JoyMaaS｜JoyClaw模型": {
-   "fails": 1,
+   "fails": 2,
    "last_ok": null,
    "first_seen": "2026-12-07",
    "status": "观察中"
   },
   "Token Harbor｜deepseek-v4.1-flash:free": {
-   "fails": 1,
-   "last_ok": null,
+   "fails": 0,
+   "last_ok": "2026-12-07",
    "first_seen": "2026-12-07",
-   "status": "观察中"
+   "status": "有效"
   },
   "Cohere Trial｜Command系列": {
-   "fails": 1,
-   "last_ok": null,
+   "fails": 0,
+   "last_ok": "2026-12-07",
    "first_seen": "2026-12-07",
-   "status": "观察中"
+   "status": "有效"
   },
   "腾讯 EdgeOne Makers｜Hy3": {
-   "fails": 1,
-   "last_ok": null,
+   "fails": 0,
+   "last_ok": "2026-12-07",
    "first_seen": "2026-12-07",
-   "status": "观察中"
+   "status": "有效"
   },
   "书生·端砚墨点计划(上海AI实验室)｜书生-S2": {
-   "fails": 1,
+   "fails": 2,
    "last_ok": null,
    "first_seen": "2026-12-07",
    "status": "观察中"
   },
   "Runcrate｜DeepSeek-V4.1-Flash": {
-   "fails": 1,
+   "fails": 2,
    "last_ok": null,
    "first_seen": "2026-12-07",
    "status": "观察中"
@@ -1023,13 +1023,13 @@
    "status": "有效"
   },
   "AxForge｜qwen3.8-27b": {
-   "fails": 1,
+   "fails": 2,
    "last_ok": null,
    "first_seen": "2026-12-07",
    "status": "观察中"
   },
   "Vercel AI Gateway｜free-tier模型子集": {
-   "fails": 1,
+   "fails": 2,
    "last_ok": null,
    "first_seen": "2026-12-07",
    "status": "观察中"
@@ -1041,79 +1041,79 @@
    "status": "有效"
   },
   "Coze 扣子(个人免费版)｜扣子平台内模型/工作流": {
-   "fails": 1,
+   "fails": 2,
    "last_ok": null,
    "first_seen": "2026-12-07",
    "status": "观察中"
   },
   "MiniMax Code｜MiniMax Code模型": {
-   "fails": 1,
+   "fails": 2,
    "last_ok": null,
    "first_seen": "2026-12-07",
    "status": "观察中"
   },
   "WorkBuddy｜WorkBuddy模型": {
-   "fails": 1,
+   "fails": 2,
    "last_ok": null,
    "first_seen": "2026-12-07",
    "status": "观察中"
   },
   "TRAE国内版｜TRAE模型": {
-   "fails": 1,
+   "fails": 2,
    "last_ok": null,
    "first_seen": "2026-12-07",
    "status": "观察中"
   },
   "移动云 MobileClaw｜DeepSeek-V4.1 Flash": {
-   "fails": 1,
+   "fails": 2,
    "last_ok": null,
    "first_seen": "2026-12-07",
    "status": "观察中"
   },
   "智谱 ZCode｜GLM-5.3-Flash": {
-   "fails": 1,
+   "fails": 2,
    "last_ok": null,
    "first_seen": "2026-12-07",
    "status": "观察中"
   },
   "商汤小浣熊｜小浣熊模型": {
-   "fails": 1,
+   "fails": 2,
    "last_ok": null,
    "first_seen": "2026-12-07",
    "status": "观察中"
   },
   "京东 JoyCode｜JoyCode模型": {
-   "fails": 1,
+   "fails": 2,
    "last_ok": null,
    "first_seen": "2026-12-07",
    "status": "观察中"
   },
   "OpenCode Zen 免费模型｜Big Pickle": {
-   "fails": 1,
-   "last_ok": null,
+   "fails": 0,
+   "last_ok": "2026-12-07",
    "first_seen": "2026-12-07",
-   "status": "观察中"
+   "status": "有效"
   },
   "阿里云百炼｜Qwen": {
-   "fails": 1,
+   "fails": 2,
    "last_ok": null,
    "first_seen": "2026-12-07",
    "status": "观察中"
   },
   "百度千帆｜ERNIE": {
-   "fails": 1,
+   "fails": 2,
    "last_ok": null,
    "first_seen": "2026-12-07",
    "status": "观察中"
   },
   "腾讯 TokenHub｜Hy3": {
-   "fails": 1,
-   "last_ok": null,
+   "fails": 0,
+   "last_ok": "2026-12-07",
    "first_seen": "2026-12-07",
-   "status": "观察中"
+   "status": "有效"
   },
   "移动云 MoMA｜自营模型(部分除外)": {
-   "fails": 1,
+   "fails": 2,
    "last_ok": null,
    "first_seen": "2026-12-07",
    "status": "观察中"
@@ -1125,76 +1125,76 @@
    "status": "有效"
   },
   "微信小程序云开发成长计划｜CloudBase模型": {
-   "fails": 1,
+   "fails": 2,
    "last_ok": null,
    "first_seen": "2026-12-07",
    "status": "观察中"
   },
   "华为云 MaaS 免费服务｜openPangu-2.0-Pro/Flash": {
-   "fails": 1,
+   "fails": 2,
    "last_ok": null,
    "first_seen": "2026-12-07",
    "status": "观察中"
   },
   "华为云 AgentArts｜预置模型": {
-   "fails": 1,
+   "fails": 2,
    "last_ok": null,
    "first_seen": "2026-12-07",
    "status": "观察中"
   },
   "网易有道智云体验金｜大模型API/有道TokenPlan(适用范围待确认)": {
-   "fails": 1,
+   "fails": 2,
    "last_ok": null,
    "first_seen": "2026-12-07",
    "status": "观察中"
   },
   "UCloud 星图(原UModelVerse)｜GLM-5": {
-   "fails": 1,
+   "fails": 2,
    "last_ok": null,
    "first_seen": "2026-12-07",
    "status": "观察中"
   },
   "天翼云息壤｜息壤模型": {
-   "fails": 1,
+   "fails": 2,
    "last_ok": null,
    "first_seen": "2026-12-07",
    "status": "观察中"
   },
   "国家超算 SCNet MaaS特惠第三期｜GLM-5.3-Flash": {
-   "fails": 1,
-   "last_ok": null,
+   "fails": 0,
+   "last_ok": "2026-12-07",
    "first_seen": "2026-12-07",
-   "status": "观察中"
+   "status": "有效"
   },
   "Scaleway Generative APIs｜目录模型": {
-   "fails": 1,
-   "last_ok": null,
+   "fails": 0,
+   "last_ok": "2026-12-07",
    "first_seen": "2026-12-07",
-   "status": "观察中"
+   "status": "有效"
   },
   "Nebius Builder Program｜Token Factory模型": {
-   "fails": 1,
-   "last_ok": null,
+   "fails": 0,
+   "last_ok": "2026-12-07",
    "first_seen": "2026-12-07",
-   "status": "观察中"
+   "status": "有效"
   },
   "AI21 Labs(Jamba)｜Jamba系列": {
-   "fails": 1,
+   "fails": 2,
    "last_ok": null,
    "first_seen": "2026-12-07",
    "status": "观察中"
   },
   "Hyperbolic Inference｜11个开源模型": {
-   "fails": 1,
+   "fails": 2,
    "last_ok": null,
    "first_seen": "2026-12-07",
    "status": "观察中"
   },
   "Novita AI(推荐返利)｜目录模型": {
-   "fails": 1,
-   "last_ok": null,
+   "fails": 0,
+   "last_ok": "2026-12-07",
    "first_seen": "2026-12-07",
-   "status": "观察中"
+   "status": "有效"
   },
   "Upstage Solar｜solar-pro4": {
    "fails": 0,
@@ -1203,94 +1203,94 @@
    "status": "有效"
   },
   "NLP Cloud｜目录模型": {
-   "fails": 1,
+   "fails": 2,
    "last_ok": null,
    "first_seen": "2026-12-07",
    "status": "观察中"
   },
   "Kimi 开放平台新人券｜Kimi K3.1 Pro/K3(适用范围口径冲突)": {
-   "fails": 1,
+   "fails": 2,
    "last_ok": null,
    "first_seen": "2026-12-07",
    "status": "观察中"
   },
   "百川智能｜Baichuan4-Turbo/Air": {
-   "fails": 1,
-   "last_ok": null,
+   "fails": 0,
+   "last_ok": "2026-12-07",
    "first_seen": "2026-12-07",
-   "status": "观察中"
+   "status": "有效"
   },
   "Baseten｜目录模型": {
-   "fails": 1,
-   "last_ok": null,
+   "fails": 0,
+   "last_ok": "2026-12-07",
    "first_seen": "2026-12-07",
-   "status": "观察中"
+   "status": "有效"
   },
   "Loomy(讯飞)｜Loomy平台模型": {
-   "fails": 1,
+   "fails": 2,
    "last_ok": null,
    "first_seen": "2026-12-07",
    "status": "观察中"
   },
   "豆包工作(字节)｜豆包工作模型": {
-   "fails": 1,
+   "fails": 2,
    "last_ok": null,
    "first_seen": "2026-12-07",
    "status": "观察中"
   },
   "AStudio星火(讯飞)｜星火平台模型": {
-   "fails": 1,
+   "fails": 2,
    "last_ok": null,
    "first_seen": "2026-12-07",
    "status": "观察中"
   },
   "百度DuMate搭子｜DuMate模型": {
-   "fails": 1,
+   "fails": 2,
    "last_ok": null,
    "first_seen": "2026-12-07",
    "status": "观察中"
   },
   "QuWork｜QuWork模型": {
-   "fails": 1,
+   "fails": 2,
    "last_ok": null,
    "first_seen": "2026-12-07",
    "status": "观察中"
   },
   "KukuAI库库AI(百度文库)｜库库AI模型": {
-   "fails": 1,
-   "last_ok": null,
+   "fails": 0,
+   "last_ok": "2026-12-07",
    "first_seen": "2026-12-07",
-   "status": "观察中"
+   "status": "有效"
   },
   "OfficeAce果办(华为云)｜OfficeAce模型": {
-   "fails": 1,
+   "fails": 2,
    "last_ok": null,
    "first_seen": "2026-12-07",
    "status": "观察中"
   },
   "AtomCode(AtomGit)｜CodingPlan模型(含GLM-5.2等)": {
-   "fails": 1,
-   "last_ok": null,
+   "fails": 0,
+   "last_ok": "2026-12-07",
    "first_seen": "2026-12-07",
-   "status": "观察中"
+   "status": "有效"
   },
   "Codar科搭(SpeedAI)｜Codar模型": {
-   "fails": 1,
+   "fails": 2,
    "last_ok": null,
    "first_seen": "2026-12-07",
    "status": "观察中"
   },
   "智谱清言(网页)｜清言模型": {
-   "fails": 1,
+   "fails": 2,
    "last_ok": null,
    "first_seen": "2026-12-07",
    "status": "观察中"
   },
   "Cline Free｜轮换免费模型": {
-   "fails": 1,
-   "last_ok": null,
+   "fails": 0,
+   "last_ok": "2026-12-07",
    "first_seen": "2026-12-07",
-   "status": "观察中"
+   "status": "有效"
   },
   "Kiro Free(AWS)｜Kiro模型": {
    "fails": 0,
@@ -1299,7 +1299,7 @@
    "status": "有效"
   },
   "Tabbit(美团系浏览器)｜Tabbit AI模型": {
-   "fails": 1,
+   "fails": 2,
    "last_ok": null,
    "first_seen": "2026-12-07",
    "status": "观察中"
@@ -1426,6 +1426,84 @@
   }
  },
  "log": [
+  [
+   "2026-12-07",
+   "数据源不可用",
+   "OpenRouter",
+   "本次未做模型级对比，保留上次快照"
+  ],
+  [
+   "2026-12-07",
+   "核实层移除",
+   "Mistral AI",
+   "官方免费 API 已取消（2026-12-07 官方页复核）"
+  ],
+  [
+   "2026-12-07",
+   "核实层移除",
+   "Together AI",
+   "无免费层/注册金（官方页复核）"
+  ],
+  [
+   "2026-12-07",
+   "核实层移除",
+   "Chutes.ai",
+   "无免费层，调用返回 402（实测）"
+  ],
+  [
+   "2026-12-07",
+   "核实层移除",
+   "GitHub Models",
+   "已于 2026-07-30 退役"
+  ],
+  [
+   "2026-12-07",
+   "核实层移除",
+   "Ollama Cloud",
+   "免费额度已取消"
+  ],
+  [
+   "2026-12-07",
+   "核实层移除",
+   "Fireworks",
+   "无免费层（官方页复核）"
+  ],
+  [
+   "2026-12-07",
+   "核实层移除",
+   "DeepSeek",
+   "官方 API 无公开免费额度"
+  ],
+  [
+   "2026-12-07",
+   "核实层移除",
+   "Anthropic",
+   "无免费 API 层"
+  ],
+  [
+   "2026-12-07",
+   "核实层移除",
+   "OpenAI",
+   "无免费 API 层（数据共享活动已结束）"
+  ],
+  [
+   "2026-12-07",
+   "核实层移除",
+   "Grok (xAI)",
+   "无现行免费 API 层"
+  ],
+  [
+   "2026-12-07",
+   "核实层移除",
+   "Modal",
+   "$30 为计算额度，非 LLM API 免费池"
+  ],
+  [
+   "2026-12-07",
+   "限时活动结束",
+   "天翼AI星辰 Xing4.1-Preview 10亿券｜Xing4.1-Preview",
+   "活动截止 2026-11-27，自动下架"
+  ],
   [
    "2026-12-07",
    "免费模型消失",
