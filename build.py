@@ -153,7 +153,7 @@ def parse(md):
         if len(r)<5: continue
         if txt(r[0]): prov=txt(r[0])
         if prov in P: P[prov]["top"].append((txt(r[1]),txt(r[2]),txt(r[3]),txt(r[4])));M.append((prov,txt(r[1]),txt(r[2]),txt(r[3]),txt(r[4])))
-    m=re.search(r"Last updated:\s*(\d{4}-\d{2}-\d{2})",md)
+    m=re.search(r"Last updated:\s*(\d{4}-\d{2}-\d{2})",md) or re.search(r"Catalog data updated:\s*(\d{4}-\d{2}-\d{2})",md) or re.search(r"README generated:\s*(\d{4}-\d{2}-\d{2})",md)
     return P,M,(m.group(1) if m else "未知")
 def probe(url):
     if NOPROBE or not url: return None,"未探测"
@@ -289,7 +289,7 @@ def apply_overrides(P):
     try:
         ov=json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),"verified_overrides.json"),encoding="utf-8"))
     except Exception:
-        return
+        return {}
     OVERRIDE_META=ov.get("_meta",{})
     for n,reason in ov.get("remove",{}).items():
         if P.pop(n,None) is not None:
@@ -316,14 +316,17 @@ def apply_overrides(P):
             P[p["name"]]=q
     import sys as _s2
     _s2.stderr.write("overrides applied: total %d providers, events %d\n" % (len(P),len(OVERRIDE_EVENTS)))
+    return ov.get("remove",{})
 
 def main():
     md=fetch(UP);P,M,upd=parse(md)
     merge_secondary(P)
-    apply_overrides(P)
+    REMOVED=apply_overrides(P)
     if len(P)<10: sys.exit("上游格式可能已变化：解析到的提供商过少，已中止以免覆盖现有数据")
-    recs,srcs=catalog.build(set(P)|set(catalog.EXTRA),M)
+    # 目录层（catalog.EXTRA，如已退役的 GitHub Models）不得把官方核实已移除的提供商加回来
+    recs,srcs=catalog.build(set(P)|{k for k in catalog.EXTRA if k not in REMOVED},M)
     for n,x in catalog.EXTRA.items():
+        if n in REMOVED: continue
         k=sum(1 for r in recs if r["prov"]==n)
         if k: P[n]={"name":n,"tier":x["tier"],"models":k,"card":x["card"],"ctx":"","mod":"text","key":x["key"],"base":x["base"],"top":[]}
     try: S=json.load(open("state.json",encoding="utf-8"))
@@ -335,7 +338,12 @@ def main():
         elif not first and n not in S["api"]: log.append([TODAY,"新增提供商",n,f"{p['models']} 个免费模型，{p['card']}"])
         elif n in S["api"] and S["api"][n].get("models") not in (None,p["models"]): log.append([TODAY,"模型数变化",n,f"{S['api'][n]['models']} → {p['models']}"])
     for n in list(S["api"]):
-        if n not in P: S["gone"][n]={"date":TODAY,"reason":"上游已移除"};log.append([TODAY,"下架提供商",n,"不再出现在上游列表"]);del S["api"][n]
+        if n not in P:
+            if n in REMOVED:
+                S["gone"][n]={"date":TODAY,"reason":f"官方核实移除：{REMOVED[n]}"};log.append([TODAY,"下架提供商",n,f"官方核实移除：{REMOVED[n]}"])
+            else:
+                S["gone"][n]={"date":TODAY,"reason":"上游已移除"};log.append([TODAY,"下架提供商",n,"不再出现在上游列表"])
+            del S["api"][n]
     R=json.load(open("resources.json",encoding="utf-8"))
     jobs=[p["base"] or p["key"] for p in P.values()]+[r["probe"] for r in R]
     with ThreadPoolExecutor(8) as ex: res=list(ex.map(probe,jobs))
@@ -352,9 +360,10 @@ def main():
     for r,rs in zip(R,rb):
         st,lo=judge(S["other"],r["name"],rs,log)
         if r["category"]=="免费Token·限时活动":
-            dm=re.search(r"(\d{4}-\d{2}-\d{2})",r.get("term",""))
-            if dm and TODAY>dm.group(1):
-                dead.append([r["name"],f"限时活动已结束（{dm.group(1)}）",TODAY]);log.append([TODAY,"限时活动结束",r["name"],f"活动截止 {dm.group(1)}，自动下架"]);continue
+            dms=re.findall(r"(\d{4}-\d{2}-\d{2})",r.get("term",""))
+            dm=max(dms) if dms else None
+            if dm and TODAY>dm:
+                dead.append([r["name"],f"限时活动已结束（{dm}）",TODAY]);log.append([TODAY,"限时活动结束",r["name"],f"活动截止 {dm}，自动下架"]);continue
         if st=="已移除": dead.append([r["name"],"探测连续失败",TODAY]);continue
         other.append([r["category"],r["name"],r["quota"],r["term"],r["fit"],r["url"],r["steps"],st,lo])
     api.sort(key=lambda x:-x[3]);mat.sort(key=lambda x:-x[-2]);dead+=[[n,g["reason"],g["date"]] for n,g in S["gone"].items()]
@@ -495,10 +504,10 @@ def main():
         ov.merge_cells(start_row=i,start_column=2,end_row=i,end_column=9);ov.cell(i,2,"• "+t).font=ft(size=9,color="5B6781")
     wb.save(XLSX)
     with open("providers.csv","w",encoding="utf-8-sig",newline="") as f:
-        w=csv.writer(f);w.writerow(["provider","region","tier","free_models","card","max_context","capabilities","base_url","key_url","top_models","rate_limit","status","last_ok"])
-        w.writerows(r[:13] for r in api)
+        w=csv.writer(f);w.writerow(["provider","region","tier","free_models","card","max_context","base_url","key_url","top_models","rate_limit","status"])
+        w.writerows(r[:11] for r in api)
     L=[f"# 免费 LLM API 一览（自动更新）\n\n生成：{STAMP}　上游数据：{upd}　有效提供商 {len(api)} 个，免费模型 {sum(r[3] for r in api)} 个\n","| 提供商 | 地区 | 类型 | 免费模型 | 信用卡/验证 | 获取 Key |","|---|---|---|---|---|---|"]
-    L+=[f"| {r[0]} | {r[1]} | {r[2]} | {r[3]} | {r[4]} | "+(f"[获取]({r[8]})" if r[8] else "-")+" |" for r in api]
+    L+=[f"| {r[0]} | {r[1]} | {r[2]} | {r[3]} | {r[4]} | "+(f"[获取]({r[7]})" if str(r[7]).startswith("http") else (str(r[7]) if r[7] else "-"))+" |" for r in api]
     try:
         _ov=json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),"verified_overrides.json"),encoding="utf-8"))
         _soon=[]
@@ -509,6 +518,19 @@ def main():
         for n,fix in _ov.get("correct",{}).items():
             for m,e in (fix.get("top_expires") or {}).items():
                 if TODAY<=e: _soon.append((e,f"{n} · {m}","免费期结束自动剔除"))
+        try:
+            for r in json.load(open("resources.json",encoding="utf-8")):
+                if r.get("category")!="免费Token·限时活动": continue
+                dms=re.findall(r"(\d{4}-\d{2}-\d{2})",r.get("term",""))
+                if not dms: continue
+                e=max(dms)
+                if TODAY>e: continue
+                nm=r["name"].split("｜")[0]
+                if any(e==x[0] and (nm in x[1] or x[1].split(" · ")[-1] in r["name"] or "Xing4.1-Preview" in r["name"] and "Xing4.1-Preview" in x[1]) for x in _soon): continue
+                act="活动到期自动下架（待客户端复核）" if "待控制台复核" in r.get("steps","") else "活动到期自动下架"
+                _soon.append((e,nm,act))
+        except Exception:
+            pass
         _soon.sort()
         L+=["","## 核实层与到期提醒","",
             f"官方核实层版本：{_ov.get('_meta',{}).get('date','')}（{_ov.get('_meta',{}).get('source','')}）。每日构建自动应用：移除已证伪 {len(_ov.get('remove',{}))} 家、修正 {len(_ov.get('correct',{}))} 家、补入已核实 {len(_ov.get('add',[]))} 家；到期条目自动下架并记入变更日志。完整报告见 verified/ 文件夹。",""]

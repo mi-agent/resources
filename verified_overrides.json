@@ -1,8 +1,8 @@
 {
  "_meta": {
   "date": "2026-12-07",
-  "source": "Muse 三轮官方页核实（V1 2026-12-05 / V2 2026-12-05 / V3 2026-12-07）",
-  "note": "网关目录仅作线索；本文件条目均回厂商官方页核实。remove=官方已证伪的免费说法；correct=修正上游字段；add=上游缺失的已核实提供商。",
+  "source": "三轮官方页核实（V1 2026-12-05 / V2 2026-12-05 / V3 2026-12-07）+ verify.py 每日自动核实",
+  "note": "网关目录仅作线索；本文件条目均回厂商官方页核实。remove=官方已证伪的免费说法；correct=修正上游字段；add=上游缺失的已核实提供商。周核实2026-12-07：LongCat/Perch/Glhf/Upstage移除，百川转已验证补入，讯飞10亿直证，智谱/KAT/TokenHub/AI21字段修正。",
   "expiry_rule": "add 条目带 expires 的，到期次日构建自动移除并记入变更日志；correct 的 top_expires 到期后自动剔除该代表模型并切换 tier_after_top_expiry。每日构建自动执行，无需人工。"
  },
  "remove": {
@@ -16,7 +16,11 @@
   "Anthropic": "无免费 API 层",
   "OpenAI": "无免费 API 层（数据共享活动已结束）",
   "Grok (xAI)": "无现行免费 API 层",
-  "Modal": "$30 为计算额度，非 LLM API 免费池"
+  "Modal": "$30 为计算额度，非 LLM API 免费池",
+  "美团 LongCat": "Flash系列已于2026-05-29退役，平台转预付费按量(LongCat-2.5)，无公开每日免费额度（2026-12-07官方更新日志核实）",
+  "Perch AI": "无公开API(官方定价页明示Direct API access未包含，内部端点非公开API)；Crouton Alpha预览已于2026-11-09结束（2026-12-07官方页核实）",
+  "Glhf.chat": "站点不可达(HTTP 526，本地探测连续失败57次)，免费说法无官方现行页支撑（2026-12-07复核）",
+  "Upstage": "无通用注册金/免费层(官方现行页仅后付费与预付credits，免费仅机构审核计划)；credits用尽自动扣已登记支付方式（2026-12-07官方页核实）"
  },
  "correct": {
   "SiliconFlow": {
@@ -57,6 +61,18 @@
     ],
     [
      "GLM-4.6V-Flash",
+     "free",
+     "text",
+     "免费(视觉)"
+    ],
+    [
+     "GLM-4.1V-Thinking-Flash",
+     "free",
+     "text",
+     "免费(视觉)"
+    ],
+    [
+     "GLM-4-Flash-250414",
      "free",
      "text",
      "免费"
@@ -125,18 +141,6 @@
     ]
    ]
   },
-  "Upstage": {
-   "tier": "一次性额度",
-   "card": "需注册",
-   "top": [
-    [
-     "Solar",
-     "free",
-     "text",
-     "$10(待复核)"
-    ]
-   ]
-  },
   "Cline": {
    "tier": "客户端限定免费",
    "card": "需注册"
@@ -187,30 +191,6 @@
    "expires": "2026-12-31"
   },
   {
-   "name": "美团 LongCat",
-   "tier": "每日免费池",
-   "models": 2,
-   "card": "注册建Key",
-   "ctx": "",
-   "mod": "text",
-   "key": "https://longcat.chat/platform/",
-   "base": "",
-   "top": [
-    [
-     "LongCat-Flash-Lite",
-     "free",
-     "text",
-     "Flash-Lite每日5000万Token;其他模型共享500万/日(多源口径"
-    ],
-    [
-     "LongCat-Flash-Chat",
-     "free",
-     "text",
-     "Flash-Lite每日5000万Token;其他模型共享500万/日(多源口径"
-    ]
-   ]
-  },
-  {
    "name": "商汤 SenseNova Token Plan",
    "tier": "每日免费池",
    "models": 2,
@@ -248,7 +228,7 @@
      "平台选定模型(如DeepSeek-V4-Flash)",
      "free",
      "text",
-     "每日pts上限(具体数官方不公布,看控制台)"
+     "每日pts上限(典型30RPM/Key,具体上限看控制台)"
     ]
    ]
   },
@@ -374,27 +354,27 @@
      "Spark-X2.5-1.7B",
      "free",
      "text",
-     "X2.5-1.7B推理0元(未承诺永久);X2.6-4B等限时免费0元"
+     "X2.6-4B/X2.6-1.7B/X2.5-4B限时免费0元(官方未公布截止);X2.5-1.7B标免费(未承诺永久)"
     ],
     [
      "Spark-X2.6-4B",
      "free",
      "text",
-     "X2.5-1.7B推理0元(未承诺永久);X2.6-4B等限时免费0元"
+     "X2.6-4B/X2.6-1.7B/X2.5-4B限时免费0元(官方未公布截止);X2.5-1.7B标免费(未承诺永久)"
     ],
     [
      "Spark-X2.6-1.7B",
      "free",
      "text",
-     "X2.5-1.7B推理0元(未承诺永久);X2.6-4B等限时免费0元"
+     "X2.6-4B/X2.6-1.7B/X2.5-4B限时免费0元(官方未公布截止);X2.5-1.7B标免费(未承诺永久)"
     ]
    ]
   },
   {
    "name": "快手 KAT-Coder-Air",
-   "tier": "永久免费层",
+   "tier": "一次性额度",
    "models": 2,
-   "card": "实名开通万擎建推理点",
+   "card": "实名开通万擎(资源包手动领取)",
    "ctx": "",
    "mod": "text",
    "key": "https://www.streamlake.com/product/kat-coder",
@@ -404,13 +384,13 @@
      "KAT-Coder-Air V1",
      "free",
      "text",
-     "永久免费API(Pro新客2000万Token口径多源)"
+     "新户阶梯450万Token(激活150万+首调300万,180天有效);Air永久免费待控制台确认"
     ],
     [
      "KAT-Coder-Exp-72B",
      "free",
      "text",
-     "永久免费API(Pro新客2000万Token口径多源)"
+     "新户阶梯450万Token(激活150万+首调300万,180天有效);Air永久免费待控制台确认"
     ]
    ]
   },
@@ -519,13 +499,13 @@
      "Hy3",
      "free",
      "text",
-     "内置模型50万Token/月"
+     "内置模型50万Token/月(12-12配额切换不含模型额度;免费版用尽当周期暂停)"
     ],
     [
      "DeepSeek等内置模型",
      "free",
      "text",
-     "内置模型50万Token/月"
+     "内置模型50万Token/月(12-12配额切换不含模型额度;免费版用尽当周期暂停)"
     ]
    ]
   },
@@ -723,19 +703,19 @@
      "Hy3",
      "free",
      "text",
-     "语言/多模态模型各100万Token"
+     "每模型100万Token(有效期1年,主账号共享;未开后付费则用尽即停)"
     ],
     [
      "DeepSeek",
      "free",
      "text",
-     "语言/多模态模型各100万Token"
+     "每模型100万Token(有效期1年,主账号共享;未开后付费则用尽即停)"
     ],
     [
      "GLM",
      "free",
      "text",
-     "语言/多模态模型各100万Token"
+     "每模型100万Token(有效期1年,主账号共享;未开后付费则用尽即停)"
     ]
    ],
    "expires": "2026-12-31"
@@ -773,7 +753,7 @@
      "Spark-X2.6",
      "free",
      "text",
-     "免费领10亿Token额度"
+     "零门槛领取10亿tokens(官方已证实;收口日未公布,尽早领取)"
     ]
    ],
    "expires": "2026-12-31"
@@ -931,7 +911,7 @@
      "Jamba系列",
      "free",
      "text",
-     "$10试用金,无需绑卡"
+     "$10试用金,3个月有效,无需绑卡(过期后需绑账单信息)"
     ]
    ]
   },
@@ -988,11 +968,34 @@
      "新工作区起始credits约$30(官方不公布金额)"
     ]
    ]
+  },
+  {
+   "name": "百川智能",
+   "tier": "一次性额度",
+   "models": 2,
+   "card": "注册(赠金注册后3个月有效)",
+   "ctx": "",
+   "mod": "text",
+   "key": "https://platform.baichuan-ai.com/prices",
+   "base": "",
+   "top": [
+    [
+     "Baichuan4-Turbo",
+     "free",
+     "text",
+     "新注册赠80元(官方等价Baichuan2-Turbo 1000万Tokens;按4-Turbo价约533万)"
+    ],
+    [
+     "Baichuan4-Air",
+     "free",
+     "text",
+     "新注册赠80元(官方等价Baichuan2-Turbo 1000万Tokens;按4-Turbo价约533万)"
+    ]
+   ]
   }
  ],
  "cn_providers": [
   "七牛云 Conatus Free",
-  "美团 LongCat",
   "商汤 SenseNova Token Plan",
   "模力方舟 Moark",
   "讯飞星火 Spark 小模型",
@@ -1013,6 +1016,7 @@
   "天翼云息壤",
   "国家超算 SCNet MaaS特惠第三期",
   "Novita AI(推荐返利)",
-  "Kimi 开放平台新人券"
+  "Kimi 开放平台新人券",
+  "百川智能"
  ]
 }

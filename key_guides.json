@@ -44,20 +44,10 @@
   "steps": "1 用 Google 账号登录 aistudio.google.com；2 左侧点「Get API key」；3 点「Create API key」，选择或新建 Google Cloud 项目；4 复制 AIza 开头的 Key 填入「🔐 我的密钥」。",
   "note": "无需信用卡；免费层按项目计量，注意配额"
  },
- "Ollama Cloud": {
-  "url": "https://ollama.com/settings/keys",
-  "steps": "1 注册/登录 ollama.com；2 打开 Settings → Keys；3 生成 API Key 并复制；4 填入「🔐 我的密钥」。",
-  "note": "需注册；云模型与本地模型分开计费"
- },
  "OVHcloud AI Endpoints": {
   "url": "https://www.ovhcloud.com/en/public-cloud/ai-endpoints/catalog/",
   "steps": "1 注册 OVHcloud 账号并登录；2 在 Public Cloud → AI Endpoints 目录开通所需模型；3 在账户「API Keys / Tokens」创建带 AI Endpoints 权限的令牌；4 填入「🔐 我的密钥」。",
   "note": "需注册；具体开通路径以 OVHcloud 控制台为准"
- },
- "Mistral AI": {
-  "url": "https://console.mistral.ai/api-keys",
-  "steps": "1 注册/登录 console.mistral.ai（La Plateforme）；2 左侧「API Keys」；3 点「Create new key」并命名；4 复制填入「🔐 我的密钥」。",
-  "note": "无需信用卡；免费层需同意数据用于改进政策，以官网为准"
  },
  "Groq": {
   "url": "https://console.groq.com/keys",
@@ -82,7 +72,7 @@
  "Z AI (Zhipu AI)": {
   "url": "https://open.bigmodel.cn/usercenter/apikeys",
   "steps": "1 注册/登录智谱开放平台 open.bigmodel.cn；2 进入「用户中心 → API Keys」；3 复制或新建 Key；4 填入「🔐 我的密钥」。",
-  "note": "无需信用卡；免费模型以控制台实际可用清单为准"
+  "note": "无需信用卡;免费清单以模型概览为准(GLM-4.7-Flash/4.6V-Flash/4.1V-Thinking-Flash/4-Flash-250414等);GLM-4.5-Flash下线路由中勿用旧ID(2026-12-07周核实)"
  },
  "Cerebras": {
   "url": "https://cloud.cerebras.ai/",
@@ -114,25 +104,10 @@
   "steps": "1 注册/登录 cloud.sambanova.ai；2 打开 APIs / API Keys 页；3 创建并复制 Key；4 填入「🔐 我的密钥」。",
   "note": "需注册；免费层模型清单以控制台为准"
  },
- "xAI": {
-  "url": "https://console.x.ai",
-  "steps": "1 登录 console.x.ai（需 X 账号）；2 在 API Keys 页创建 Key；3 复制填入「🔐 我的密钥」。",
-  "note": "需注册；免费额度通常为限时活动，以官网为准"
- },
- "Chutes.ai": {
-  "url": "https://chutes.ai/",
-  "steps": "1 注册/登录 chutes.ai；2 在账户设置里生成 API Token；3 填入「🔐 我的密钥」。",
-  "note": "需注册；可用模型与额度以平台实时状态为准"
- },
  "AI21 Labs": {
   "url": "https://studio.ai21.com/account/api-key",
   "steps": "1 注册/登录 studio.ai21.com；2 打开 Account → API Key；3 复制或重建 Key；4 填入「🔐 我的密钥」。",
   "note": "需注册；免费额度以账号为准"
- },
- "DeepSeek": {
-  "url": "https://platform.deepseek.com/api_keys",
-  "steps": "1 注册/登录 platform.deepseek.com；2 左侧「API keys」；3 点「创建 API key」；4 复制 sk- 开头的 Key 填入「🔐 我的密钥」。",
-  "note": "需注册；该平台为按量付费，是否有免费额度以官网公告为准"
  },
  "Nscale": {
   "url": "https://console.nscale.com/",
@@ -149,21 +124,6 @@
   "steps": "Cline 是本地编码 Agent，不单独发 Key：在 Cline 的 Provider 设置里选择上游供应商（OpenRouter / Anthropic / Gemini 等）并填入该家的 Key；或在 Magpie 等本地网关里统一配置。",
   "note": "无独立 Key；请复用上表中对应供应商的获取步骤"
  },
- "GitHub Models": {
-  "url": "https://github.com/settings/tokens",
-  "steps": "1 登录 GitHub，打开 Settings → Developer settings → Personal access tokens；2 生成 classic/fine-grained Token（需 models:read 相关权限）；3 复制 ghp_ 开头的 Token 填入「🔐 我的密钥」。",
-  "note": "需 GitHub 账号；免费层有速率限制"
- },
- "Together AI": {
-  "url": "https://api.together.ai/settings/api-keys",
-  "steps": "1 注册/登录 together.ai；2 打开 Settings → API Keys；3 创建并复制 Key；4 填入「🔐 我的密钥」。",
-  "note": "以官网为准；多数模型按量付费，是否有免费层需核对"
- },
- "Fireworks": {
-  "url": "https://fireworks.ai/",
-  "steps": "1 注册/登录 fireworks.ai；2 在账户 Settings → API Keys 创建 Key；3 复制填入「🔐 我的密钥」。",
-  "note": "以官网为准；免费额度政策以控制台为准"
- },
  "Novita": {
   "url": "https://novita.ai/",
   "steps": "1 注册/登录 novita.ai；2 在控制台 Key Management 创建 API Key；3 复制填入「🔐 我的密钥」。",
@@ -176,18 +136,13 @@
  },
  "Upstage": {
   "url": "https://console.upstage.ai/",
-  "steps": "1 注册/登录 console.upstage.ai；2 在 API Keys 页创建 Key；3 复制填入「🔐 我的密钥」。",
-  "note": "以官网为准；是否有免费层需核对"
+  "steps": "官方现行仅后付费与预付credits($100/月起),个人无免费注册金。学校/医院/非营利机构可申请Upstage x AWS AI Initiative(审核制,最长1年)。个人账号切勿绑卡试用。",
+  "note": "已证伪:无通用注册金/免费层,仅机构审核计划;credits用尽自动扣已登记支付方式,切勿绑卡(2026-12-07周核实)"
  },
  "NLP Cloud": {
   "url": "https://nlpcloud.io/",
   "steps": "1 注册/登录 nlpcloud.io；2 在 Dashboard 复制 API Token；3 填入「🔐 我的密钥」。",
   "note": "以官网为准；多为按量付费，免费层需核对"
- },
- "Modal": {
-  "url": "https://modal.com/",
-  "steps": "1 注册/登录 modal.com；2 在 Settings 创建 API Token；3 填入「🔐 我的密钥」。",
-  "note": "以官网为准；按算力计费，免费额度以官网为准"
  },
  "Pollinations": {
   "url": "https://pollinations.ai/",
@@ -198,16 +153,6 @@
   "url": "https://kiro.dev/",
   "steps": "1 打开 kiro.dev 并按文档登录；2 在账户设置中获取 API 凭据；3 填入「🔐 我的密钥」。",
   "note": "以官网为准；免费额度政策常变"
- },
- "OpenAI": {
-  "url": "https://platform.openai.com/api-keys",
-  "steps": "1 登录 platform.openai.com；2 打开 API keys 页；3 点「Create new secret key」；4 复制填入「🔐 我的密钥」。",
-  "note": "按量付费为主；如无免费额度请勿计入免费清单"
- },
- "Anthropic": {
-  "url": "https://console.anthropic.com/settings/keys",
-  "steps": "1 登录 console.anthropic.com；2 打开 Settings → API keys；3 点「Create Key」；4 复制填入「🔐 我的密钥」。",
-  "note": "按量付费为主；如无免费额度请勿计入免费清单"
  },
  "Magpie": {
   "url": "https://github.com/yetone/magpie",
@@ -238,8 +183,8 @@
  },
  "美团 LongCat": {
   "url": "https://longcat.chat/platform/",
-  "steps": "1 打开官方入口注册/登录（注册建Key）；2 在控制台 API Keys 页面创建 Key 并立即存入密码管理器；3 在额度/用量页确认免费额度到账；4 发一句「只回复 OK」测试；5 刷新账单页确认 0 元。公测免费;Key只显示一次,建Key时立即存密码管理器",
-  "note": "每日免费池；公测期,以usage页为准；数据风险：低(厂商直连)（2026-12-07 官方页核验）"
+  "steps": "Flash系列已退役,平台现行LongCat-2.5预付费按量(输入¥2/输出¥8每百万)。如持有旧Key,先登录usage页确认是否仍可调用,勿按每日免费预期;新注册无免费日池。",
+  "note": "已证伪:Flash系列2026-05-29退役转付费,无公开每日免费额度(2026-12-07周核实);旧Key可用性以usage页实测为准"
  },
  "商汤 SenseNova Token Plan": {
   "url": "https://www.sensetime.com/cn/faq",
@@ -273,13 +218,13 @@
  },
  "讯飞星火 Spark 小模型": {
   "url": "https://xinhuo.xfyun.cn/sparkapi",
-  "steps": "1 打开官方入口注册/登录（登录星辰MaaS开通模型/建应用）；2 在控制台 API Keys 页面创建 Key 并立即存入密码管理器；3 在额度/用量页确认免费额度到账；4 发一句「只回复 OK」测试；5 刷新账单页确认 0 元。0元窗口内不扣费;Spark-X2.6可领10亿见O6",
-  "note": "永久免费层；X2.6-4B至2026-12-31 10:00;X2.5-1.7B未标注截止；数据风险：低(厂商直连)（2026-12-07 官方页核验）"
+  "steps": "1 打开官方入口注册/登录（登录星辰MaaS开通模型/建应用）；2 在控制台 API Keys 页面创建 Key 并立即存入密码管理器；3 在模型广场确认0元清单(X2.6-4B/X2.6-1.7B/X2.5-4B限时免费);4 发一句「只回复 OK」测试；5 刷新账单页确认 0 元。Spark-X2.6可领10亿见O5条目",
+  "note": "长期/限时0元;X2.6-4B/X2.6-1.7B/X2.5-4B限时免费0元(官方未公布截止);数据风险：低(厂商直连)（2026-12-07 周核实）"
  },
  "快手 KAT-Coder-Air": {
   "url": "https://www.streamlake.com/product/kat-coder",
-  "steps": "1 打开官方入口注册/登录（实名开通万擎建推理点）；2 在控制台 API Keys 页面创建 Key 并立即存入密码管理器；3 在额度/用量页确认免费额度到账；4 发一句「只回复 OK」测试；5 刷新账单页确认 0 元。编程模型;开通后看价格表0元再用",
-  "note": "永久免费层；长期；数据风险：低(厂商直连)（2026-12-07 官方页核验）"
+  "steps": "1 实名开通万擎,激活控制台领150万资源包;2 首次API成功调用后领300万(手动确认领取,180天有效);3 在控制台模型价格页确认KAT-Coder-Air是否0元再用;4 创建Key存密码管理器;5 测试后查账单。超额自动转后付费,盯到期与余额",
+  "note": "一次性额度;新户阶梯450万Token(180天手动领取);Air永久免费待确认;数据风险：低(厂商直连)（2026-12-07 周核实）"
  },
  "白山智算免费模型": {
   "url": "http://ai.baishan.com/website/model-api",
@@ -304,7 +249,7 @@
  "腾讯 EdgeOne Makers": {
   "url": "https://cloud.tencent.com/product/makers",
   "steps": "1 打开官方入口注册/登录（腾讯云账号建项目）；2 在控制台 API Keys 页面创建 Key 并立即存入密码管理器；3 在额度/用量页确认免费额度到账；4 发一句「只回复 OK」测试；5 刷新账单页确认 0 元。同账号项目共享",
-  "note": "周/月免费池；商业化后配额可能调整；数据风险：低(厂商直连)（2026-12-07 官方页核验）"
+  "note": "周/月免费池;内置模型50万Token/月(12-12配额切换不含模型额度);数据风险：低(厂商直连)（2026-12-07 周核实）"
  },
  "书生·端砚墨点计划(上海AI实验室)": {
   "url": "https://discovery.intern-ai.org.cn/token-plan/home",
@@ -344,7 +289,7 @@
  "腾讯 TokenHub": {
   "url": "https://cloud.tencent.com/document/product/1823/130053",
   "steps": "1 打开官方入口注册/登录（实名开通后领取(国内站无冻结门槛)）；2 在控制台 API Keys 页面创建 Key 并立即存入密码管理器；3 在额度/用量页确认免费额度到账；4 发一句「只回复 OK」测试；5 刷新账单页确认 0 元。优先扣免费;未开后付费则用尽即停",
-  "note": "一次性额度；2026-12-31前领取；数据风险：低(厂商直连)（2026-12-07 官方页核验）"
+  "note": "一次性额度;每模型100万Token有效期1年,2026-12-31前领取;数据风险：低(厂商直连)（2026-12-07 周核实）"
  },
  "移动云 MoMA": {
   "url": "https://ecloud.10086.cn/op-help-center/doc/article/92837",
@@ -353,8 +298,8 @@
  },
  "讯飞 Spark-X2.6": {
   "url": "https://maas.xfyun.cn/modelSquare",
-  "steps": "1 打开官方入口注册/登录（登录开通领取）；2 在控制台 API Keys 页面创建 Key 并立即存入密码管理器；3 在额度/用量页确认免费额度到账；4 发一句「只回复 OK」测试；5 刷新账单页确认 0 元。X2.6本体非永久免费;领取后看额度页与账单",
-  "note": "一次性额度；领取以详情页为准(有源称先到先得收口12-20,未获官方直证)；数据风险：低(厂商直连)（2026-12-07 官方页核验）"
+  "steps": "1 打开MaaS首页/模型广场登录领取10亿tokens；2 在控制台创建Key并立即存入密码管理器；3 在额度页确认10亿到账并记有效期;4 领取时检查自动续扣勾选;5 发一句「只回复 OK」测试并刷新账单确认0元。额度用完后按0.9/3.6元每百万计费",
+  "note": "一次性额度;零门槛领取10亿tokens(官方已证实,收口日未公布尽早领取);数据风险：低(厂商直连)（2026-12-07 周核实）"
  },
  "华为云 MaaS 免费服务": {
   "url": "https://support.huaweicloud.com/flexus-solution-aislt/flexus_solution_004.html",
@@ -394,7 +339,7 @@
  "AI21 Labs(Jamba)": {
   "url": "https://docs.ai21.com/docs/usage-cost",
   "steps": "1 打开官方入口注册/登录（注册自动发放）；2 在控制台 API Keys 页面创建 Key 并立即存入密码管理器；3 在额度/用量页确认免费额度到账；4 发一句「只回复 OK」测试；5 刷新账单页确认 0 元。到期后需绑支付才继续",
-  "note": "一次性额度；以控制台为准；数据风险：未核实（2026-12-07 官方页核验）"
+  "note": "一次性额度;$10试用金3个月有效;数据风险：未核实（2026-12-07 周核实）"
  },
  "Novita AI(推荐返利)": {
   "url": "https://blogs.novita.ai/free-llm-api-comparison-2026/",
@@ -410,5 +355,10 @@
   "url": "https://baseten.co/pricing",
   "steps": "1 打开官方入口注册/登录（注册新工作区）；2 在控制台 API Keys 页面创建 Key 并立即存入密码管理器；3 在额度/用量页确认免费额度到账；4 发一句「只回复 OK」测试；5 刷新账单页确认 0 元。无免费层;创业计划最高$25K+$2.5K为申请制",
   "note": "一次性额度；以账单页为准；数据风险：低:官方称不训练客户内容,同步推理零留存（2026-12-07 官方页核验）"
+ },
+ "百川智能": {
+  "url": "https://platform.baichuan-ai.com/prices",
+  "steps": "1 临用再注册(赠金注册后3个月有效,注册即起算);2 注册后在控制台确认80元赠金到账;3 创建Key并立即存入密码管理器;4 发一句「只回复 OK」测试;5 查账单确认扣赠金。赠金用尽前勿预充值",
+  "note": "一次性额度;新注册赠80元(官方等价Baichuan2-Turbo 1000万Tokens);数据风险：低(厂商直连)（2026-12-07 周核实）"
  }
 }
