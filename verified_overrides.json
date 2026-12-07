@@ -992,6 +992,24 @@
      "新注册赠80元(官方等价Baichuan2-Turbo 1000万Tokens;按4-Turbo价约533万)"
     ]
    ]
+  },
+  {
+   "name": "Groq",
+   "tier": "每日免费池",
+   "models": 1,
+   "card": "需注册",
+   "ctx": "",
+   "mod": "text",
+   "key": "https://console.groq.com/docs/rate-limits",
+   "base": "",
+   "top": [
+    [
+     "Groq",
+     "free",
+     "text",
+     "自动核实 2026-12-07"
+    ]
+   ]
   }
  ],
  "cn_providers": [

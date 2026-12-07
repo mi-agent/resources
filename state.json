@@ -302,7 +302,7 @@
    "models": 6
   },
   "移动云 MoMA": {
-   "fails": 4,
+   "fails": 5,
    "last_ok": null,
    "first_seen": "2026-12-07",
    "status": "已移除",
@@ -432,10 +432,10 @@
    "status": "有效"
   },
   "DigitalPlat FreeDomain": {
-   "fails": 1,
+   "fails": 0,
    "last_ok": "2026-12-07",
    "first_seen": "2026-11-02",
-   "status": "观察中"
+   "status": "有效"
   },
   "is-a.dev / js.org 子域名": {
    "fails": 0,
@@ -618,10 +618,10 @@
    "status": "有效"
   },
   "托管平台自带子域": {
-   "fails": 1,
+   "fails": 0,
    "last_ok": "2026-12-07",
    "first_seen": "2026-11-02",
-   "status": "观察中"
+   "status": "有效"
   },
   "FreeLLMAPI": {
    "fails": 0,
@@ -948,7 +948,7 @@
    "status": "有效"
   },
   "智谱杭州全城 Coding 计划(ZCode)｜GLM(ZCode客户端内)": {
-   "fails": 4,
+   "fails": 5,
    "last_ok": null,
    "first_seen": "2026-12-07",
    "status": "已移除"
@@ -1032,31 +1032,31 @@
    "status": "有效"
   },
   "WorkBuddy｜WorkBuddy模型": {
-   "fails": 4,
+   "fails": 5,
    "last_ok": null,
    "first_seen": "2026-12-07",
    "status": "已移除"
   },
   "TRAE国内版｜TRAE模型": {
-   "fails": 4,
+   "fails": 5,
    "last_ok": null,
    "first_seen": "2026-12-07",
    "status": "已移除"
   },
   "移动云 MobileClaw｜DeepSeek-V4.1 Flash": {
-   "fails": 4,
+   "fails": 5,
    "last_ok": null,
    "first_seen": "2026-12-07",
    "status": "已移除"
   },
   "智谱 ZCode｜GLM-5.3-Flash": {
-   "fails": 4,
+   "fails": 5,
    "last_ok": null,
    "first_seen": "2026-12-07",
    "status": "已移除"
   },
   "商汤小浣熊｜小浣熊模型": {
-   "fails": 4,
+   "fails": 5,
    "last_ok": null,
    "first_seen": "2026-12-07",
    "status": "已移除"
@@ -1092,7 +1092,7 @@
    "status": "有效"
   },
   "移动云 MoMA｜自营模型(部分除外)": {
-   "fails": 4,
+   "fails": 5,
    "last_ok": null,
    "first_seen": "2026-12-07",
    "status": "已移除"
@@ -1104,10 +1104,10 @@
    "status": "有效"
   },
   "微信小程序云开发成长计划｜CloudBase模型": {
-   "fails": 1,
+   "fails": 0,
    "last_ok": "2026-12-07",
    "first_seen": "2026-12-07",
-   "status": "观察中"
+   "status": "有效"
   },
   "华为云 MaaS 免费服务｜openPangu-2.0-Pro/Flash": {
    "fails": 0,
@@ -1182,7 +1182,7 @@
    "status": "有效"
   },
   "NLP Cloud｜目录模型": {
-   "fails": 4,
+   "fails": 5,
    "last_ok": null,
    "first_seen": "2026-12-07",
    "status": "已移除"
@@ -1206,31 +1206,31 @@
    "status": "有效"
   },
   "Loomy(讯飞)｜Loomy平台模型": {
-   "fails": 4,
+   "fails": 5,
    "last_ok": null,
    "first_seen": "2026-12-07",
    "status": "已移除"
   },
   "豆包工作(字节)｜豆包工作模型": {
-   "fails": 4,
+   "fails": 5,
    "last_ok": null,
    "first_seen": "2026-12-07",
    "status": "已移除"
   },
   "AStudio星火(讯飞)｜星火平台模型": {
-   "fails": 4,
+   "fails": 5,
    "last_ok": null,
    "first_seen": "2026-12-07",
    "status": "已移除"
   },
   "百度DuMate搭子｜DuMate模型": {
-   "fails": 4,
+   "fails": 5,
    "last_ok": null,
    "first_seen": "2026-12-07",
    "status": "已移除"
   },
   "QuWork｜QuWork模型": {
-   "fails": 4,
+   "fails": 5,
    "last_ok": null,
    "first_seen": "2026-12-07",
    "status": "已移除"
@@ -1242,7 +1242,7 @@
    "status": "有效"
   },
   "OfficeAce果办(华为云)｜OfficeAce模型": {
-   "fails": 4,
+   "fails": 5,
    "last_ok": null,
    "first_seen": "2026-12-07",
    "status": "已移除"
@@ -1254,7 +1254,7 @@
    "status": "有效"
   },
   "Codar科搭(SpeedAI)｜Codar模型": {
-   "fails": 4,
+   "fails": 5,
    "last_ok": null,
    "first_seen": "2026-12-07",
    "status": "已移除"
@@ -1278,7 +1278,7 @@
    "status": "有效"
   },
   "Tabbit(美团系浏览器)｜Tabbit AI模型": {
-   "fails": 4,
+   "fails": 5,
    "last_ok": null,
    "first_seen": "2026-12-07",
    "status": "已移除"
@@ -1421,6 +1421,96 @@
   }
  },
  "log": [
+  [
+   "2026-12-07",
+   "免费模型消失",
+   "2 个",
+   "NVIDIA NIM|kimi-k2.6、OpenRouter|ernie-5.5-flash-preview"
+  ],
+  [
+   "2026-12-07",
+   "核实层移除",
+   "Mistral AI",
+   "官方免费 API 已取消（2026-12-07 官方页复核）"
+  ],
+  [
+   "2026-12-07",
+   "核实层移除",
+   "Together AI",
+   "无免费层/注册金（官方页复核）"
+  ],
+  [
+   "2026-12-07",
+   "核实层移除",
+   "Chutes.ai",
+   "无免费层，调用返回 402（实测）"
+  ],
+  [
+   "2026-12-07",
+   "核实层移除",
+   "GitHub Models",
+   "已于 2026-07-30 退役"
+  ],
+  [
+   "2026-12-07",
+   "核实层移除",
+   "Ollama Cloud",
+   "免费额度已取消"
+  ],
+  [
+   "2026-12-07",
+   "核实层移除",
+   "Fireworks",
+   "无免费层（官方页复核）"
+  ],
+  [
+   "2026-12-07",
+   "核实层移除",
+   "DeepSeek",
+   "官方 API 无公开免费额度"
+  ],
+  [
+   "2026-12-07",
+   "核实层移除",
+   "Anthropic",
+   "无免费 API 层"
+  ],
+  [
+   "2026-12-07",
+   "核实层移除",
+   "OpenAI",
+   "无免费 API 层（数据共享活动已结束）"
+  ],
+  [
+   "2026-12-07",
+   "核实层移除",
+   "Grok (xAI)",
+   "无现行免费 API 层"
+  ],
+  [
+   "2026-12-07",
+   "核实层移除",
+   "Modal",
+   "$30 为计算额度，非 LLM API 免费池"
+  ],
+  [
+   "2026-12-07",
+   "核实层移除",
+   "Perch AI",
+   "无公开API(官方定价页明示Direct API access未包含，内部端点非公开API)；Crouton Alpha预览已于2026-11-09结束（2026-12-07官方页核实）"
+  ],
+  [
+   "2026-12-07",
+   "核实层移除",
+   "Glhf.chat",
+   "站点不可达(HTTP 526，本地探测连续失败57次)，免费说法无官方现行页支撑（2026-12-07复核）"
+  ],
+  [
+   "2026-12-07",
+   "核实层移除",
+   "Upstage",
+   "无通用注册金/免费层(官方现行页仅后付费与预付credits，免费仅机构审核计划)；credits用尽自动扣已登记支付方式（2026-12-07官方页核实）"
+  ],
   [
    "2026-12-07",
    "数据源不可用",
@@ -3136,96 +3226,6 @@
    "新增提供商",
    "AI21",
    "0 个免费模型，多源确认"
-  ],
-  [
-   "2026-11-05",
-   "新增提供商",
-   "Modal",
-   "0 个免费模型，多源确认"
-  ],
-  [
-   "2026-11-05",
-   "新增提供商",
-   "Novita",
-   "0 个免费模型，多源确认"
-  ],
-  [
-   "2026-11-05",
-   "新增提供商",
-   "Fireworks",
-   "0 个免费模型，多源确认"
-  ],
-  [
-   "2026-11-05",
-   "新增提供商",
-   "Anthropic",
-   "0 个免费模型，多源确认"
-  ],
-  [
-   "2026-11-05",
-   "新增提供商",
-   "Mistral",
-   "0 个免费模型，多源确认"
-  ],
-  [
-   "2026-11-05",
-   "新增提供商",
-   "OpenAI",
-   "0 个免费模型，多源确认"
-  ],
-  [
-   "2026-11-05",
-   "新增提供商",
-   "Kiro AI",
-   "0 个免费模型，多源确认"
-  ],
-  [
-   "2026-11-05",
-   "免费模型消失",
-   "2 个",
-   "OpenRouter|inkling、OpenRouter|inkling-small"
-  ],
-  [
-   "2026-11-05",
-   "上游陈旧",
-   "awesome-freellm-apis",
-   "README 标注更新日期 2026-10-20，已超过 7 天"
-  ],
-  [
-   "2026-11-04",
-   "新增免费模型",
-   "2 个",
-   "Cerebras|llama3.1-70b、OpenRouter|crouton-alpha"
-  ],
-  [
-   "2026-11-04",
-   "上游陈旧",
-   "awesome-freellm-apis",
-   "README 标注更新日期 2026-10-20，已超过 7 天"
-  ],
-  [
-   "2026-11-03",
-   "免费模型消失",
-   "2 个",
-   "Glhf.chat|meta-llama-3.1-70b-instruct、Glhf.chat|mixtral-8x7b-instruct-v0.1"
-  ],
-  [
-   "2026-11-03",
-   "上游陈旧",
-   "awesome-freellm-apis",
-   "README 标注更新日期 2026-10-20，已超过 7 天"
-  ],
-  [
-   "2026-11-03",
-   "探测失败移除",
-   "Glhf.chat",
-   "连续 3 次探测失败"
-  ],
-  [
-   "2026-11-02",
-   "上游陈旧",
-   "awesome-freellm-apis",
-   "README 标注更新日期 2026-10-20，已超过 7 天"
   ]
  ],
  "last_run": "2026-12-07",
@@ -3300,7 +3300,6 @@
   "NVIDIA NIM|google-paligemma",
   "NVIDIA NIM|inkling-2-small",
   "NVIDIA NIM|ising-calibration-1.5-31b",
-  "NVIDIA NIM|kimi-k2.6",
   "NVIDIA NIM|kimi-k3.1-pro",
   "NVIDIA NIM|laguna-xs-2.1",
   "NVIDIA NIM|llama-3.1-nemotron-safety-guard-8b-v3",
@@ -3331,7 +3330,6 @@
   "OpenCode Zen|iceman-free",
   "OpenCode Zen|mimo-v2.6-flash-free",
   "OpenRouter|crouton-alpha",
-  "OpenRouter|ernie-5.5-flash-preview",
   "OpenRouter|flint-latest",
   "OpenRouter|flint-v1.1",
   "OpenRouter|free",

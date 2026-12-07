@@ -27,14 +27,14 @@
 | 讯飞星火 Spark 小模型 | 🇨🇳 国内 | 永久免费层 | 4 | 登录星辰MaaS开通模型/建应用 | [获取](https://xinhuo.xfyun.cn/sparkapi) |
 | 书生·端砚墨点计划(上海AI实验室) | 🇨🇳 国内 | 周/月免费池 | 4 | 注册即领,免绑卡;最多10个Key;Key只显示一次 | [获取](https://discovery.intern-ai.org.cn/token-plan/home) |
 | Runcrate | 🌐 海外 | 周/月免费池 | 4 | GitHub登录免卡(账号≥30天);Google注册需绑卡 | [获取](https://runcrate.ai/inference/free) |
-| Kiro AI | 🌐 海外 | 月免费池 | 3 | 需注册 | [获取](https://kiro.dev/) |
 | Pollinations | 🌐 海外 | 每日免费池 | 3 | 无需信用卡 | [获取](https://pollinations.ai/) |
+| Kiro AI | 🌐 海外 | 月免费池 | 3 | 需注册 | [获取](https://kiro.dev/) |
 | SEA-LION(AI Singapore) | 🌐 海外 | 每日免费池 | 3 | Google登录领1个Trial Key | [获取](https://docs.sea-lion.ai) |
 | 阿里云百炼 | 🇨🇳 国内 | 一次性额度 | 3 | 实名首次开通,仅华北2(北京) | [获取](https://help.aliyun.com/zh/model-studio/new-free-quota) |
 | SiliconFlow | 🇨🇳 国内 | 永久免费层+限时活动 | 2 | 需实名认证 | [获取](https://cloud.siliconflow.cn/account/ak) |
 | Cline | 🌐 海外 | 客户端限定免费 | 2 | 需注册 | - |
-| NLP Cloud | 🌐 海外 | 一次性额度 | 2 | 需注册(后付费,须设上限) | [获取](https://nlpcloud.io/) |
 | Hyperbolic | 🌐 海外 | 一次性额度 | 2 | 需注册 | [获取](https://hyperbolic.xyz/) |
+| NLP Cloud | 🌐 海外 | 一次性额度 | 2 | 需注册(后付费,须设上限) | [获取](https://nlpcloud.io/) |
 | 商汤 SenseNova Token Plan | 🇨🇳 国内 | 每日免费池 | 2 | 注册建Key(最多20个) | [获取](https://www.sensetime.com/cn/faq) |
 | 快手 KAT-Coder-Air | 🇨🇳 国内 | 一次性额度 | 2 | 实名开通万擎(资源包手动领取) | [获取](https://www.streamlake.com/product/kat-coder) |
 | 白山智算免费模型 | 🇨🇳 国内 | 永久免费层 | 2 | 注册实名 | [获取](http://ai.baishan.com/website/model-api) |
@@ -63,7 +63,7 @@
 
 ## 核实层与到期提醒
 
-官方核实层版本：2026-12-07（三轮官方页核实（V1 2026-12-05 / V2 2026-12-05 / V3 2026-12-07）+ verify.py 每日自动核实）。每日构建自动应用：移除已证伪 15 家、修正 12 家、补入已核实 36 家；到期条目自动下架并记入变更日志。完整报告见 verified/ 文件夹。
+官方核实层版本：2026-12-07（三轮官方页核实（V1 2026-12-05 / V2 2026-12-05 / V3 2026-12-07）+ verify.py 每日自动核实）。每日构建自动应用：移除已证伪 15 家、修正 12 家、补入已核实 37 家；到期条目自动下架并记入变更日志。完整报告见 verified/ 文件夹。
 
 | 到期日 | 条目 | 处理 |
 |---|---|---|
@@ -80,7 +80,7 @@
 
 ## 最近变更
 
-- 2026-12-07 **数据源不可用** OpenRouter：本次未做模型级对比，保留上次快照
+- 2026-12-07 **免费模型消失** 2 个：NVIDIA NIM|kimi-k2.6、OpenRouter|ernie-5.5-flash-preview
 - 2026-12-07 **核实层移除** Mistral AI：官方免费 API 已取消（2026-12-07 官方页复核）
 - 2026-12-07 **核实层移除** Together AI：无免费层/注册金（官方页复核）
 - 2026-12-07 **核实层移除** Chutes.ai：无免费层，调用返回 402（实测）
