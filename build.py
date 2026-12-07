@@ -181,6 +181,9 @@ def judge(S,name,res,log):
 
 # ---------- 能力 / 场景分类（按提供商模态 + 模型名启发式推断，仅供参考） ----------
 CN_PROV={"ModelScope","SiliconFlow","Z AI (Zhipu AI)","Alibaba Cloud Model Studio","DeepSeek"}
+try:
+    CN_PROV|=set(json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),"verified_overrides.json"),encoding="utf-8")).get("cn_providers",[]))
+except Exception: pass
 FAM=[("llama","Llama"),("qwen","Qwen"),("deepseek","DeepSeek"),("glm","GLM"),("kimi|moonshot","Kimi"),("gemini","Gemini"),("gemma","Gemma"),
 ("mistral|mixtral|codestral|devstral|magistral","Mistral"),("nemotron","Nemotron"),("gpt-oss","GPT-OSS"),("minimax","MiniMax"),("grok","Grok"),
 ("command","Command"),("jamba","Jamba"),("phi","Phi"),("laguna","Laguna"),("step","StepFun"),("mimo","MiMo"),("aion","Aion"),("agnes","Agnes"),("granite","Granite"),("big-pickle","Big Pickle")]
@@ -219,7 +222,7 @@ SCEN=[("💻 编程助手","写代码、补全、Agent 编程","code",None),("�
 ("🇨🇳 中文场景","中文写作与问答","cn",None),("🔎 向量检索 / RAG","嵌入与重排序（按提供商）",None,"embedding|rerank"),
 ("🎙 语音 / 音频","语音识别与合成（按提供商）",None,"audio|speech"),("🖼 图像生成","含 image 模态的提供商（可能是图像输入或输出，请到官方核对）",None,"image")]
 CAPS=[("文本","__all__"),("推理","reason"),("代码","code"),("视觉","vision"),("图像","imggen"),("音频/语音","audio"),("视频","video"),("嵌入","embed"),("重排序","rerank"),("PDF","pdf")]
-CAT={"免费服务器":"2F5BEA","免费GPU/算力":"7A4DE0","免费数据库/存储":"0E9F8E","免费域名/DNS/证书":"2E9F55","免费路由":"E0772B","免费VPN":"C93B6B","免费AI工具":"B7791F","免费图像/语音":"B03AB0"}
+CAT={"免费服务器":"2F5BEA","免费GPU/算力":"7A4DE0","免费数据库/存储":"0E9F8E","免费域名/DNS/证书":"2E9F55","免费路由":"E0772B","免费VPN":"C93B6B","免费AI工具":"B7791F","免费图像/语音":"B03AB0","免费Token·每日池":"E85A10","免费Token·长期免费":"0E7D99","免费Token·限时活动":"B3261E","免费Token·周月池":"7A4DE0","免费Token·一次性额度":"5B6570","免费Token·签到额度":"8A5A00"}
 def old_user():
     out={}
     if not os.path.exists(XLSX): return out
@@ -277,9 +280,30 @@ def mk(wb,title,banner,sub,headers,widths,rows,tab,links=(),chips=(),status=None
     for b in bars: ws.conditional_formatting.add(f"{b}4:{b}{last}",DataBarRule(start_type="num",start_value=0,end_type="max",color="9DB7F5",showValue=True))
     ws.page_setup.orientation="landscape"
     return ws
+
+def apply_overrides(P):
+    """官方核实层（verified_overrides.json）：移除已证伪免费说法、修正字段、补入上游缺失的已核实提供商。"""
+    try:
+        ov=json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),"verified_overrides.json"),encoding="utf-8"))
+    except Exception:
+        return
+    for n in ov.get("remove",{}):
+        P.pop(n,None)
+    for n,fix in ov.get("correct",{}).items():
+        if n in P:
+            for k,v in fix.items():
+                P[n][k]=[tuple(t) for t in v] if k=="top" else v
+    for p in ov.get("add",[]):
+        if p["name"] not in P:
+            q=dict(p); q["top"]=[tuple(t) for t in p.get("top",[])]
+            P[p["name"]]=q
+    import sys as _s2
+    _s2.stderr.write("overrides applied: total %d providers\n" % len(P))
+
 def main():
     md=fetch(UP);P,M,upd=parse(md)
     merge_secondary(P)
+    apply_overrides(P)
     if len(P)<10: sys.exit("上游格式可能已变化：解析到的提供商过少，已中止以免覆盖现有数据")
     recs,srcs=catalog.build(set(P)|set(catalog.EXTRA),M)
     for n,x in catalog.EXTRA.items():

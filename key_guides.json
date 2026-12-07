@@ -1,234 +1,414 @@
 {
-  "_default": {
-    "url": "",
-    "steps": "1 打开右侧「Key 控制台」链接，注册并登录账号；2 完成邮箱/手机验证（若要求）；3 在控制台的 API Keys / Tokens 页面点「Create new key」；4 复制生成的 Key；5 粘贴到本工作簿「🔐 我的密钥」工作表对应 provider 的 B 列。各站菜单会改版，以官网最新流程为准。",
-    "note": "密钥只存本机加密文件，切勿提交到公开仓库"
+ "_default": {
+  "url": "",
+  "steps": "1 打开右侧「Key 控制台」链接，注册并登录账号；2 完成邮箱/手机验证（若要求）；3 在控制台的 API Keys / Tokens 页面点「Create new key」；4 复制生成的 Key；5 粘贴到本工作簿「🔐 我的密钥」工作表对应 provider 的 B 列。各站菜单会改版，以官网最新流程为准。",
+  "note": "密钥只存本机加密文件，切勿提交到公开仓库"
+ },
+ "NVIDIA NIM": {
+  "url": "https://build.nvidia.com/settings/api-keys",
+  "steps": "1 打开 build.nvidia.com 并用 NVIDIA 开发者账号登录（需手机验证）；2 进入任一模型页点「Get API Key」，或直接进 Settings → API Keys；3 点「Generate Key」生成 nvapi- 开头的 Key；4 复制并填入「🔐 我的密钥」。",
+  "note": "需手机验证；Key 与账号绑定，免费层有速率限制"
+ },
+ "ModelScope": {
+  "url": "https://modelscope.cn/my/myaccesstoken",
+  "steps": "1 注册/登录魔搭 ModelScope 账号并绑定阿里云账号；2 打开「我的 → 访问令牌」；3 点「新建令牌」，勾选推理权限；4 复制 SDK Token 填入「🔐 我的密钥」。",
+  "note": "需实名绑定；Base URL 用 https://api-inference.modelscope.cn/v1"
+ },
+ "Cloudflare Workers AI": {
+  "url": "https://dash.cloudflare.com/profile/api-tokens",
+  "steps": "1 注册 Cloudflare 账号并登录 Dashboard；2 进入「My Profile → API Tokens」；3 点「Create Token」，选「Workers AI」模板或自定义加 Account:Workers AI 权限；4 记下 Account ID 与 API Token，填入「🔐 我的密钥」。",
+  "note": "无需信用卡；调用还需 Account ID"
+ },
+ "OpenRouter": {
+  "url": "https://openrouter.ai/workspaces/default/keys",
+  "steps": "1 用 Google/GitHub 账号登录 openrouter.ai；2 进入「Keys」页；3 点「Create Key」，起个名字并可设额度上限；4 复制 sk-or-v1- 开头的 Key 填入「🔐 我的密钥」。",
+  "note": "免费模型需模型 ID 带 :free 后缀；免费额度与充值额度规则会变，以官网为准"
+ },
+ "OpenCode Zen": {
+  "url": "https://opencode.ai/auth",
+  "steps": "1 打开 opencode.ai/auth 并用 GitHub/Google 登录；2 在 Zen 控制台生成 API Key；3 复制填入「🔐 我的密钥」。",
+  "note": "需注册；免费模型清单以 Zen 控制台为准"
+ },
+ "Kilo Code": {
+  "url": "https://app.kilo.ai/profile",
+  "steps": "1 登录 app.kilo.ai（GitHub 账号即可）；2 打开 Profile 页找到 API Key / Tokens；3 生成并复制 Key 填入「🔐 我的密钥」。",
+  "note": "无需信用卡"
+ },
+ "LLM7.io": {
+  "url": "https://token.llm7.io",
+  "steps": "1 打开 token.llm7.io；2 按页面指引获取匿名/注册 Token；3 填入「🔐 我的密钥」。",
+  "note": "无需信用卡；额度与匿名策略以官网为准"
+ },
+ "Google Gemini": {
+  "url": "https://aistudio.google.com/app/apikey",
+  "steps": "1 用 Google 账号登录 aistudio.google.com；2 左侧点「Get API key」；3 点「Create API key」，选择或新建 Google Cloud 项目；4 复制 AIza 开头的 Key 填入「🔐 我的密钥」。",
+  "note": "无需信用卡；免费层按项目计量，注意配额"
+ },
+ "Ollama Cloud": {
+  "url": "https://ollama.com/settings/keys",
+  "steps": "1 注册/登录 ollama.com；2 打开 Settings → Keys；3 生成 API Key 并复制；4 填入「🔐 我的密钥」。",
+  "note": "需注册；云模型与本地模型分开计费"
+ },
+ "OVHcloud AI Endpoints": {
+  "url": "https://www.ovhcloud.com/en/public-cloud/ai-endpoints/catalog/",
+  "steps": "1 注册 OVHcloud 账号并登录；2 在 Public Cloud → AI Endpoints 目录开通所需模型；3 在账户「API Keys / Tokens」创建带 AI Endpoints 权限的令牌；4 填入「🔐 我的密钥」。",
+  "note": "需注册；具体开通路径以 OVHcloud 控制台为准"
+ },
+ "Mistral AI": {
+  "url": "https://console.mistral.ai/api-keys",
+  "steps": "1 注册/登录 console.mistral.ai（La Plateforme）；2 左侧「API Keys」；3 点「Create new key」并命名；4 复制填入「🔐 我的密钥」。",
+  "note": "无需信用卡；免费层需同意数据用于改进政策，以官网为准"
+ },
+ "Groq": {
+  "url": "https://console.groq.com/keys",
+  "steps": "1 用 Google/GitHub 登录 console.groq.com；2 左侧「API Keys」；3 点「Create API Key」；4 复制 gsk_ 开头的 Key 填入「🔐 我的密钥」。",
+  "note": "无需信用卡；免费层速率限制较严"
+ },
+ "Cohere": {
+  "url": "https://dashboard.cohere.com/api-keys",
+  "steps": "1 注册/登录 dashboard.cohere.com；2 左侧「API Keys」；3 生成 Trial / 免费 Key；4 复制填入「🔐 我的密钥」。",
+  "note": "无需信用卡；Trial Key 有调用频率限制"
+ },
+ "Aion Labs": {
+  "url": "https://www.aionlabs.ai/app/api-keys/",
+  "steps": "1 注册/登录 aionlabs.ai；2 打开 App → API Keys；3 创建并复制 Key；4 填入「🔐 我的密钥」。",
+  "note": "需注册"
+ },
+ "Hugging Face": {
+  "url": "https://huggingface.co/settings/tokens",
+  "steps": "1 注册/登录 huggingface.co；2 打开 Settings → Access Tokens；3 点「New token」，选 Read 权限（推理无需 Write）；4 复制 hf_ 开头的 Token 填入「🔐 我的密钥」。",
+  "note": "无需信用卡；Serverless Inference 额度以账号等级为准"
+ },
+ "Z AI (Zhipu AI)": {
+  "url": "https://open.bigmodel.cn/usercenter/apikeys",
+  "steps": "1 注册/登录智谱开放平台 open.bigmodel.cn；2 进入「用户中心 → API Keys」；3 复制或新建 Key；4 填入「🔐 我的密钥」。",
+  "note": "无需信用卡；免费模型以控制台实际可用清单为准"
+ },
+ "Cerebras": {
+  "url": "https://cloud.cerebras.ai/",
+  "steps": "1 登录 cloud.cerebras.ai；2 在控制台「API Keys」创建 Key；3 复制填入「🔐 我的密钥」。",
+  "note": "无需信用卡；免费层速率限制以官网为准"
+ },
+ "SiliconFlow": {
+  "url": "https://cloud.siliconflow.cn/account/ak",
+  "steps": "1 注册/登录硅基流动 cloud.siliconflow.cn；2 进入「账户管理 → API Key」；3 点「新建 API 密钥」；4 复制 sk- 开头的 Key 填入「🔐 我的密钥」。",
+  "note": "需注册；仅带免费标记的模型可用免费额度"
+ },
+ "Agnes AI": {
+  "url": "https://platform.agnes-ai.com/settings/apiKeys",
+  "steps": "1 注册/登录 platform.agnes-ai.com；2 打开 Settings → API Keys；3 创建并复制 Key；4 填入「🔐 我的密钥」。",
+  "note": "需注册"
+ },
+ "Alibaba Cloud Model Studio": {
+  "url": "https://bailian.console.alibabacloud.com/?apiKey=1",
+  "steps": "1 注册阿里云账号并开通百炼 Model Studio；2 进入控制台「API-KEY 管理」；3 点「创建我的 API-KEY」；4 复制 sk- 开头的 Key 填入「🔐 我的密钥」。",
+  "note": "需注册/实名；免费额度按模型分别计算"
+ },
+ "Gonka Broker": {
+  "url": "https://app.gonkabroker.com/signup",
+  "steps": "1 在 app.gonkabroker.com 注册；2 在控制台生成访问凭据；3 填入「🔐 我的密钥」。",
+  "note": "需注册；去中心化推理网络，可用模型以网络实时状态为准"
+ },
+ "SambaNova": {
+  "url": "https://cloud.sambanova.ai/apis",
+  "steps": "1 注册/登录 cloud.sambanova.ai；2 打开 APIs / API Keys 页；3 创建并复制 Key；4 填入「🔐 我的密钥」。",
+  "note": "需注册；免费层模型清单以控制台为准"
+ },
+ "xAI": {
+  "url": "https://console.x.ai",
+  "steps": "1 登录 console.x.ai（需 X 账号）；2 在 API Keys 页创建 Key；3 复制填入「🔐 我的密钥」。",
+  "note": "需注册；免费额度通常为限时活动，以官网为准"
+ },
+ "Chutes.ai": {
+  "url": "https://chutes.ai/",
+  "steps": "1 注册/登录 chutes.ai；2 在账户设置里生成 API Token；3 填入「🔐 我的密钥」。",
+  "note": "需注册；可用模型与额度以平台实时状态为准"
+ },
+ "AI21 Labs": {
+  "url": "https://studio.ai21.com/account/api-key",
+  "steps": "1 注册/登录 studio.ai21.com；2 打开 Account → API Key；3 复制或重建 Key；4 填入「🔐 我的密钥」。",
+  "note": "需注册；免费额度以账号为准"
+ },
+ "DeepSeek": {
+  "url": "https://platform.deepseek.com/api_keys",
+  "steps": "1 注册/登录 platform.deepseek.com；2 左侧「API keys」；3 点「创建 API key」；4 复制 sk- 开头的 Key 填入「🔐 我的密钥」。",
+  "note": "需注册；该平台为按量付费，是否有免费额度以官网公告为准"
+ },
+ "Nscale": {
+  "url": "https://console.nscale.com/",
+  "steps": "1 注册/登录 console.nscale.com；2 在 API Keys / Credentials 创建 Key；3 复制填入「🔐 我的密钥」。",
+  "note": "需注册；免费额度以官网为准"
+ },
+ "Nebius": {
+  "url": "https://studio.nebius.com/settings/api-keys",
+  "steps": "1 注册/登录 studio.nebius.com；2 打开 Settings → API Keys；3 创建并复制 Key；4 填入「🔐 我的密钥」。",
+  "note": "需注册；新账号通常有试用额度，以官网为准"
+ },
+ "Cline": {
+  "url": "",
+  "steps": "Cline 是本地编码 Agent，不单独发 Key：在 Cline 的 Provider 设置里选择上游供应商（OpenRouter / Anthropic / Gemini 等）并填入该家的 Key；或在 Magpie 等本地网关里统一配置。",
+  "note": "无独立 Key；请复用上表中对应供应商的获取步骤"
+ },
+ "GitHub Models": {
+  "url": "https://github.com/settings/tokens",
+  "steps": "1 登录 GitHub，打开 Settings → Developer settings → Personal access tokens；2 生成 classic/fine-grained Token（需 models:read 相关权限）；3 复制 ghp_ 开头的 Token 填入「🔐 我的密钥」。",
+  "note": "需 GitHub 账号；免费层有速率限制"
+ },
+ "Together AI": {
+  "url": "https://api.together.ai/settings/api-keys",
+  "steps": "1 注册/登录 together.ai；2 打开 Settings → API Keys；3 创建并复制 Key；4 填入「🔐 我的密钥」。",
+  "note": "以官网为准；多数模型按量付费，是否有免费层需核对"
+ },
+ "Fireworks": {
+  "url": "https://fireworks.ai/",
+  "steps": "1 注册/登录 fireworks.ai；2 在账户 Settings → API Keys 创建 Key；3 复制填入「🔐 我的密钥」。",
+  "note": "以官网为准；免费额度政策以控制台为准"
+ },
+ "Novita": {
+  "url": "https://novita.ai/",
+  "steps": "1 注册/登录 novita.ai；2 在控制台 Key Management 创建 API Key；3 复制填入「🔐 我的密钥」。",
+  "note": "以官网为准；是否有免费层需核对"
+ },
+ "Hyperbolic": {
+  "url": "https://hyperbolic.xyz/",
+  "steps": "1 注册/登录 hyperbolic.xyz；2 在 Settings → API Keys 创建 Key；3 复制填入「🔐 我的密钥」。",
+  "note": "以官网为准；是否有免费层需核对"
+ },
+ "Upstage": {
+  "url": "https://console.upstage.ai/",
+  "steps": "1 注册/登录 console.upstage.ai；2 在 API Keys 页创建 Key；3 复制填入「🔐 我的密钥」。",
+  "note": "以官网为准；是否有免费层需核对"
+ },
+ "NLP Cloud": {
+  "url": "https://nlpcloud.io/",
+  "steps": "1 注册/登录 nlpcloud.io；2 在 Dashboard 复制 API Token；3 填入「🔐 我的密钥」。",
+  "note": "以官网为准；多为按量付费，免费层需核对"
+ },
+ "Modal": {
+  "url": "https://modal.com/",
+  "steps": "1 注册/登录 modal.com；2 在 Settings 创建 API Token；3 填入「🔐 我的密钥」。",
+  "note": "以官网为准；按算力计费，免费额度以官网为准"
+ },
+ "Pollinations": {
+  "url": "https://pollinations.ai/",
+  "steps": "1 打开 pollinations.ai 查看当前免费接口；2 多数文本/图像接口无需 Key，直接调用即可；3 若需 Token，按官网指引导入并填入「🔐 我的密钥」。",
+  "note": "通常无需 Key；匿名调用有速率限制"
+ },
+ "Kiro AI": {
+  "url": "https://kiro.dev/",
+  "steps": "1 打开 kiro.dev 并按文档登录；2 在账户设置中获取 API 凭据；3 填入「🔐 我的密钥」。",
+  "note": "以官网为准；免费额度政策常变"
+ },
+ "OpenAI": {
+  "url": "https://platform.openai.com/api-keys",
+  "steps": "1 登录 platform.openai.com；2 打开 API keys 页；3 点「Create new secret key」；4 复制填入「🔐 我的密钥」。",
+  "note": "按量付费为主；如无免费额度请勿计入免费清单"
+ },
+ "Anthropic": {
+  "url": "https://console.anthropic.com/settings/keys",
+  "steps": "1 登录 console.anthropic.com；2 打开 Settings → API keys；3 点「Create Key」；4 复制填入「🔐 我的密钥」。",
+  "note": "按量付费为主；如无免费额度请勿计入免费清单"
+ },
+ "Magpie": {
+  "url": "https://github.com/yetone/magpie",
+  "steps": "Magpie 是本地开源网关，不发放 Key：1 安装并启动（127.0.0.1:3425）；2 在 Providers 里填入上游供应商 Key 或本地模型地址；3 在应用内查看哪些模型可用；4 判断模型是否免费请对照本工作簿「✅ 免费可用模型」工作表。",
+  "note": "第三方插件 Our Free Model 非官方，使用前自行评估"
+ },
+ "FreeLLMAPI": {
+  "url": "https://freellmapi.co",
+  "steps": "1 下载桌面 App 或运行 Docker/NPM CLI（见下方安装指引）；2 打开 Dashboard → Keys 页；3 逐个添加上游供应商 API Key（你已有的 Provider 都可填在这里）；4 回到 Keys 页顶部的 Unified API Key，复制后填入本工作簿「🔐 我的密钥」对应行；5 在 Agent（如 Claude Code）配置里设置 BASE_URL=http://localhost:3001/v1 并使用该统一 Key；6 如需 MCP 集成，使用内置 MCP Server 指向 localhost:3001。",
+  "note": "本地网关不发放 Key，需要你填入各供应商的真实密钥。免费版模型目录有约 30 天延迟。免费层每月约 10.1B tokens 容量，具体速率限制以各上游为准。",
+  "install": {
+   "desktop": "macOS: https://github.com/tashfeenahmed/freellmapi/releases (桌面应用, tray icon); Windows/Linux 类似",
+   "docker": "docker run -p 3001:3001 tashfeenahmed/freellmapi:latest",
+   "cli": "npm install -g freellmapi && freellmapi launch --ui"
   },
-  "NVIDIA NIM": {
-    "url": "https://build.nvidia.com/settings/api-keys",
-    "steps": "1 打开 build.nvidia.com 并用 NVIDIA 开发者账号登录（需手机验证）；2 进入任一模型页点「Get API Key」，或直接进 Settings → API Keys；3 点「Generate Key」生成 nvapi- 开头的 Key；4 复制并填入「🔐 我的密钥」。",
-    "note": "需手机验证；Key 与账号绑定，免费层有速率限制"
-  },
-  "ModelScope": {
-    "url": "https://modelscope.cn/my/myaccesstoken",
-    "steps": "1 注册/登录魔搭 ModelScope 账号并绑定阿里云账号；2 打开「我的 → 访问令牌」；3 点「新建令牌」，勾选推理权限；4 复制 SDK Token 填入「🔐 我的密钥」。",
-    "note": "需实名绑定；Base URL 用 https://api-inference.modelscope.cn/v1"
-  },
-  "Cloudflare Workers AI": {
-    "url": "https://dash.cloudflare.com/profile/api-tokens",
-    "steps": "1 注册 Cloudflare 账号并登录 Dashboard；2 进入「My Profile → API Tokens」；3 点「Create Token」，选「Workers AI」模板或自定义加 Account:Workers AI 权限；4 记下 Account ID 与 API Token，填入「🔐 我的密钥」。",
-    "note": "无需信用卡；调用还需 Account ID"
-  },
-  "OpenRouter": {
-    "url": "https://openrouter.ai/workspaces/default/keys",
-    "steps": "1 用 Google/GitHub 账号登录 openrouter.ai；2 进入「Keys」页；3 点「Create Key」，起个名字并可设额度上限；4 复制 sk-or-v1- 开头的 Key 填入「🔐 我的密钥」。",
-    "note": "免费模型需模型 ID 带 :free 后缀；免费额度与充值额度规则会变，以官网为准"
-  },
-  "OpenCode Zen": {
-    "url": "https://opencode.ai/auth",
-    "steps": "1 打开 opencode.ai/auth 并用 GitHub/Google 登录；2 在 Zen 控制台生成 API Key；3 复制填入「🔐 我的密钥」。",
-    "note": "需注册；免费模型清单以 Zen 控制台为准"
-  },
-  "Kilo Code": {
-    "url": "https://app.kilo.ai/profile",
-    "steps": "1 登录 app.kilo.ai（GitHub 账号即可）；2 打开 Profile 页找到 API Key / Tokens；3 生成并复制 Key 填入「🔐 我的密钥」。",
-    "note": "无需信用卡"
-  },
-  "LLM7.io": {
-    "url": "https://token.llm7.io",
-    "steps": "1 打开 token.llm7.io；2 按页面指引获取匿名/注册 Token；3 填入「🔐 我的密钥」。",
-    "note": "无需信用卡；额度与匿名策略以官网为准"
-  },
-  "Google Gemini": {
-    "url": "https://aistudio.google.com/app/apikey",
-    "steps": "1 用 Google 账号登录 aistudio.google.com；2 左侧点「Get API key」；3 点「Create API key」，选择或新建 Google Cloud 项目；4 复制 AIza 开头的 Key 填入「🔐 我的密钥」。",
-    "note": "无需信用卡；免费层按项目计量，注意配额"
-  },
-  "Ollama Cloud": {
-    "url": "https://ollama.com/settings/keys",
-    "steps": "1 注册/登录 ollama.com；2 打开 Settings → Keys；3 生成 API Key 并复制；4 填入「🔐 我的密钥」。",
-    "note": "需注册；云模型与本地模型分开计费"
-  },
-  "OVHcloud AI Endpoints": {
-    "url": "https://www.ovhcloud.com/en/public-cloud/ai-endpoints/catalog/",
-    "steps": "1 注册 OVHcloud 账号并登录；2 在 Public Cloud → AI Endpoints 目录开通所需模型；3 在账户「API Keys / Tokens」创建带 AI Endpoints 权限的令牌；4 填入「🔐 我的密钥」。",
-    "note": "需注册；具体开通路径以 OVHcloud 控制台为准"
-  },
-  "Mistral AI": {
-    "url": "https://console.mistral.ai/api-keys",
-    "steps": "1 注册/登录 console.mistral.ai（La Plateforme）；2 左侧「API Keys」；3 点「Create new key」并命名；4 复制填入「🔐 我的密钥」。",
-    "note": "无需信用卡；免费层需同意数据用于改进政策，以官网为准"
-  },
-  "Groq": {
-    "url": "https://console.groq.com/keys",
-    "steps": "1 用 Google/GitHub 登录 console.groq.com；2 左侧「API Keys」；3 点「Create API Key」；4 复制 gsk_ 开头的 Key 填入「🔐 我的密钥」。",
-    "note": "无需信用卡；免费层速率限制较严"
-  },
-  "Cohere": {
-    "url": "https://dashboard.cohere.com/api-keys",
-    "steps": "1 注册/登录 dashboard.cohere.com；2 左侧「API Keys」；3 生成 Trial / 免费 Key；4 复制填入「🔐 我的密钥」。",
-    "note": "无需信用卡；Trial Key 有调用频率限制"
-  },
-  "Aion Labs": {
-    "url": "https://www.aionlabs.ai/app/api-keys/",
-    "steps": "1 注册/登录 aionlabs.ai；2 打开 App → API Keys；3 创建并复制 Key；4 填入「🔐 我的密钥」。",
-    "note": "需注册"
-  },
-  "Hugging Face": {
-    "url": "https://huggingface.co/settings/tokens",
-    "steps": "1 注册/登录 huggingface.co；2 打开 Settings → Access Tokens；3 点「New token」，选 Read 权限（推理无需 Write）；4 复制 hf_ 开头的 Token 填入「🔐 我的密钥」。",
-    "note": "无需信用卡；Serverless Inference 额度以账号等级为准"
-  },
-  "Z AI (Zhipu AI)": {
-    "url": "https://open.bigmodel.cn/usercenter/apikeys",
-    "steps": "1 注册/登录智谱开放平台 open.bigmodel.cn；2 进入「用户中心 → API Keys」；3 复制或新建 Key；4 填入「🔐 我的密钥」。",
-    "note": "无需信用卡；免费模型以控制台实际可用清单为准"
-  },
-  "Cerebras": {
-    "url": "https://cloud.cerebras.ai/",
-    "steps": "1 登录 cloud.cerebras.ai；2 在控制台「API Keys」创建 Key；3 复制填入「🔐 我的密钥」。",
-    "note": "无需信用卡；免费层速率限制以官网为准"
-  },
-  "SiliconFlow": {
-    "url": "https://cloud.siliconflow.cn/account/ak",
-    "steps": "1 注册/登录硅基流动 cloud.siliconflow.cn；2 进入「账户管理 → API Key」；3 点「新建 API 密钥」；4 复制 sk- 开头的 Key 填入「🔐 我的密钥」。",
-    "note": "需注册；仅带免费标记的模型可用免费额度"
-  },
-  "Agnes AI": {
-    "url": "https://platform.agnes-ai.com/settings/apiKeys",
-    "steps": "1 注册/登录 platform.agnes-ai.com；2 打开 Settings → API Keys；3 创建并复制 Key；4 填入「🔐 我的密钥」。",
-    "note": "需注册"
-  },
-  "Alibaba Cloud Model Studio": {
-    "url": "https://bailian.console.alibabacloud.com/?apiKey=1",
-    "steps": "1 注册阿里云账号并开通百炼 Model Studio；2 进入控制台「API-KEY 管理」；3 点「创建我的 API-KEY」；4 复制 sk- 开头的 Key 填入「🔐 我的密钥」。",
-    "note": "需注册/实名；免费额度按模型分别计算"
-  },
-  "Gonka Broker": {
-    "url": "https://app.gonkabroker.com/signup",
-    "steps": "1 在 app.gonkabroker.com 注册；2 在控制台生成访问凭据；3 填入「🔐 我的密钥」。",
-    "note": "需注册；去中心化推理网络，可用模型以网络实时状态为准"
-  },
-  "SambaNova": {
-    "url": "https://cloud.sambanova.ai/apis",
-    "steps": "1 注册/登录 cloud.sambanova.ai；2 打开 APIs / API Keys 页；3 创建并复制 Key；4 填入「🔐 我的密钥」。",
-    "note": "需注册；免费层模型清单以控制台为准"
-  },
-  "xAI": {
-    "url": "https://console.x.ai",
-    "steps": "1 登录 console.x.ai（需 X 账号）；2 在 API Keys 页创建 Key；3 复制填入「🔐 我的密钥」。",
-    "note": "需注册；免费额度通常为限时活动，以官网为准"
-  },
-  "Chutes.ai": {
-    "url": "https://chutes.ai/",
-    "steps": "1 注册/登录 chutes.ai；2 在账户设置里生成 API Token；3 填入「🔐 我的密钥」。",
-    "note": "需注册；可用模型与额度以平台实时状态为准"
-  },
-  "AI21 Labs": {
-    "url": "https://studio.ai21.com/account/api-key",
-    "steps": "1 注册/登录 studio.ai21.com；2 打开 Account → API Key；3 复制或重建 Key；4 填入「🔐 我的密钥」。",
-    "note": "需注册；免费额度以账号为准"
-  },
-  "DeepSeek": {
-    "url": "https://platform.deepseek.com/api_keys",
-    "steps": "1 注册/登录 platform.deepseek.com；2 左侧「API keys」；3 点「创建 API key」；4 复制 sk- 开头的 Key 填入「🔐 我的密钥」。",
-    "note": "需注册；该平台为按量付费，是否有免费额度以官网公告为准"
-  },
-  "Nscale": {
-    "url": "https://console.nscale.com/",
-    "steps": "1 注册/登录 console.nscale.com；2 在 API Keys / Credentials 创建 Key；3 复制填入「🔐 我的密钥」。",
-    "note": "需注册；免费额度以官网为准"
-  },
-  "Nebius": {
-    "url": "https://studio.nebius.com/settings/api-keys",
-    "steps": "1 注册/登录 studio.nebius.com；2 打开 Settings → API Keys；3 创建并复制 Key；4 填入「🔐 我的密钥」。",
-    "note": "需注册；新账号通常有试用额度，以官网为准"
-  },
-  "Cline": {
-    "url": "",
-    "steps": "Cline 是本地编码 Agent，不单独发 Key：在 Cline 的 Provider 设置里选择上游供应商（OpenRouter / Anthropic / Gemini 等）并填入该家的 Key；或在 Magpie 等本地网关里统一配置。",
-    "note": "无独立 Key；请复用上表中对应供应商的获取步骤"
-  },
-  "GitHub Models": {
-    "url": "https://github.com/settings/tokens",
-    "steps": "1 登录 GitHub，打开 Settings → Developer settings → Personal access tokens；2 生成 classic/fine-grained Token（需 models:read 相关权限）；3 复制 ghp_ 开头的 Token 填入「🔐 我的密钥」。",
-    "note": "需 GitHub 账号；免费层有速率限制"
-  },
-  "Together AI": {
-    "url": "https://api.together.ai/settings/api-keys",
-    "steps": "1 注册/登录 together.ai；2 打开 Settings → API Keys；3 创建并复制 Key；4 填入「🔐 我的密钥」。",
-    "note": "以官网为准；多数模型按量付费，是否有免费层需核对"
-  },
-  "Fireworks": {
-    "url": "https://fireworks.ai/",
-    "steps": "1 注册/登录 fireworks.ai；2 在账户 Settings → API Keys 创建 Key；3 复制填入「🔐 我的密钥」。",
-    "note": "以官网为准；免费额度政策以控制台为准"
-  },
-  "Novita": {
-    "url": "https://novita.ai/",
-    "steps": "1 注册/登录 novita.ai；2 在控制台 Key Management 创建 API Key；3 复制填入「🔐 我的密钥」。",
-    "note": "以官网为准；是否有免费层需核对"
-  },
-  "Hyperbolic": {
-    "url": "https://hyperbolic.xyz/",
-    "steps": "1 注册/登录 hyperbolic.xyz；2 在 Settings → API Keys 创建 Key；3 复制填入「🔐 我的密钥」。",
-    "note": "以官网为准；是否有免费层需核对"
-  },
-  "Upstage": {
-    "url": "https://console.upstage.ai/",
-    "steps": "1 注册/登录 console.upstage.ai；2 在 API Keys 页创建 Key；3 复制填入「🔐 我的密钥」。",
-    "note": "以官网为准；是否有免费层需核对"
-  },
-  "NLP Cloud": {
-    "url": "https://nlpcloud.io/",
-    "steps": "1 注册/登录 nlpcloud.io；2 在 Dashboard 复制 API Token；3 填入「🔐 我的密钥」。",
-    "note": "以官网为准；多为按量付费，免费层需核对"
-  },
-  "Modal": {
-    "url": "https://modal.com/",
-    "steps": "1 注册/登录 modal.com；2 在 Settings 创建 API Token；3 填入「🔐 我的密钥」。",
-    "note": "以官网为准；按算力计费，免费额度以官网为准"
-  },
-  "Pollinations": {
-    "url": "https://pollinations.ai/",
-    "steps": "1 打开 pollinations.ai 查看当前免费接口；2 多数文本/图像接口无需 Key，直接调用即可；3 若需 Token，按官网指引导入并填入「🔐 我的密钥」。",
-    "note": "通常无需 Key；匿名调用有速率限制"
-  },
-  "Kiro AI": {
-    "url": "https://kiro.dev/",
-    "steps": "1 打开 kiro.dev 并按文档登录；2 在账户设置中获取 API 凭据；3 填入「🔐 我的密钥」。",
-    "note": "以官网为准；免费额度政策常变"
-  },
-  "OpenAI": {
-    "url": "https://platform.openai.com/api-keys",
-    "steps": "1 登录 platform.openai.com；2 打开 API keys 页；3 点「Create new secret key」；4 复制填入「🔐 我的密钥」。",
-    "note": "按量付费为主；如无免费额度请勿计入免费清单"
-  },
-  "Anthropic": {
-    "url": "https://console.anthropic.com/settings/keys",
-    "steps": "1 登录 console.anthropic.com；2 打开 Settings → API keys；3 点「Create Key」；4 复制填入「🔐 我的密钥」。",
-    "note": "按量付费为主；如无免费额度请勿计入免费清单"
-  },
-  "Magpie": {
-    "url": "https://github.com/yetone/magpie",
-    "steps": "Magpie 是本地开源网关，不发放 Key：1 安装并启动（127.0.0.1:3425）；2 在 Providers 里填入上游供应商 Key 或本地模型地址；3 在应用内查看哪些模型可用；4 判断模型是否免费请对照本工作簿「✅ 免费可用模型」工作表。",
-    "note": "第三方插件 Our Free Model 非官方，使用前自行评估"
-  },
-  "FreeLLMAPI": {
-    "url": "https://freellmapi.co",
-    "steps": "1 下载桌面 App 或运行 Docker/NPM CLI（见下方安装指引）；2 打开 Dashboard → Keys 页；3 逐个添加上游供应商 API Key（你已有的 Provider 都可填在这里）；4 回到 Keys 页顶部的 Unified API Key，复制后填入本工作簿「🔐 我的密钥」对应行；5 在 Agent（如 Claude Code）配置里设置 BASE_URL=http://localhost:3001/v1 并使用该统一 Key；6 如需 MCP 集成，使用内置 MCP Server 指向 localhost:3001。",
-    "note": "本地网关不发放 Key，需要你填入各供应商的真实密钥。免费版模型目录有约 30 天延迟。免费层每月约 10.1B tokens 容量，具体速率限制以各上游为准。",
-    "install": {
-      "desktop": "macOS: https://github.com/tashfeenahmed/freellmapi/releases (桌面应用, tray icon); Windows/Linux 类似",
-      "docker": "docker run -p 3001:3001 tashfeenahmed/freellmapi:latest",
-      "cli": "npm install -g freellmapi && freellmapi launch --ui"
-    },
-    "dashboard_url": "http://localhost:3001/"
-  },
-  "Agent2API": {
-    "url": "https://github.com/aimod-cc/Agent2API",
-    "steps": "1 下载桌面端 DMG（macOS）或 Docker 部署；2 打开 http://127.0.0.1:3065 注册管理员账号；3 在「网关 Key」页创建统一 API Key；4 在「账号」页添加上游供应商账号；5 在「Agent」页应用连接配置，或在客户端填入 BASE_URL=http://127.0.0.1:3065/v1；6 可查看请求报表（Token/成功率/缓存命中率）。",
-    "note": "本地网关不发放 Key，需要你填入各供应商的真实账号凭证。支持 OpenAI Chat/Responses/Images 与 Anthropic Messages 协议。中文界面，支持 Agent 客户端配置导入与切换。",
-    "dashboard_url": "http://127.0.0.1:3065/"
-  }
+  "dashboard_url": "http://localhost:3001/"
+ },
+ "Agent2API": {
+  "url": "https://github.com/aimod-cc/Agent2API",
+  "steps": "1 下载桌面端 DMG（macOS）或 Docker 部署；2 打开 http://127.0.0.1:3065 注册管理员账号；3 在「网关 Key」页创建统一 API Key；4 在「账号」页添加上游供应商账号；5 在「Agent」页应用连接配置，或在客户端填入 BASE_URL=http://127.0.0.1:3065/v1；6 可查看请求报表（Token/成功率/缓存命中率）。",
+  "note": "本地网关不发放 Key，需要你填入各供应商的真实账号凭证。支持 OpenAI Chat/Responses/Images 与 Anthropic Messages 协议。中文界面，支持 Agent 客户端配置导入与切换。",
+  "dashboard_url": "http://127.0.0.1:3065/"
+ },
+ "七牛云 Conatus Free": {
+  "url": "https://www.qiniu.com/ai/free-models/conatus-2026",
+  "steps": "1 打开官方入口注册/登录（注册+实名认证）；2 在控制台 API Keys 页面创建 Key 并立即存入密码管理器；3 在额度/用量页确认免费额度到账；4 发一句「只回复 OK」测试；5 刷新账单页确认 0 元。额度用完直接报错不扣费;无需防扣费开关",
+  "note": "每日免费池；2026-12-31 23:59结束；数据风险：低(厂商直连;保密资料仍先脱敏)（2026-12-07 官方页核验）"
+ },
+ "美团 LongCat": {
+  "url": "https://longcat.chat/platform/",
+  "steps": "1 打开官方入口注册/登录（注册建Key）；2 在控制台 API Keys 页面创建 Key 并立即存入密码管理器；3 在额度/用量页确认免费额度到账；4 发一句「只回复 OK」测试；5 刷新账单页确认 0 元。公测免费;Key只显示一次,建Key时立即存密码管理器",
+  "note": "每日免费池；公测期,以usage页为准；数据风险：低(厂商直连)（2026-12-07 官方页核验）"
+ },
+ "商汤 SenseNova Token Plan": {
+  "url": "https://www.sensetime.com/cn/faq",
+  "steps": "1 打开官方入口注册/登录（注册建Key(最多20个)）；2 在控制台 API Keys 页面创建 Key 并立即存入密码管理器；3 在额度/用量页确认免费额度到账；4 发一句「只回复 OK」测试；5 刷新账单页确认 0 元。按次数计;特殊模型次数以控制台为准",
+  "note": "每日免费池；公测免费,付费档未上线；数据风险：低(厂商直连)（2026-12-07 官方页核验）"
+ },
+ "AMD Radeon Cloud Token Factory": {
+  "url": "https://amd-aim.github.io/radeon-cloud-docs/guides/token-factory/",
+  "steps": "1 打开官方入口注册/登录（注册验证建rc- Key）；2 在控制台 API Keys 页面创建 Key 并立即存入密码管理器；3 在额度/用量页确认免费额度到账；4 发一句「只回复 OK」测试；5 刷新账单页确认 0 元。超限返回429,不扣费",
+  "note": "每日免费池；试用开发期,禁生产转售；数据风险：低(厂商直连)（2026-12-07 官方页核验）"
+ },
+ "模力方舟 Moark": {
+  "url": "https://moark.ai/docs/getting-started",
+  "steps": "1 打开官方入口注册/登录（Gitee登录建免费令牌）；2 在控制台 API Keys 页面创建 Key 并立即存入密码管理器；3 在额度/用量页确认免费额度到账；4 发一句「只回复 OK」测试；5 刷新账单页确认 0 元。部分标免费模型需资源包;超限400",
+  "note": "每日免费池；长期免费档；数据风险：低(厂商直连)（2026-12-07 官方页核验）"
+ },
+ "Inpherio": {
+  "url": "https://inpherio.co.uk/free-models",
+  "steps": "1 打开官方入口注册/登录（邮箱验证,无需绑卡）；2 在控制台 API Keys 页面创建 Key 并立即存入密码管理器；3 在额度/用量页确认免费额度到账；4 发一句「只回复 OK」测试；5 刷新账单页确认 0 元。超限且账户有余额时扣费,无余额拒绝;不充值即不扣费",
+  "note": "每日免费池；长期；数据风险：高:官方明示请求在独立主机(他人GPU/Mac)上处理;保密禁用（2026-12-07 官方页核验）"
+ },
+ "SEA-LION(AI Singapore)": {
+  "url": "https://docs.sea-lion.ai",
+  "steps": "1 打开官方入口注册/登录（Google登录领1个Trial Key）；2 在控制台 API Keys 页面创建 Key 并立即存入密码管理器；3 在额度/用量页确认免费额度到账；4 发一句「只回复 OK」测试；5 刷新账单页确认 0 元。试用Key不扣费",
+  "note": "每日免费池；POC/评估定位,非生产；数据风险：未核实;保密谨慎（2026-12-07 官方页核验）"
+ },
+ "Requesty": {
+  "url": "https://www.requesty.ai/pricing",
+  "steps": "1 打开官方入口注册/登录（注册,无需绑卡）；2 在控制台 API Keys 页面创建 Key 并立即存入密码管理器；3 在额度/用量页确认免费额度到账；4 发一句「只回复 OK」测试；5 刷新账单页确认 0 元。免费档不扣费;按量档收5%加价",
+  "note": "每日免费池；长期；数据风险：中高:经第三方网关转发;EU数据驻留;保密禁用（2026-12-07 官方页核验）"
+ },
+ "讯飞星火 Spark 小模型": {
+  "url": "https://xinhuo.xfyun.cn/sparkapi",
+  "steps": "1 打开官方入口注册/登录（登录星辰MaaS开通模型/建应用）；2 在控制台 API Keys 页面创建 Key 并立即存入密码管理器；3 在额度/用量页确认免费额度到账；4 发一句「只回复 OK」测试；5 刷新账单页确认 0 元。0元窗口内不扣费;Spark-X2.6可领10亿见O6",
+  "note": "永久免费层；X2.6-4B至2026-12-31 10:00;X2.5-1.7B未标注截止；数据风险：低(厂商直连)（2026-12-07 官方页核验）"
+ },
+ "快手 KAT-Coder-Air": {
+  "url": "https://www.streamlake.com/product/kat-coder",
+  "steps": "1 打开官方入口注册/登录（实名开通万擎建推理点）；2 在控制台 API Keys 页面创建 Key 并立即存入密码管理器；3 在额度/用量页确认免费额度到账；4 发一句「只回复 OK」测试；5 刷新账单页确认 0 元。编程模型;开通后看价格表0元再用",
+  "note": "永久免费层；长期；数据风险：低(厂商直连)（2026-12-07 官方页核验）"
+ },
+ "白山智算免费模型": {
+  "url": "http://ai.baishan.com/website/model-api",
+  "steps": "1 打开官方入口注册/登录（注册实名）；2 在控制台 API Keys 页面创建 Key 并立即存入密码管理器；3 在额度/用量页确认免费额度到账；4 发一句「只回复 OK」测试；5 刷新账单页确认 0 元。券面官方公告确认;邀新200元/人仍有效",
+  "note": "永久免费层；长期；数据风险：中:聚合平台;保密资料脱敏（2026-12-07 官方页核验）"
+ },
+ "StepFun Model Lab 实验模型": {
+  "url": "https://platform.stepfun.com",
+  "steps": "1 打开官方入口注册/登录（注册）；2 在控制台 API Keys 页面创建 Key 并立即存入密码管理器；3 在额度/用量页确认免费额度到账；4 发一句「只回复 OK」测试；5 刷新账单页确认 0 元。实验模型不保证在线,勿作生产依赖",
+  "note": "永久免费层；以官方页为准；数据风险：低(厂商直连)（2026-12-07 官方页核验）"
+ },
+ "天翼AI星辰 Xing4.1-Preview 10亿券": {
+  "url": "https://www.teleai.com.cn/",
+  "steps": "1 打开官方入口注册/登录（实名领券兑换）；2 在控制台 API Keys 页面创建 Key 并立即存入密码管理器；3 在额度/用量页确认免费额度到账；4 发一句「只回复 OK」测试；5 刷新账单页确认 0 元。开通后付费开关默认开启,资源包用尽自动转按量扣余额;核销后立刻手动关闭",
+  "note": "限时活动；领取窗口2026-11-27至2026-12-15 23:59；数据风险：中:厂商直连;保密资料脱敏（2026-12-07 官方页核验）"
+ },
+ "Token Harbor": {
+  "url": "https://tokenharbor.ai/pricing",
+  "steps": "1 打开官方入口注册/登录（注册建Key免绑卡）；2 在控制台 API Keys 页面创建 Key 并立即存入密码管理器；3 在额度/用量页确认免费额度到账；4 发一句「只回复 OK」测试；5 刷新账单页确认 0 元。免费档不扣费",
+  "note": "周/月免费池；无公布截止；数据风险：高:转售聚合层,上游可能用免费路由内容训练;保密禁用（2026-12-07 官方页核验）"
+ },
+ "腾讯 EdgeOne Makers": {
+  "url": "https://cloud.tencent.com/product/makers",
+  "steps": "1 打开官方入口注册/登录（腾讯云账号建项目）；2 在控制台 API Keys 页面创建 Key 并立即存入密码管理器；3 在额度/用量页确认免费额度到账；4 发一句「只回复 OK」测试；5 刷新账单页确认 0 元。同账号项目共享",
+  "note": "周/月免费池；商业化后配额可能调整；数据风险：低(厂商直连)（2026-12-07 官方页核验）"
+ },
+ "书生·端砚墨点计划(上海AI实验室)": {
+  "url": "https://discovery.intern-ai.org.cn/token-plan/home",
+  "steps": "1 打开官方入口注册/登录（注册即领,免绑卡;最多10个Key;Key只显示一次）；2 在控制台 API Keys 页面创建 Key 并立即存入密码管理器；3 在额度/用量页确认免费额度到账；4 发一句「只回复 OK」测试；5 刷新账单页确认 0 元。墨点余额不足直接拒绝请求,不扣成负数;无充值入口即不扣费",
+  "note": "周/月免费池；测试期,官方未公布结束时间；数据风险：中:科研平台,数据政策未核实;保密资料脱敏（2026-12-07 官方页核验）"
+ },
+ "Runcrate": {
+  "url": "https://runcrate.ai/inference/free",
+  "steps": "1 打开官方入口注册/登录（GitHub登录免卡(账号≥30天);Google注册需绑卡）；2 在控制台 API Keys 页面创建 Key 并立即存入密码管理器；3 在额度/用量页确认免费额度到账；4 发一句「只回复 OK」测试；5 刷新账单页确认 0 元。只走GitHub路线;Google路线/开Extra usage后超额可能自动扣款",
+  "note": "周/月免费池；长期；数据风险：高:免费请求由第三方模型厂商处理;保密禁用（2026-12-07 官方页核验）"
+ },
+ "AxForge": {
+  "url": "https://axforge.ai/pricing/",
+  "steps": "1 打开官方入口注册/登录（需绑卡验证(不扣费)）；2 在控制台 API Keys 页面创建 Key 并立即存入密码管理器；3 在额度/用量页确认免费额度到账；4 发一句「只回复 OK」测试；5 刷新账单页确认 0 元。超额从预付余额扣,无余额拒绝;领前确认无自动充值",
+  "note": "周/月免费池；长期；数据风险：低:官方称提示词/补全仅内存处理不落盘不入日志不训练;欧盟托管（2026-12-07 官方页核验）"
+ },
+ "Vercel AI Gateway": {
+  "url": "https://vercel.com/docs/ai-gateway/pricing",
+  "steps": "1 打开官方入口注册/登录（Team账号+支付方式）；2 在控制台 API Keys 页面创建 Key 并立即存入密码管理器；3 在额度/用量页确认免费额度到账；4 发一句「只回复 OK」测试；5 刷新账单页确认 0 元。预付制;切勿购买credits否则失去免费层;免费模型限速429",
+  "note": "周/月免费池；长期;购买credits后月度免费永久停止；数据风险：中高:经第三方网关转发;ZDR为付费附加项,无ZDR时保密禁用（2026-12-07 官方页核验）"
+ },
+ "IBM watsonx.ai Lite": {
+  "url": "https://cloud.ibm.com/catalog/services/watsonxai-runtime",
+  "steps": "1 打开官方入口注册/登录（IBM Cloud账号(通常需支付信息);大陆个人资格未确认）；2 在控制台 API Keys 页面创建 Key 并立即存入密码管理器；3 在额度/用量页确认免费额度到账；4 发一句「只回复 OK」测试；5 刷新账单页确认 0 元。云账号绑卡;超限停服不自动扣费(以账单设置确认)",
+  "note": "周/月免费池；长期;30天不活跃Lite服务会被删；数据风险：低:IBM称不使用用户数据改进模型不转发第三方（2026-12-07 官方页核验）"
+ },
+ "阿里云百炼": {
+  "url": "https://help.aliyun.com/zh/model-studio/new-free-quota",
+  "steps": "1 打开官方入口注册/登录（实名首次开通,仅华北2(北京)）；2 在控制台 API Keys 页面创建 Key 并立即存入密码管理器；3 在额度/用量页确认免费额度到账；4 发一句「只回复 OK」测试；5 刷新账单页确认 0 元。用完默认转按量付费;必须手动开免费额度用完即停;夜间22:00-08:00四折是折扣非免费",
+  "note": "一次性额度；90天；数据风险：低(厂商直连)（2026-12-07 官方页核验）"
+ },
+ "百度千帆": {
+  "url": "https://cloud.baidu.com/doc/qianfan/s/Imi2rpirg",
+  "steps": "1 打开官方入口注册/登录（首次开通自动发放）；2 在控制台 API Keys 页面创建 Key 并立即存入密码管理器；3 在额度/用量页确认免费额度到账；4 发一句「只回复 OK」测试；5 刷新账单页确认 0 元。仅17指定服务在线推理;表外模型计费",
+  "note": "一次性额度；3个月；数据风险：低(厂商直连)（2026-12-07 官方页核验）"
+ },
+ "腾讯 TokenHub": {
+  "url": "https://cloud.tencent.com/document/product/1823/130053",
+  "steps": "1 打开官方入口注册/登录（实名开通后领取(国内站无冻结门槛)）；2 在控制台 API Keys 页面创建 Key 并立即存入密码管理器；3 在额度/用量页确认免费额度到账；4 发一句「只回复 OK」测试；5 刷新账单页确认 0 元。优先扣免费;未开后付费则用尽即停",
+  "note": "一次性额度；2026-12-31前领取；数据风险：低(厂商直连)（2026-12-07 官方页核验）"
+ },
+ "移动云 MoMA": {
+  "url": "https://ecloud.10086.cn/op-help-center/doc/article/92837",
+  "steps": "1 打开官方入口注册/登录（实名模型广场领取,同一身份限1次）；2 在控制台 API Keys 页面创建 Key 并立即存入密码管理器；3 在额度/用量页确认免费额度到账；4 发一句「只回复 OK」测试；5 刷新账单页确认 0 元。限流3000 Token/分;用完自动停不扣费",
+  "note": "一次性额度；活动到2026-12-31；数据风险：低(厂商直连)（2026-12-07 官方页核验）"
+ },
+ "讯飞 Spark-X2.6": {
+  "url": "https://maas.xfyun.cn/modelSquare",
+  "steps": "1 打开官方入口注册/登录（登录开通领取）；2 在控制台 API Keys 页面创建 Key 并立即存入密码管理器；3 在额度/用量页确认免费额度到账；4 发一句「只回复 OK」测试；5 刷新账单页确认 0 元。X2.6本体非永久免费;领取后看额度页与账单",
+  "note": "一次性额度；领取以详情页为准(有源称先到先得收口12-20,未获官方直证)；数据风险：低(厂商直连)（2026-12-07 官方页核验）"
+ },
+ "华为云 MaaS 免费服务": {
+  "url": "https://support.huaweicloud.com/flexus-solution-aislt/flexus_solution_004.html",
+  "steps": "1 打开官方入口注册/登录（在线推理-预置服务-免费服务页逐个领取额度）；2 在控制台 API Keys 页面创建 Key 并立即存入密码管理器；3 在额度/用量页确认免费额度到账；4 发一句「只回复 OK」测试；5 刷新账单页确认 0 元。额度用完需开通付费服务才继续;仅西南-贵阳一区域商用API",
+  "note": "一次性额度；以控制台为准；数据风险：中:含第三方模型,数据经华为+厂商;保密资料脱敏（2026-12-07 官方页核验）"
+ },
+ "华为云 AgentArts": {
+  "url": "https://support.huaweicloud.com/usermanual-agentarts0/agentarts_05_0186.html",
+  "steps": "1 打开官方入口注册/登录（激活AgentArts）；2 在控制台 API Keys 页面创建 Key 并立即存入密码管理器；3 在额度/用量页确认免费额度到账；4 发一句「只回复 OK」测试；5 刷新账单页确认 0 元。用完需开通MaaS付费模型",
+  "note": "一次性额度；以控制台为准；数据风险：中（2026-12-07 官方页核验）"
+ },
+ "网易有道智云体验金": {
+  "url": "https://ai.youdao.com/new/newuser-promotion.s",
+  "steps": "1 打开官方入口注册/登录（注册+实名+加客服微信）；2 在控制台 API Keys 页面创建 Key 并立即存入密码管理器；3 在额度/用量页确认免费额度到账；4 发一句「只回复 OK」测试；5 刷新账单页确认 0 元。预付体验金制,用完不自动扣银行卡",
+  "note": "一次性额度；以活动页为准；数据风险：低（2026-12-07 官方页核验）"
+ },
+ "天翼云息壤": {
+  "url": "https://www.ctyun.cn/developer/article/858027579121733",
+  "steps": "1 打开官方入口注册/登录（新老用户均可领）；2 在控制台 API Keys 页面创建 Key 并立即存入密码管理器；3 在额度/用量页确认免费额度到账；4 发一句「只回复 OK」测试；5 刷新账单页确认 0 元。到期后需开通按量或Token Plan",
+  "note": "一次性额度；以活动页为准；数据风险：中（2026-12-07 官方页核验）"
+ },
+ "国家超算 SCNet MaaS特惠第三期": {
+  "url": "https://www.scnet.cn/home/subject/maas/index.html",
+  "steps": "1 打开官方入口注册/登录（新客领取）；2 在控制台 API Keys 页面创建 Key 并立即存入密码管理器；3 在额度/用量页确认免费额度到账；4 发一句「只回复 OK」测试；5 刷新账单页确认 0 元。用尽自动扣现金余额;领取后先确认余额与扣费设置",
+  "note": "一次性额度；活动至2026-12-31；数据风险：低（2026-12-07 官方页核验）"
+ },
+ "Scaleway Generative APIs": {
+  "url": "https://www.scaleway.com/en/docs/generative-apis/faq/",
+  "steps": "1 打开官方入口注册/登录（需绑卡+KYC;巴黎托管）；2 在控制台 API Keys 页面创建 Key 并立即存入密码管理器；3 在额度/用量页确认免费额度到账；4 发一句「只回复 OK」测试；5 刷新账单页确认 0 元。第1000001个Token起自动计费,无硬停阈值只有告警;须设账单告警",
+  "note": "一次性额度；以控制台为准；数据风险：低:厂商称不训练处理后不保留(DPA未直读,保密使用前复核)（2026-12-07 官方页核验）"
+ },
+ "Nebius Builder Program": {
+  "url": "https://dev.nebius.com/builders",
+  "steps": "1 打开官方入口注册/登录（免费加入,邮箱验证,表单问GitHub资料）；2 在控制台 API Keys 页面创建 Key 并立即存入密码管理器；3 在额度/用量页确认免费额度到账；4 发一句「只回复 OK」测试；5 刷新账单页确认 0 元。仅学习/原型,禁止生产与营收用途;普通Token Factory账号需首付$25勿混淆",
+  "note": "一次性额度；90天；数据风险：待复核(训练条款未直读,保密使用前查条款)（2026-12-07 官方页核验）"
+ },
+ "AI21 Labs(Jamba)": {
+  "url": "https://docs.ai21.com/docs/usage-cost",
+  "steps": "1 打开官方入口注册/登录（注册自动发放）；2 在控制台 API Keys 页面创建 Key 并立即存入密码管理器；3 在额度/用量页确认免费额度到账；4 发一句「只回复 OK」测试；5 刷新账单页确认 0 元。到期后需绑支付才继续",
+  "note": "一次性额度；以控制台为准；数据风险：未核实（2026-12-07 官方页核验）"
+ },
+ "Novita AI(推荐返利)": {
+  "url": "https://blogs.novita.ai/free-llm-api-comparison-2026/",
+  "steps": "1 打开官方入口注册/登录（需他人推荐链接注册）；2 在控制台 API Keys 页面创建 Key 并立即存入密码管理器；3 在额度/用量页确认免费额度到账；4 发一句「只回复 OK」测试；5 刷新账单页确认 0 元。预付制,余额用完即停",
+  "note": "一次性额度；以活动页为准；数据风险：中:聚合平台;保密资料脱敏（2026-12-07 官方页核验）"
+ },
+ "Kimi 开放平台新人券": {
+  "url": "https://www.kimi.com/help/kimi-api/api-free-trial",
+  "steps": "1 打开官方入口注册/登录（大陆手机号+实名认证）；2 在控制台 API Keys 页面创建 Key 并立即存入密码管理器；3 在额度/用量页确认免费额度到账；4 发一句「只回复 OK」测试；5 刷新账单页确认 0 元。旗舰模型调用可能需先充值¥10解锁(K3.1 Pro快速开始口径);国际站需充值≥$1无免费层",
+  "note": "一次性额度；3个月；数据风险：低(厂商直连)（2026-12-07 官方页核验）"
+ },
+ "Baseten": {
+  "url": "https://baseten.co/pricing",
+  "steps": "1 打开官方入口注册/登录（注册新工作区）；2 在控制台 API Keys 页面创建 Key 并立即存入密码管理器；3 在额度/用量页确认免费额度到账；4 发一句「只回复 OK」测试；5 刷新账单页确认 0 元。无免费层;创业计划最高$25K+$2.5K为申请制",
+  "note": "一次性额度；以账单页为准；数据风险：低:官方称不训练客户内容,同步推理零留存（2026-12-07 官方页核验）"
+ }
 }

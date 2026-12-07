@@ -1,58 +1,83 @@
 # 免费 LLM API 一览（自动更新）
 
-生成：2026-12-06　上游数据：未知　有效提供商 34 个，免费模型 322 个
+生成：2026-12-07　上游数据：未知　有效提供商 59 个，免费模型 364 个
 
 | 提供商 | 地区 | 类型 | 免费模型 | 信用卡/验证 | 获取 Key |
 |---|---|---|---|---|---|
 | NVIDIA NIM | 🌐 海外 | 永久免费层 | 83 | 需手机验证 | [获取](poolside/laguna-xs-2.1；nvidia/nemotron-3.5-embed-1b；moonshotai/kimi-k2.6) |
 | ModelScope | 🇨🇳 国内 | 永久免费层 | 33 | 需注册 | [获取](deepseek-ai/DeepSeek-V4.1-Flash；nex-agi/Nex-N2.5-mini；nex-agi/Nex-N2.5-Pro) |
 | Cloudflare Workers AI | 🌐 海外 | 永久免费层 | 24 | 无需信用卡 | [获取](@cf/thinkingmachines/inkling-2-small；@cf/zai-org/glm-5.3；@cf/deepseek-ai/deepseek-v4.1-flash-1017) |
-| OpenRouter | 🌐 海外 | 可更新额度 | 23 | Free tier + $10 topup → 1K RPD | [获取](NVIDIA: Nemotron 3 Ultra (free)；Crouton Alpha；Baidu: ERNIE-5.5-Flash-Preview (free)) |
-| OpenCode Zen | 🌐 海外 | 永久免费层 | 22 | 需注册 | [获取](Mistral Large 4；DeepSeek V4.1 Flash；space-bunny-free) |
-| Kilo Code | 🌐 海外 | 永久免费层 | 18 | 无需信用卡 | [获取](dots-studio/dots-3-note-preview:free；recursive/flint-v1.0:free；xingchen-agi/xing4.0-29b-a4b:free) |
+| OpenRouter | 🌐 海外 | 可更新额度 | 23 | Free tier；累计购买$10后1000次/日 | [获取](NVIDIA: Nemotron 3 Ultra (free)；Crouton Alpha；Baidu: ERNIE-5.5-Flash-Preview (free)) |
+| Kilo Code | 🌐 海外 | 每日免费池 | 18 | 无需信用卡(匿名200次/小时) | [获取](Kilo Auto Free) |
+| OpenCode Zen | 🌐 海外 | 永久免费层 | 18 | 需注册 | [获取](MiMo-V2.6-Flash Free；DeepSeek V4.1 Flash Free；Iceman Free) |
 | Google Gemini | 🌐 海外 | 永久免费层 | 14 | 无需信用卡 | [获取](Gemini 4 Hydrogen；Gemini 3.8 Flash；Gemini 3.7 Flash) |
-| LLM7.io | 🌐 海外 | 永久免费层 | 11 | 无需信用卡 | [获取](GLM-5.3-Flash；DeepSeek V4 Pro；DeepSeek-V4-Flash-0731) |
-| Mistral AI | 🌐 海外 | 永久免费层 | 10 | 无需信用卡 | [获取](Codestral；Mistral Medium 3.5 (128B)；Mistral Small 4) |
+| LLM7.io | 🌐 海外 | 永久免费层 | 11 | 无需信用卡 | [获取](GLM-5.3-Flash；DeepSeek V4 Pro) |
 | Cohere | 🌐 海外 | 永久免费层 | 10 | 无需信用卡 | [获取](Command R7B Arabic；Command R+；Command R7B) |
 | Groq | 🌐 海外 | 永久免费层 | 9 | 无需信用卡 | [获取](GPT-OSS 20B；GPT-OSS Safeguard 20B；GPT-OSS 120B) |
 | OVHcloud AI Endpoints | 🌐 海外 | 永久免费层 | 8 | 无需信用卡 | [获取](Qwen3.8-27B；Qwen3.6-27B；Qwen3.5-9B) |
-| Agnes AI | 🌐 海外 | 永久免费层 | 6 | 无需信用卡 | [获取](agnes-video-2.5-flash；agnes-3.0-flash；agnes-2.5-flash) |
-| Aion Labs | 🌐 海外 | 永久免费层 | 4 | 无需信用卡 | [获取](aion-labs/aion-3.0-mini；aion-labs/aion-3.0；aion-labs/aion-2.0) |
+| Agnes AI | 🌐 海外 | 限时促销免费 | 6 | 无需信用卡 | [获取](agnes-video-2.5-flash；agnes-3.0-flash；agnes-2.5-flash) |
+| 腾讯 TokenHub | 🇨🇳 国内 | 一次性额度 | 6 | 实名开通后领取(国内站无冻结门槛) | [获取](Hy3；DeepSeek；GLM) |
+| 百度千帆 | 🇨🇳 国内 | 一次性额度 | 5 | 首次开通自动发放 | [获取](ERNIE；DeepSeek；Qwen3) |
+| 华为云 MaaS 免费服务 | 🇨🇳 国内 | 一次性额度 | 5 | 在线推理-预置服务-免费服务页逐个领取额度 | [获取](openPangu-2.0-Pro/Flash；GLM；DeepSeek) |
+| Aion Labs | 🌐 海外 | 永久免费层 | 4 | 需 Stripe 绑卡验证 | [获取](aion-labs/aion-3.0-mini；aion-labs/aion-3.0；aion-labs/aion-2.0) |
 | Gonka Broker | 🌐 海外 | 永久免费层 | 4 | 无需信用卡 | [获取](zai-org/GLM-5.3-Flash；deepseek-ai/DeepSeek-V4-Flash-0731；MiniMaxAI/MiniMax-M2.7) |
-| Z AI (Zhipu AI) | 🇨🇳 国内 | 永久免费层 | 4 | 无需信用卡 | [获取](GLM-4.7-Flash；GLM-4.6V-Flash；GLM-4.5-Air) |
+| Z AI (Zhipu AI) | 🇨🇳 国内 | 永久免费层 | 4 | 无需信用卡 | [获取](GLM-4.7-Flash；GLM-4.6V-Flash) |
+| Inpherio | 🌐 海外 | 每日免费池 | 4 | 邮箱验证,无需绑卡 | [获取](Qwen3.5 2B/0.8B；Granite 3.3 2B；嵌入) |
+| Requesty | 🌐 海外 | 每日免费池 | 4 | 注册,无需绑卡 | [获取](零价模型(Gemma；Nemotron；DeepSeek) |
+| 讯飞星火 Spark 小模型 | 🇨🇳 国内 | 永久免费层 | 4 | 登录星辰MaaS开通模型/建应用 | [获取](Spark-X2.5-1.7B；Spark-X2.6-4B；Spark-X2.6-1.7B) |
+| 书生·端砚墨点计划(上海AI实验室) | 🇨🇳 国内 | 周/月免费池 | 4 | 注册即领,免绑卡;最多10个Key;Key只显示一次 | [获取](书生-S2；Atria-Dawn-Preview；Agents-A1(0墨点限时免费)) |
+| Runcrate | 🌐 海外 | 周/月免费池 | 4 | GitHub登录免卡(账号≥30天);Google注册需绑卡 | [获取](DeepSeek-V4.1-Flash；GLM-5.3/Flash；Qwen3.8-Flash) |
 | Perch AI | 🌐 海外 | 永久免费层 | 3 | 无需信用卡 | [获取](Crouton Alpha；DeepSeek V4.1 Flash 1017；GLM 5.3 Flash) |
-| Pollinations | 🌐 海外 | 免费层-S | 3 | 多源确认 | [获取](Pollinations) |
-| Kiro AI | 🌐 海外 | 免费层-S | 3 | 多源确认 | [获取](Kiro AI) |
-| Together AI | 🌐 海外 | 免费层-S | 3 | 多源确认 | [获取](Together AI) |
-| Chutes.ai | 🌐 海外 | 永久免费层 | 2 | 无需信用卡 | [获取](DeepSeek-R1；Llama 3.1 70B) |
-| Grok (xAI) | 🌐 海外 | 永久免费层 | 2 | 需注册 | [获取](Grok-2 Mini；Grok-2) |
-| SiliconFlow | 🇨🇳 国内 | 永久免费层 | 2 | 无需信用卡 | [获取](tencent/Hunyuan-MT-7B；XingChenAGI/Xing4.0-29B) |
-| Ollama Cloud | 🌐 海外 | 永久免费层 | 2 | 无需信用卡 | [获取](deepseek-v4-pro；minimax-m3) |
-| Cline | 🌐 海外 | 永久免费层 | 2 | 需注册 | [获取](Nemotron 3.5 Lightning；cline-free/nemotron-3.5-super-vl) |
-| GitHub Models | 🌐 海外 | 免费层-S | 2 | 多源确认 | [获取](GitHub Models) |
-| Hyperbolic | 🌐 海外 | 免费层-S | 2 | 多源确认 | [获取](Hyperbolic) |
-| Anthropic | 🌐 海外 | 免费层-S | 2 | 多源确认 | [获取](Anthropic) |
-| Fireworks | 🌐 海外 | 免费层-S | 2 | 多源确认 | [获取](Fireworks AI) |
-| OpenAI | 🌐 海外 | 免费层-S | 2 | 多源确认 | [获取](OpenAI) |
-| NLP Cloud | 🌐 海外 | 免费层-S | 2 | 多源确认 | [获取](NLP Cloud) |
-| Upstage | 🌐 海外 | 免费层-S | 2 | 多源确认 | [获取](Upstage) |
-| DeepSeek | 🇨🇳 国内 | 免费层-S | 2 | 多源确认 | [获取](DeepSeek) |
-| Modal | 🌐 海外 | 免费层-S | 1 | 多源确认 | [获取](Modal) |
+| Kiro AI | 🌐 海外 | 月免费池 | 3 | 需注册 | [获取](Kiro Free) |
+| Pollinations | 🌐 海外 | 每日免费池 | 3 | 无需信用卡 | [获取](Pollinations) |
+| SEA-LION(AI Singapore) | 🌐 海外 | 每日免费池 | 3 | Google登录领1个Trial Key | [获取](Qwen-SEA-LION-v4.5-27B；Llama-SEA-LION-v3.5-70B；SEA-Guard) |
+| 阿里云百炼 | 🇨🇳 国内 | 一次性额度 | 3 | 实名首次开通,仅华北2(北京) | [获取](Qwen；DeepSeek；Kimi等(逐模型查定价表)) |
+| SiliconFlow | 🇨🇳 国内 | 永久免费层+限时活动 | 2 | 需实名认证 | [获取](XingChenAGI/Xing4.1-Preview；Qwen/Qwen2.5-7B-Instruct；Qwen/Qwen3-8B) |
+| Cline | 🌐 海外 | 客户端限定免费 | 2 | 需注册 | [获取](Nemotron 3.5 Lightning；cline-free/nemotron-3.5-super-vl) |
+| Hyperbolic | 🌐 海外 | 一次性额度 | 2 | 需注册 | [获取](Hyperbolic) |
+| NLP Cloud | 🌐 海外 | 一次性额度 | 2 | 需注册(后付费,须设上限) | [获取](NLP Cloud) |
+| Upstage | 🌐 海外 | 一次性额度 | 2 | 需注册 | [获取](Solar) |
+| 美团 LongCat | 🇨🇳 国内 | 每日免费池 | 2 | 注册建Key | [获取](LongCat-Flash-Lite；LongCat-Flash-Chat) |
+| 商汤 SenseNova Token Plan | 🇨🇳 国内 | 每日免费池 | 2 | 注册建Key(最多20个) | [获取](SenseNova 6.8 Flash Lite；U1 Fast) |
+| 快手 KAT-Coder-Air | 🇨🇳 国内 | 永久免费层 | 2 | 实名开通万擎建推理点 | [获取](KAT-Coder-Air V1；KAT-Coder-Exp-72B) |
+| 白山智算免费模型 | 🇨🇳 国内 | 永久免费层 | 2 | 注册实名 | [获取](bge-m3；bge-reranker-v2-m3等) |
+| StepFun Model Lab 实验模型 | 🇨🇳 国内 | 永久免费层 | 2 | 注册 | [获取](step-5-preview；step-gui) |
+| Token Harbor | 🌐 海外 | 周/月免费池 | 2 | 注册建Key免绑卡 | [获取](deepseek-v4.1-flash:free；mimo-v2.6-flash:free) |
+| 腾讯 EdgeOne Makers | 🇨🇳 国内 | 周/月免费池 | 2 | 腾讯云账号建项目 | [获取](Hy3；DeepSeek等内置模型) |
+| AxForge | 🌐 海外 | 周/月免费池 | 2 | 需绑卡验证(不扣费) | [获取](qwen3.8-27b；glm-5.3-flash等) |
+| 七牛云 Conatus Free | 🇨🇳 国内 | 每日免费池 | 1 | 注册+实名认证 | [获取](qiniu/conatus-free) |
+| AMD Radeon Cloud Token Factory | 🌐 海外 | 每日免费池 | 1 | 注册验证建rc- Key | [获取](平台选定模型(如DeepSeek-V4-Flash)) |
+| 模力方舟 Moark | 🇨🇳 国内 | 每日免费池 | 1 | Gitee登录建免费令牌 | [获取](模型广场精选模型) |
+| 天翼AI星辰 Xing4.1-Preview 10亿券 | 🇨🇳 国内 | 限时活动 | 1 | 实名领券兑换 | [获取](Xing4.1-Preview) |
+| Vercel AI Gateway | 🌐 海外 | 周/月免费池 | 1 | Team账号+支付方式 | [获取](free-tier模型子集) |
+| IBM watsonx.ai Lite | 🌐 海外 | 周/月免费池 | 1 | IBM Cloud账号(通常需支付信息);大陆个人资格未确认 | [获取](watsonx模型目录) |
+| 移动云 MoMA | 🇨🇳 国内 | 一次性额度 | 1 | 实名模型广场领取,同一身份限1次 | [获取](自营模型(部分除外)) |
+| 讯飞 Spark-X2.6 | 🇨🇳 国内 | 一次性额度 | 1 | 登录开通领取 | [获取](Spark-X2.6) |
+| 华为云 AgentArts | 🇨🇳 国内 | 一次性额度 | 1 | 激活AgentArts | [获取](预置模型) |
+| 网易有道智云体验金 | 🇨🇳 国内 | 一次性额度 | 1 | 注册+实名+加客服微信 | [获取](大模型API/有道TokenPlan(适用范围待确认)) |
+| 天翼云息壤 | 🇨🇳 国内 | 一次性额度 | 1 | 新老用户均可领 | [获取](息壤模型) |
+| 国家超算 SCNet MaaS特惠第三期 | 🇨🇳 国内 | 一次性额度 | 1 | 新客领取 | [获取](GLM-5.3-Flash) |
+| Scaleway Generative APIs | 🌐 海外 | 一次性额度 | 1 | 需绑卡+KYC;巴黎托管 | [获取](目录模型) |
+| Nebius Builder Program | 🌐 海外 | 一次性额度 | 1 | 免费加入,邮箱验证,表单问GitHub资料 | [获取](Token Factory模型) |
+| AI21 Labs(Jamba) | 🌐 海外 | 一次性额度 | 1 | 注册自动发放 | [获取](Jamba系列) |
+| Novita AI(推荐返利) | 🇨🇳 国内 | 一次性额度 | 1 | 需他人推荐链接注册 | [获取](目录模型) |
+| Kimi 开放平台新人券 | 🇨🇳 国内 | 一次性额度 | 1 | 大陆手机号+实名认证 | [获取](Kimi K3.1 Pro/K3(适用范围口径冲突)) |
+| Baseten | 🌐 海外 | 一次性额度 | 1 | 注册新工作区 | [获取](目录模型) |
 
 ## 最近变更
 
-- 2026-12-06 **模型数变化** NVIDIA NIM：82 → 83
-- 2026-12-06 **模型数变化** OpenRouter：22 → 23
-- 2026-12-05 **免费模型消失** 1 个：OpenRouter|flint-v1.0
-- 2026-12-05 **新增免费模型** 2 个：NVIDIA NIM|nemotron-3.5-embed-1b、OpenRouter|tinsel-alpha
-- 2026-12-05 **模型数变化** OpenRouter：19 → 22
-- 2026-12-04 **新增免费模型** 2 个：NVIDIA NIM|inkling-2-small、OpenRouter|particle-1
-- 2026-12-03 **免费模型消失** 1 个：OpenRouter|particle-1
-- 2026-12-03 **新增免费模型** 2 个：OpenRouter|flint-latest、OpenRouter|flint-v1.1
-- 2026-12-01 **免费模型消失** 15 个：NVIDIA NIM|cosmos-reason2-8b、NVIDIA NIM|cosmos-transfer2_5-2b、NVIDIA NIM|deepseek-v4.1-flash、NVIDIA NIM|diffusiongemma-26b-a4b-it、NVIDIA NIM|gemma-3-12b-it、NVIDIA NIM|gemma-3-4b-it、NVIDIA NIM|gemma-4-
-- 2026-12-01 **新增免费模型** 4 个：NVIDIA NIM|ising-calibration-1.5-31b、NVIDIA NIM|nemotron-3.5-bolt-e4b、NVIDIA NIM|riva-translate-4b-instruct-v2、OpenRouter|toolcall
-- 2026-11-29 **免费模型消失** 3 个：Groq|llama-prompt-guard-2-22m、Groq|llama-prompt-guard-2-86m、Groq|qwen3.8-27b
-- 2026-11-29 **新增免费模型** 5 个：Groq|gpt-oss-120b、Groq|gpt-oss-20b、Groq|gpt-oss-safeguard-20b、NVIDIA NIM|kimi-k3.1-pro、NVIDIA NIM|mistral-large-4-1t-a52b
-- 2026-11-29 **模型数变化** Groq：6 → 9
-- 2026-11-29 **模型数变化** OpenRouter：20 → 19
-- 2026-11-28 **免费模型消失** 1 个：NVIDIA NIM|kimi-k3.1-pro
+- 2026-12-07 **免费模型消失** 13 个：Chutes.ai|deepseek-r1、Chutes.ai|meta-llama-3.1-70b-instruct、Grok (xAI)|grok-2、Grok (xAI)|grok-2-mini、Mistral AI|codestral、Mistral AI|labs-leanstral-1-5-1、Mistral AI|mistral-medium-3-5-128b、Mistral AI|
+- 2026-12-07 **新增免费模型** 3 个：OpenCode Zen|deepseek-v4.1-flash-free、OpenCode Zen|iceman-free、OpenCode Zen|mimo-v2.6-flash-free
+- 2026-12-07 **模型数变化** OpenCode Zen：22 → 18
+- 2026-12-07 **新增提供商** 七牛云 Conatus Free：1 个免费模型，注册+实名认证
+- 2026-12-07 **新增提供商** 美团 LongCat：2 个免费模型，注册建Key
+- 2026-12-07 **新增提供商** 商汤 SenseNova Token Plan：2 个免费模型，注册建Key(最多20个)
+- 2026-12-07 **新增提供商** AMD Radeon Cloud Token Factory：1 个免费模型，注册验证建rc- Key
+- 2026-12-07 **新增提供商** 模力方舟 Moark：1 个免费模型，Gitee登录建免费令牌
+- 2026-12-07 **新增提供商** Inpherio：4 个免费模型，邮箱验证,无需绑卡
+- 2026-12-07 **新增提供商** SEA-LION(AI Singapore)：3 个免费模型，Google登录领1个Trial Key
+- 2026-12-07 **新增提供商** Requesty：4 个免费模型，注册,无需绑卡
+- 2026-12-07 **新增提供商** 讯飞星火 Spark 小模型：4 个免费模型，登录星辰MaaS开通模型/建应用
+- 2026-12-07 **新增提供商** 快手 KAT-Coder-Air：2 个免费模型，实名开通万擎建推理点
+- 2026-12-07 **新增提供商** 白山智算免费模型：2 个免费模型，注册实名
+- 2026-12-07 **新增提供商** StepFun Model Lab 实验模型：2 个免费模型，注册

@@ -1,0 +1,1007 @@
+{
+ "_meta": {
+  "date": "2026-12-07",
+  "source": "Muse 三轮官方页核实（V1 2026-12-05 / V2 2026-12-05 / V3 2026-12-07）",
+  "note": "网关目录仅作线索；本文件条目均回厂商官方页核实。remove=官方已证伪的免费说法；correct=修正上游字段；add=上游缺失的已核实提供商。"
+ },
+ "remove": {
+  "Mistral AI": "官方免费 API 已取消（2026-12-07 官方页复核）",
+  "Together AI": "无免费层/注册金（官方页复核）",
+  "Chutes.ai": "无免费层，调用返回 402（实测）",
+  "GitHub Models": "已于 2026-07-30 退役",
+  "Ollama Cloud": "免费额度已取消",
+  "Fireworks": "无免费层（官方页复核）",
+  "DeepSeek": "官方 API 无公开免费额度",
+  "Anthropic": "无免费 API 层",
+  "OpenAI": "无免费 API 层（数据共享活动已结束）",
+  "Grok (xAI)": "无现行免费 API 层",
+  "Modal": "$30 为计算额度，非 LLM API 免费池"
+ },
+ "correct": {
+  "SiliconFlow": {
+   "tier": "永久免费层+限时活动",
+   "card": "需实名认证",
+   "top": [
+    [
+     "XingChenAGI/Xing4.1-Preview",
+     "free",
+     "text",
+     "免费至2026-12-15"
+    ],
+    [
+     "Qwen/Qwen2.5-7B-Instruct",
+     "free",
+     "text",
+     "¥0"
+    ],
+    [
+     "Qwen/Qwen3-8B",
+     "free",
+     "text",
+     "¥0"
+    ]
+   ]
+  },
+  "Z AI (Zhipu AI)": {
+   "top": [
+    [
+     "GLM-4.7-Flash",
+     "free",
+     "text",
+     "免费"
+    ],
+    [
+     "GLM-4.6V-Flash",
+     "free",
+     "text",
+     "免费"
+    ]
+   ]
+  },
+  "Aion Labs": {
+   "card": "需 Stripe 绑卡验证"
+  },
+  "Agnes AI": {
+   "tier": "限时促销免费",
+   "card": "无需信用卡"
+  },
+  "LLM7.io": {
+   "top": [
+    [
+     "GLM-5.3-Flash",
+     "free",
+     "text",
+     "10万Token/日"
+    ],
+    [
+     "DeepSeek V4 Pro",
+     "free",
+     "text",
+     "10万Token/日"
+    ]
+   ]
+  },
+  "OpenRouter": {
+   "card": "Free tier；累计购买$10后1000次/日"
+  },
+  "Kiro AI": {
+   "tier": "月免费池",
+   "card": "需注册",
+   "top": [
+    [
+     "Kiro Free",
+     "free",
+     "text",
+     "50 credits/月"
+    ]
+   ]
+  },
+  "Hyperbolic": {
+   "tier": "一次性额度",
+   "card": "需注册",
+   "top": [
+    [
+     "Hyperbolic",
+     "free",
+     "text",
+     "$1体验金"
+    ]
+   ]
+  },
+  "NLP Cloud": {
+   "tier": "一次性额度",
+   "card": "需注册(后付费,须设上限)",
+   "top": [
+    [
+     "NLP Cloud",
+     "free",
+     "text",
+     "$15体验金"
+    ]
+   ]
+  },
+  "Upstage": {
+   "tier": "一次性额度",
+   "card": "需注册",
+   "top": [
+    [
+     "Solar",
+     "free",
+     "text",
+     "$10(待复核)"
+    ]
+   ]
+  },
+  "Cline": {
+   "tier": "客户端限定免费",
+   "card": "需注册"
+  },
+  "Kilo Code": {
+   "tier": "每日免费池",
+   "card": "无需信用卡(匿名200次/小时)",
+   "top": [
+    [
+     "Kilo Auto Free",
+     "free",
+     "text",
+     "匿名200次/小时·可能路由训练型厂商"
+    ]
+   ]
+  },
+  "Pollinations": {
+   "tier": "每日免费池",
+   "card": "无需信用卡",
+   "top": [
+    [
+     "Pollinations",
+     "free",
+     "text",
+     "100条/日·缓存公开"
+    ]
+   ]
+  }
+ },
+ "add": [
+  {
+   "name": "七牛云 Conatus Free",
+   "tier": "每日免费池",
+   "models": 1,
+   "card": "注册+实名认证",
+   "ctx": "",
+   "mod": "text",
+   "key": "https://www.qiniu.com/ai/free-models/conatus-2026",
+   "base": "https://api.qnaigc.com/v1",
+   "top": [
+    [
+     "qiniu/conatus-free",
+     "free",
+     "text",
+     "每日1亿Token(单笔充值>100元升10亿/日,不建议为此充值)"
+    ]
+   ]
+  },
+  {
+   "name": "美团 LongCat",
+   "tier": "每日免费池",
+   "models": 2,
+   "card": "注册建Key",
+   "ctx": "",
+   "mod": "text",
+   "key": "https://longcat.chat/platform/",
+   "base": "",
+   "top": [
+    [
+     "LongCat-Flash-Lite",
+     "free",
+     "text",
+     "Flash-Lite每日5000万Token;其他模型共享500万/日(多源口径"
+    ],
+    [
+     "LongCat-Flash-Chat",
+     "free",
+     "text",
+     "Flash-Lite每日5000万Token;其他模型共享500万/日(多源口径"
+    ]
+   ]
+  },
+  {
+   "name": "商汤 SenseNova Token Plan",
+   "tier": "每日免费池",
+   "models": 2,
+   "card": "注册建Key(最多20个)",
+   "ctx": "",
+   "mod": "text",
+   "key": "https://www.sensetime.com/cn/faq",
+   "base": "",
+   "top": [
+    [
+     "SenseNova 6.8 Flash Lite",
+     "free",
+     "text",
+     "每模型每5小时1500次"
+    ],
+    [
+     "U1 Fast",
+     "free",
+     "text",
+     "每模型每5小时1500次"
+    ]
+   ]
+  },
+  {
+   "name": "AMD Radeon Cloud Token Factory",
+   "tier": "每日免费池",
+   "models": 1,
+   "card": "注册验证建rc- Key",
+   "ctx": "",
+   "mod": "text",
+   "key": "https://amd-aim.github.io/radeon-cloud-docs/guides/token-factory/",
+   "base": "",
+   "top": [
+    [
+     "平台选定模型(如DeepSeek-V4-Flash)",
+     "free",
+     "text",
+     "每日pts上限(具体数官方不公布,看控制台)"
+    ]
+   ]
+  },
+  {
+   "name": "模力方舟 Moark",
+   "tier": "每日免费池",
+   "models": 1,
+   "card": "Gitee登录建免费令牌",
+   "ctx": "",
+   "mod": "text",
+   "key": "https://moark.ai/docs/getting-started",
+   "base": "",
+   "top": [
+    [
+     "模型广场精选模型",
+     "free",
+     "text",
+     "每账号100次/天(全模型合计)"
+    ]
+   ]
+  },
+  {
+   "name": "Inpherio",
+   "tier": "每日免费池",
+   "models": 4,
+   "card": "邮箱验证,无需绑卡",
+   "ctx": "",
+   "mod": "text",
+   "key": "https://inpherio.co.uk/free-models",
+   "base": "",
+   "top": [
+    [
+     "Qwen3.5 2B/0.8B",
+     "free",
+     "text",
+     "100次免费调用/日(全免费模型合计)+每模型50次/小时;单并发"
+    ],
+    [
+     "Granite 3.3 2B",
+     "free",
+     "text",
+     "100次免费调用/日(全免费模型合计)+每模型50次/小时;单并发"
+    ],
+    [
+     "嵌入",
+     "free",
+     "text",
+     "100次免费调用/日(全免费模型合计)+每模型50次/小时;单并发"
+    ]
+   ]
+  },
+  {
+   "name": "SEA-LION(AI Singapore)",
+   "tier": "每日免费池",
+   "models": 3,
+   "card": "Google登录领1个Trial Key",
+   "ctx": "",
+   "mod": "text",
+   "key": "https://docs.sea-lion.ai",
+   "base": "",
+   "top": [
+    [
+     "Qwen-SEA-LION-v4.5-27B",
+     "free",
+     "text",
+     "10次/分钟/用户,无公布日额度"
+    ],
+    [
+     "Llama-SEA-LION-v3.5-70B",
+     "free",
+     "text",
+     "10次/分钟/用户,无公布日额度"
+    ],
+    [
+     "SEA-Guard",
+     "free",
+     "text",
+     "10次/分钟/用户,无公布日额度"
+    ]
+   ]
+  },
+  {
+   "name": "Requesty",
+   "tier": "每日免费池",
+   "models": 4,
+   "card": "注册,无需绑卡",
+   "ctx": "",
+   "mod": "text",
+   "key": "https://www.requesty.ai/pricing",
+   "base": "",
+   "top": [
+    [
+     "零价模型(Gemma",
+     "free",
+     "text",
+     "200次/天(仅免费模型)"
+    ],
+    [
+     "Nemotron",
+     "free",
+     "text",
+     "200次/天(仅免费模型)"
+    ],
+    [
+     "DeepSeek",
+     "free",
+     "text",
+     "200次/天(仅免费模型)"
+    ]
+   ]
+  },
+  {
+   "name": "讯飞星火 Spark 小模型",
+   "tier": "永久免费层",
+   "models": 4,
+   "card": "登录星辰MaaS开通模型/建应用",
+   "ctx": "",
+   "mod": "text",
+   "key": "https://xinhuo.xfyun.cn/sparkapi",
+   "base": "",
+   "top": [
+    [
+     "Spark-X2.5-1.7B",
+     "free",
+     "text",
+     "X2.5-1.7B推理0元(未承诺永久);X2.6-4B等限时免费0元"
+    ],
+    [
+     "Spark-X2.6-4B",
+     "free",
+     "text",
+     "X2.5-1.7B推理0元(未承诺永久);X2.6-4B等限时免费0元"
+    ],
+    [
+     "Spark-X2.6-1.7B",
+     "free",
+     "text",
+     "X2.5-1.7B推理0元(未承诺永久);X2.6-4B等限时免费0元"
+    ]
+   ]
+  },
+  {
+   "name": "快手 KAT-Coder-Air",
+   "tier": "永久免费层",
+   "models": 2,
+   "card": "实名开通万擎建推理点",
+   "ctx": "",
+   "mod": "text",
+   "key": "https://www.streamlake.com/product/kat-coder",
+   "base": "",
+   "top": [
+    [
+     "KAT-Coder-Air V1",
+     "free",
+     "text",
+     "永久免费API(Pro新客2000万Token口径多源)"
+    ],
+    [
+     "KAT-Coder-Exp-72B",
+     "free",
+     "text",
+     "永久免费API(Pro新客2000万Token口径多源)"
+    ]
+   ]
+  },
+  {
+   "name": "白山智算免费模型",
+   "tier": "永久免费层",
+   "models": 2,
+   "card": "注册实名",
+   "ctx": "",
+   "mod": "text",
+   "key": "http://ai.baishan.com/website/model-api",
+   "base": "",
+   "top": [
+    [
+     "bge-m3",
+     "free",
+     "text",
+     "多款模型0元;注册实名150元券(300元首调用券2026-03-16起暂停)"
+    ],
+    [
+     "bge-reranker-v2-m3等",
+     "free",
+     "text",
+     "多款模型0元;注册实名150元券(300元首调用券2026-03-16起暂停)"
+    ]
+   ]
+  },
+  {
+   "name": "StepFun Model Lab 实验模型",
+   "tier": "永久免费层",
+   "models": 2,
+   "card": "注册",
+   "ctx": "",
+   "mod": "text",
+   "key": "https://platform.stepfun.com",
+   "base": "",
+   "top": [
+    [
+     "step-5-preview",
+     "free",
+     "text",
+     "免费开放(并发1,不保证在线);stepaudio-3-realtime/cha"
+    ],
+    [
+     "step-gui",
+     "free",
+     "text",
+     "免费开放(并发1,不保证在线);stepaudio-3-realtime/cha"
+    ]
+   ]
+  },
+  {
+   "name": "天翼AI星辰 Xing4.1-Preview 10亿券",
+   "tier": "限时活动",
+   "models": 1,
+   "card": "实名领券兑换",
+   "ctx": "",
+   "mod": "text",
+   "key": "https://www.teleai.com.cn/",
+   "base": "",
+   "top": [
+    [
+     "Xing4.1-Preview",
+     "free",
+     "text",
+     "10亿Token资源包券(每账号限领一次,仅主账号)"
+    ]
+   ]
+  },
+  {
+   "name": "Token Harbor",
+   "tier": "周/月免费池",
+   "models": 2,
+   "card": "注册建Key免绑卡",
+   "ctx": "",
+   "mod": "text",
+   "key": "https://tokenharbor.ai/pricing",
+   "base": "",
+   "top": [
+    [
+     "deepseek-v4.1-flash:free",
+     "free",
+     "text",
+     "免费档滚动7天重置(大小未公布);60 RPM"
+    ],
+    [
+     "mimo-v2.6-flash:free",
+     "free",
+     "text",
+     "免费档滚动7天重置(大小未公布);60 RPM"
+    ]
+   ]
+  },
+  {
+   "name": "腾讯 EdgeOne Makers",
+   "tier": "周/月免费池",
+   "models": 2,
+   "card": "腾讯云账号建项目",
+   "ctx": "",
+   "mod": "text",
+   "key": "https://cloud.tencent.com/product/makers",
+   "base": "",
+   "top": [
+    [
+     "Hy3",
+     "free",
+     "text",
+     "内置模型50万Token/月"
+    ],
+    [
+     "DeepSeek等内置模型",
+     "free",
+     "text",
+     "内置模型50万Token/月"
+    ]
+   ]
+  },
+  {
+   "name": "书生·端砚墨点计划(上海AI实验室)",
+   "tier": "周/月免费池",
+   "models": 4,
+   "card": "注册即领,免绑卡;最多10个Key;Key只显示一次",
+   "ctx": "",
+   "mod": "text",
+   "key": "https://discovery.intern-ai.org.cn/token-plan/home",
+   "base": "",
+   "top": [
+    [
+     "书生-S2",
+     "free",
+     "text",
+     "测试期每月赠送墨点(官方未公布每月墨点数,登录后看余额;第三方实测10墨点/月)"
+    ],
+    [
+     "Atria-Dawn-Preview",
+     "free",
+     "text",
+     "测试期每月赠送墨点(官方未公布每月墨点数,登录后看余额;第三方实测10墨点/月)"
+    ],
+    [
+     "Agents-A1(0墨点限时免费)",
+     "free",
+     "text",
+     "测试期每月赠送墨点(官方未公布每月墨点数,登录后看余额;第三方实测10墨点/月)"
+    ]
+   ]
+  },
+  {
+   "name": "Runcrate",
+   "tier": "周/月免费池",
+   "models": 4,
+   "card": "GitHub登录免卡(账号≥30天);Google注册需绑卡",
+   "ctx": "",
+   "mod": "text",
+   "key": "https://runcrate.ai/inference/free",
+   "base": "",
+   "top": [
+    [
+     "DeepSeek-V4.1-Flash",
+     "free",
+     "text",
+     "5个开放模型周额度(额度量未公布,控制台可见)"
+    ],
+    [
+     "GLM-5.3/Flash",
+     "free",
+     "text",
+     "5个开放模型周额度(额度量未公布,控制台可见)"
+    ],
+    [
+     "Qwen3.8-Flash",
+     "free",
+     "text",
+     "5个开放模型周额度(额度量未公布,控制台可见)"
+    ]
+   ]
+  },
+  {
+   "name": "AxForge",
+   "tier": "周/月免费池",
+   "models": 2,
+   "card": "需绑卡验证(不扣费)",
+   "ctx": "",
+   "mod": "text",
+   "key": "https://axforge.ai/pricing/",
+   "base": "",
+   "top": [
+    [
+     "qwen3.8-27b",
+     "free",
+     "text",
+     "每30天300万免费Token"
+    ],
+    [
+     "glm-5.3-flash等",
+     "free",
+     "text",
+     "每30天300万免费Token"
+    ]
+   ]
+  },
+  {
+   "name": "Vercel AI Gateway",
+   "tier": "周/月免费池",
+   "models": 1,
+   "card": "Team账号+支付方式",
+   "ctx": "",
+   "mod": "text",
+   "key": "https://vercel.com/docs/ai-gateway/pricing",
+   "base": "",
+   "top": [
+    [
+     "free-tier模型子集",
+     "free",
+     "text",
+     "$5/月免费额度(零加价,按厂商标价)"
+    ]
+   ]
+  },
+  {
+   "name": "IBM watsonx.ai Lite",
+   "tier": "周/月免费池",
+   "models": 1,
+   "card": "IBM Cloud账号(通常需支付信息);大陆个人资格未确认",
+   "ctx": "",
+   "mod": "text",
+   "key": "https://cloud.ibm.com/catalog/services/watsonxai-runtime",
+   "base": "",
+   "top": [
+    [
+     "watsonx模型目录",
+     "free",
+     "text",
+     "30万Token/月+20容量单元小时/月;2请求/秒"
+    ]
+   ]
+  },
+  {
+   "name": "阿里云百炼",
+   "tier": "一次性额度",
+   "models": 3,
+   "card": "实名首次开通,仅华北2(北京)",
+   "ctx": "",
+   "mod": "text",
+   "key": "https://help.aliyun.com/zh/model-studio/new-free-quota",
+   "base": "",
+   "top": [
+    [
+     "Qwen",
+     "free",
+     "text",
+     "每模型通常100万Token(70+模型合计7000万+);qwen4-max/"
+    ],
+    [
+     "DeepSeek",
+     "free",
+     "text",
+     "每模型通常100万Token(70+模型合计7000万+);qwen4-max/"
+    ],
+    [
+     "Kimi等(逐模型查定价表)",
+     "free",
+     "text",
+     "每模型通常100万Token(70+模型合计7000万+);qwen4-max/"
+    ]
+   ]
+  },
+  {
+   "name": "百度千帆",
+   "tier": "一次性额度",
+   "models": 5,
+   "card": "首次开通自动发放",
+   "ctx": "",
+   "mod": "text",
+   "key": "https://cloud.baidu.com/doc/qianfan/s/Imi2rpirg",
+   "base": "",
+   "top": [
+    [
+     "ERNIE",
+     "free",
+     "text",
+     "17服务各100万Token"
+    ],
+    [
+     "DeepSeek",
+     "free",
+     "text",
+     "17服务各100万Token"
+    ],
+    [
+     "Qwen3",
+     "free",
+     "text",
+     "17服务各100万Token"
+    ]
+   ]
+  },
+  {
+   "name": "腾讯 TokenHub",
+   "tier": "一次性额度",
+   "models": 6,
+   "card": "实名开通后领取(国内站无冻结门槛)",
+   "ctx": "",
+   "mod": "text",
+   "key": "https://cloud.tencent.com/document/product/1823/130053",
+   "base": "",
+   "top": [
+    [
+     "Hy3",
+     "free",
+     "text",
+     "语言/多模态模型各100万Token"
+    ],
+    [
+     "DeepSeek",
+     "free",
+     "text",
+     "语言/多模态模型各100万Token"
+    ],
+    [
+     "GLM",
+     "free",
+     "text",
+     "语言/多模态模型各100万Token"
+    ]
+   ]
+  },
+  {
+   "name": "移动云 MoMA",
+   "tier": "一次性额度",
+   "models": 1,
+   "card": "实名模型广场领取,同一身份限1次",
+   "ctx": "",
+   "mod": "text",
+   "key": "https://ecloud.10086.cn/op-help-center/doc/article/92837",
+   "base": "",
+   "top": [
+    [
+     "自营模型(部分除外)",
+     "free",
+     "text",
+     "2500万Token"
+    ]
+   ]
+  },
+  {
+   "name": "讯飞 Spark-X2.6",
+   "tier": "一次性额度",
+   "models": 1,
+   "card": "登录开通领取",
+   "ctx": "",
+   "mod": "text",
+   "key": "https://maas.xfyun.cn/modelSquare",
+   "base": "",
+   "top": [
+    [
+     "Spark-X2.6",
+     "free",
+     "text",
+     "免费领10亿Token额度"
+    ]
+   ]
+  },
+  {
+   "name": "华为云 MaaS 免费服务",
+   "tier": "一次性额度",
+   "models": 5,
+   "card": "在线推理-预置服务-免费服务页逐个领取额度",
+   "ctx": "",
+   "mod": "text",
+   "key": "https://support.huaweicloud.com/flexus-solution-aislt/flexus_solution_004.html",
+   "base": "",
+   "top": [
+    [
+     "openPangu-2.0-Pro/Flash",
+     "free",
+     "text",
+     "每预置模型200万Token"
+    ],
+    [
+     "GLM",
+     "free",
+     "text",
+     "每预置模型200万Token"
+    ],
+    [
+     "DeepSeek",
+     "free",
+     "text",
+     "每预置模型200万Token"
+    ]
+   ]
+  },
+  {
+   "name": "华为云 AgentArts",
+   "tier": "一次性额度",
+   "models": 1,
+   "card": "激活AgentArts",
+   "ctx": "",
+   "mod": "text",
+   "key": "https://support.huaweicloud.com/usermanual-agentarts0/agentarts_05_0186.html",
+   "base": "",
+   "top": [
+    [
+     "预置模型",
+     "free",
+     "text",
+     "激活赠200万Token(基础版限时免费)"
+    ]
+   ]
+  },
+  {
+   "name": "网易有道智云体验金",
+   "tier": "一次性额度",
+   "models": 1,
+   "card": "注册+实名+加客服微信",
+   "ctx": "",
+   "mod": "text",
+   "key": "https://ai.youdao.com/new/newuser-promotion.s",
+   "base": "",
+   "top": [
+    [
+     "大模型API/有道TokenPlan(适用范围待确认)",
+     "free",
+     "text",
+     "新用户100元体验金(注册10+实名40+加客服微信50)"
+    ]
+   ]
+  },
+  {
+   "name": "天翼云息壤",
+   "tier": "一次性额度",
+   "models": 1,
+   "card": "新老用户均可领",
+   "ctx": "",
+   "mod": "text",
+   "key": "https://www.ctyun.cn/developer/article/858027579121733",
+   "base": "",
+   "top": [
+    [
+     "息壤模型",
+     "free",
+     "text",
+     "50万Token"
+    ]
+   ]
+  },
+  {
+   "name": "国家超算 SCNet MaaS特惠第三期",
+   "tier": "一次性额度",
+   "models": 1,
+   "card": "新客领取",
+   "ctx": "",
+   "mod": "text",
+   "key": "https://www.scnet.cn/home/subject/maas/index.html",
+   "base": "",
+   "top": [
+    [
+     "GLM-5.3-Flash",
+     "free",
+     "text",
+     "新客1000万Token量包,可开API Key"
+    ]
+   ]
+  },
+  {
+   "name": "Scaleway Generative APIs",
+   "tier": "一次性额度",
+   "models": 1,
+   "card": "需绑卡+KYC;巴黎托管",
+   "ctx": "",
+   "mod": "text",
+   "key": "https://www.scaleway.com/en/docs/generative-apis/faq/",
+   "base": "",
+   "top": [
+    [
+     "目录模型",
+     "free",
+     "text",
+     "首100万Token免费+60分钟音频转写"
+    ]
+   ]
+  },
+  {
+   "name": "Nebius Builder Program",
+   "tier": "一次性额度",
+   "models": 1,
+   "card": "免费加入,邮箱验证,表单问GitHub资料",
+   "ctx": "",
+   "mod": "text",
+   "key": "https://dev.nebius.com/builders",
+   "base": "",
+   "top": [
+    [
+     "Token Factory模型",
+     "free",
+     "text",
+     "$25 Token Factory信用+$25 AI Cloud GPU信用(另"
+    ]
+   ]
+  },
+  {
+   "name": "AI21 Labs(Jamba)",
+   "tier": "一次性额度",
+   "models": 1,
+   "card": "注册自动发放",
+   "ctx": "",
+   "mod": "text",
+   "key": "https://docs.ai21.com/docs/usage-cost",
+   "base": "",
+   "top": [
+    [
+     "Jamba系列",
+     "free",
+     "text",
+     "$10试用金,无需绑卡"
+    ]
+   ]
+  },
+  {
+   "name": "Novita AI(推荐返利)",
+   "tier": "一次性额度",
+   "models": 1,
+   "card": "需他人推荐链接注册",
+   "ctx": "",
+   "mod": "text",
+   "key": "https://blogs.novita.ai/free-llm-api-comparison-2026/",
+   "base": "",
+   "top": [
+    [
+     "目录模型",
+     "free",
+     "text",
+     "推荐双方各$10(推荐人上限$500);无自动注册赠金"
+    ]
+   ]
+  },
+  {
+   "name": "Kimi 开放平台新人券",
+   "tier": "一次性额度",
+   "models": 1,
+   "card": "大陆手机号+实名认证",
+   "ctx": "",
+   "mod": "text",
+   "key": "https://www.kimi.com/help/kimi-api/api-free-trial",
+   "base": "",
+   "top": [
+    [
+     "Kimi K3.1 Pro/K3(适用范围口径冲突)",
+     "free",
+     "text",
+     "国内新用户¥15代金券(大陆手机号+实名)"
+    ]
+   ]
+  },
+  {
+   "name": "Baseten",
+   "tier": "一次性额度",
+   "models": 1,
+   "card": "注册新工作区",
+   "ctx": "",
+   "mod": "text",
+   "key": "https://baseten.co/pricing",
+   "base": "",
+   "top": [
+    [
+     "目录模型",
+     "free",
+     "text",
+     "新工作区起始credits约$30(官方不公布金额)"
+    ]
+   ]
+  }
+ ],
+ "cn_providers": [
+  "七牛云 Conatus Free",
+  "美团 LongCat",
+  "商汤 SenseNova Token Plan",
+  "模力方舟 Moark",
+  "讯飞星火 Spark 小模型",
+  "快手 KAT-Coder-Air",
+  "白山智算免费模型",
+  "StepFun Model Lab 实验模型",
+  "天翼AI星辰 Xing4.1-Preview 10亿券",
+  "腾讯 EdgeOne Makers",
+  "书生·端砚墨点计划(上海AI实验室)",
+  "阿里云百炼",
+  "百度千帆",
+  "腾讯 TokenHub",
+  "移动云 MoMA",
+  "讯飞 Spark-X2.6",
+  "华为云 MaaS 免费服务",
+  "华为云 AgentArts",
+  "网易有道智云体验金",
+  "天翼云息壤",
+  "国家超算 SCNet MaaS特惠第三期",
+  "Novita AI(推荐返利)",
+  "Kimi 开放平台新人券"
+ ]
+}

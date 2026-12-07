@@ -578,5 +578,905 @@
   "url": "https://developers.cloudflare.com/workers-ai/",
   "probe": "https://developers.cloudflare.com/workers-ai/",
   "steps": "1 注册 Cloudflare；2  Workers & Pages 创建项目；3 用 workers-ai binding；4 超配额限流"
+ },
+ {
+  "category": "免费Token·每日池",
+  "name": "七牛云 Conatus Free｜qiniu/conatus-free",
+  "quota": "每日1亿Token(单笔充值>100元升10亿/日,不建议为此充值)（每日00:00(北京)重置,不结转）",
+  "term": "2026-12-31 23:59结束",
+  "fit": "数据风险：低(厂商直连;保密资料仍先脱敏)",
+  "url": "https://www.qiniu.com/ai/free-models/conatus-2026",
+  "probe": "https://www.qiniu.com/ai/free-models/conatus-2026",
+  "steps": "领取条件：注册+实名认证；防扣费：额度用完直接报错不扣费;无需防扣费开关；核实状态：已验证（2026-12-07 官方页核验）"
+ },
+ {
+  "category": "免费Token·每日池",
+  "name": "美团 LongCat｜LongCat-Flash-Lite",
+  "quota": "Flash-Lite每日5000万Token;其他模型共享500万/日(多源口径)（自然日刷新）",
+  "term": "公测期,以usage页为准",
+  "fit": "数据风险：低(厂商直连)",
+  "url": "https://longcat.chat/platform/",
+  "probe": "https://longcat.chat/platform/",
+  "steps": "领取条件：注册建Key；防扣费：公测免费;Key只显示一次,建Key时立即存密码管理器；核实状态：已验证(Flash-Lite官方确认;共享池待控制台复核)（2026-12-07 官方页核验）"
+ },
+ {
+  "category": "免费Token·每日池",
+  "name": "商汤 SenseNova Token Plan｜SenseNova 6.8 Flash Lite",
+  "quota": "每模型每5小时1500次（滚动5小时窗口）",
+  "term": "公测免费,付费档未上线",
+  "fit": "数据风险：低(厂商直连)",
+  "url": "https://www.sensetime.com/cn/faq",
+  "probe": "https://www.sensetime.com/cn/faq",
+  "steps": "领取条件：注册建Key(最多20个)；防扣费：按次数计;特殊模型次数以控制台为准；核实状态：已验证（2026-12-07 官方页核验）"
+ },
+ {
+  "category": "免费Token·每日池",
+  "name": "AMD Radeon Cloud Token Factory｜平台选定模型(如DeepSeek-V4-Flash)",
+  "quota": "每日pts上限(具体数官方不公布,看控制台)（每日00:00(北京)重置）",
+  "term": "试用开发期,禁生产转售",
+  "fit": "数据风险：低(厂商直连)",
+  "url": "https://amd-aim.github.io/radeon-cloud-docs/guides/token-factory/",
+  "probe": "https://amd-aim.github.io/radeon-cloud-docs/guides/token-factory/",
+  "steps": "领取条件：注册验证建rc- Key；防扣费：超限返回429,不扣费；核实状态：已验证(pts数待控制台复核)（2026-12-07 官方页核验）"
+ },
+ {
+  "category": "免费Token·每日池",
+  "name": "NVIDIA NIM｜100+开源模型Free Endpoint",
+  "quota": "免费原型最高40 RPM,不按Token计费（速率限流(个人日上限看控制台)）",
+  "term": "仅测试评估,非生产",
+  "fit": "数据风险：中:官方条款称提示可能用于改进产品;保密资料禁用",
+  "url": "https://build.nvidia.com",
+  "probe": "https://build.nvidia.com",
+  "steps": "领取条件：开发者计划+手机验证；防扣费：无按量计费;个别新模型仅预览无API；核实状态：已验证(个人限额待控制台复核)（2026-12-07 官方页核验）"
+ },
+ {
+  "category": "免费Token·每日池",
+  "name": "Groq｜openai/gpt-oss-120b",
+  "quota": "每模型1000次/天;20万Token/天;8K TPM;30 RPM（每日重置(按组织)）",
+  "term": "免费档以Limits页为准",
+  "fit": "数据风险：低(厂商直连)",
+  "url": "https://console.groq.com/docs/rate-limits",
+  "probe": "https://console.groq.com/docs/rate-limits",
+  "steps": "领取条件：建账号Key；防扣费：Token上限先到;长文档易撞429；核实状态：已验证（2026-12-07 官方页核验）"
+ },
+ {
+  "category": "免费Token·每日池",
+  "name": "OpenRouter :free｜带:free后缀模型",
+  "quota": "50次/天;累计购买满$10后1000次/天;20 RPM（UTC日重置;按请求数计不计Token）",
+  "term": "免费名单常轮换",
+  "fit": "数据风险：高:经第三方网关转发,免费端点数据政策逐厂商不同,部分用数据改进服务;保密禁用",
+  "url": "https://openrouter.ai/docs/faq",
+  "probe": "https://openrouter.ai/docs/faq",
+  "steps": "领取条件：注册建Key;升档需累计购买$10；防扣费：余额为负时:free也会402;失败请求是否计次口径不一；核实状态：已验证（2026-12-07 官方页核验）"
+ },
+ {
+  "category": "免费Token·每日池",
+  "name": "Google Gemini 免费层｜gemini-3.5-flash-lite等(以定价页Free Tier列为准)",
+  "quota": "Flash-Lite约500次/天;Flash约20次/天(实测口径,官方不公布RPD)（太平洋午夜重置(按项目)）",
+  "term": "免费层持续",
+  "fit": "数据风险：高:免费层内容用于改进产品;保密禁用",
+  "url": "https://ai.google.dev/gemini-api/docs/pricing",
+  "probe": "https://ai.google.dev/gemini-api/docs/pricing",
+  "steps": "领取条件：AI Studio建项目Key；防扣费：限额按项目算；核实状态：已验证(RPD数字为实测口径)（2026-12-07 官方页核验）"
+ },
+ {
+  "category": "免费Token·每日池",
+  "name": "模力方舟 Moark｜模型广场精选模型",
+  "quota": "每账号100次/天(全模型合计)（每日重置）",
+  "term": "长期免费档",
+  "fit": "数据风险：低(厂商直连)",
+  "url": "https://moark.ai/docs/getting-started",
+  "probe": "https://moark.ai/docs/getting-started",
+  "steps": "领取条件：Gitee登录建免费令牌；防扣费：部分标免费模型需资源包;超限400；核实状态：已验证（2026-12-07 官方页核验）"
+ },
+ {
+  "category": "免费Token·每日池",
+  "name": "火山方舟协作奖励｜Doubao系列",
+  "quota": "每日签到领取(200万/日与单模型最高500万口径并存,官方公开页未定案)（每日领取,不累积(多源口径)）",
+  "term": "以控制台为准",
+  "fit": "数据风险：中:协作奖励需授权数据采集,保密资料禁用",
+  "url": "https://www.volcengine.com/product/ark",
+  "probe": "https://www.volcengine.com/product/ark",
+  "steps": "领取条件：注册实名+加入协作奖励计划；防扣费：安心体验开关默认状态多源冲突;开通后先查开关与账单,防自动转按量；核实状态：待控制台复核（2026-12-07 官方页核验）"
+ },
+ {
+  "category": "免费Token·每日池",
+  "name": "阶跃星辰 StepFun｜Step系列",
+  "quota": "协作奖励约200万/日(多源);Model Lab实验模型免费开放(并发1,不保证在线)（每日发放(条件型)）",
+  "term": "以控制台为准",
+  "fit": "数据风险：低(厂商直连)",
+  "url": "https://platform.stepfun.com",
+  "probe": "https://platform.stepfun.com",
+  "steps": "领取条件：注册+激活协作奖励；防扣费：官方定价页文本模型全部付费;StepAudio 3限时免费已于2026-11-23结束；核实状态：待控制台复核（2026-12-07 官方页核验）"
+ },
+ {
+  "category": "免费Token·每日池",
+  "name": "OpenAI 数据共享｜GPT旗舰组/小模型组",
+  "quota": "旗舰组最高100万/天;小模型组1000万/天(Build档25万/250万)（00:00 UTC重置）",
+  "term": "提前30天通知可终止",
+  "fit": "数据风险：高:数据被用于改进/训练;保密禁用",
+  "url": "https://help.openai.com/en/articles/10306912-sharing-feedback-evaluation-and-fine-tuning-data-and-api-inputs-and-outputs-with-openai",
+  "probe": "https://help.openai.com/en/articles/10306912-sharing-feedback-evaluation-and-fine-tuning-data-and-api-inputs-and-outputs-with-openai",
+  "steps": "领取条件：合格组织+正余额+开启数据共享；防扣费：整单跨额全额计费;工具/微调/evals不计；核实状态：已验证(资格以设置页为准)（2026-12-07 官方页核验）"
+ },
+ {
+  "category": "免费Token·每日池",
+  "name": "Agnes AI(Sapiens AI)｜agnes-3.0-flash",
+  "quota": "促销期$0计价(标价$0.05/$0.15每百万);免费Key限速约10-30 RPM(动态调整);媒体4000图/日、500视频秒/日（速率型,无公布日上限）",
+  "term": "促销期,无公布截止日(agnes-2.5-flash已于2026-11-30退役勿用)",
+  "fit": "数据风险：未核实到官方训练政策;保密禁用",
+  "url": "https://agnes-ai.com/en/docs/pricing",
+  "probe": "https://agnes-ai.com/en/docs/pricing",
+  "steps": "领取条件：注册领Key,无需绑卡;有中国站agnes-ai.cn同模型¥0；防扣费：免费Key限速不计费;付费Token Plan另行购买；核实状态：已验证（2026-12-07 官方页核验）"
+ },
+ {
+  "category": "免费Token·每日池",
+  "name": "OVHcloud AI Endpoints｜gpt-oss-120b/20b",
+  "quota": "匿名2次/分钟/IP/模型,无公布日上限(理论约2880次/日/模型)（速率型）",
+  "term": "长期(匿名层)",
+  "fit": "数据风险：低:官方称不存储用户数据、不用于训练;欧盟托管(保密资料仍先脱敏)",
+  "url": "https://docs.ovhcloud.com/en/guides/public-cloud/ai-machine-learning/ai-endpoints-getting-started",
+  "probe": "https://docs.ovhcloud.com/en/guides/public-cloud/ai-machine-learning/ai-endpoints-getting-started",
+  "steps": "领取条件：匿名无需注册/Key/绑卡;带Key需Public Cloud项目+支付方式且按量计费；防扣费：匿名零扣费风险;切勿为提速建带支付方式的项目(新项目$200试用金需绑支付方式)；核实状态：已验证（2026-12-07 官方页核验）"
+ },
+ {
+  "category": "免费Token·每日池",
+  "name": "Pollinations Classic｜GPT-6 Luna(文本)",
+  "quota": "100条文本回复/日/IP,间隔≥45秒,提示≤16000字符,回复≤1500 Token（00:00 UTC重置）",
+  "term": "长期(Classic层)",
+  "fit": "数据风险：高:同一URL返回的缓存答案对任何持URL者可见;训练政策不明;保密禁用",
+  "url": "https://raw.githubusercontent.com/pollinations/pollinations/master/APIDOCS.md",
+  "probe": "https://raw.githubusercontent.com/pollinations/pollinations/master/APIDOCS.md",
+  "steps": "领取条件：无需注册/Key/绑卡；防扣费：超限402不扣费;Key版gen.pollinations.ai按余额计费；核实状态：已验证（2026-12-07 官方页核验）"
+ },
+ {
+  "category": "免费Token·每日池",
+  "name": "Inpherio｜Qwen3.5 2B/0.8B",
+  "quota": "100次免费调用/日(全免费模型合计)+每模型50次/小时;单并发（每日重置）",
+  "term": "长期",
+  "fit": "数据风险：高:官方明示请求在独立主机(他人GPU/Mac)上处理;保密禁用",
+  "url": "https://inpherio.co.uk/free-models",
+  "probe": "https://inpherio.co.uk/free-models",
+  "steps": "领取条件：邮箱验证,无需绑卡；防扣费：超限且账户有余额时扣费,无余额拒绝;不充值即不扣费；核实状态：已验证（2026-12-07 官方页核验）"
+ },
+ {
+  "category": "免费Token·每日池",
+  "name": "SEA-LION(AI Singapore)｜Qwen-SEA-LION-v4.5-27B",
+  "quota": "10次/分钟/用户,无公布日额度（速率型）",
+  "term": "POC/评估定位,非生产",
+  "fit": "数据风险：未核实;保密谨慎",
+  "url": "https://docs.sea-lion.ai",
+  "probe": "https://docs.sea-lion.ai",
+  "steps": "领取条件：Google登录领1个Trial Key；防扣费：试用Key不扣费；核实状态：已验证（2026-12-07 官方页核验）"
+ },
+ {
+  "category": "免费Token·每日池",
+  "name": "Aion Labs｜Aion 2.0/3.0/3.5系列(角色扮演向)",
+  "quota": "20000 Token/日;15 RPM;20K TPM（每日重置）",
+  "term": "长期",
+  "fit": "数据风险：低:隐私页称不存储不训练(未直读确认)",
+  "url": "https://www.aionlabs.ai/docs/rate-limits/",
+  "probe": "https://www.aionlabs.ai/docs/rate-limits/",
+  "steps": "领取条件：注册;2026-12-03起免费Key需Stripe绑卡验证(不扣费,一卡一号)；防扣费：绑卡仅验证不扣费；核实状态：已验证(绑卡要求与定价页无需绑卡说法冲突,以注册页为准)（2026-12-07 官方页核验）"
+ },
+ {
+  "category": "免费Token·每日池",
+  "name": "Kilo Gateway｜:free后缀模型",
+  "quota": "匿名200次/小时/IP(理论约4800次/日)（按小时滚动）",
+  "term": "长期(免费模型名单轮换)",
+  "fit": "数据风险：高:Auto Free会路由到记录提示词/输出并用于改进服务的厂商;保密禁用",
+  "url": "https://kilo.ai/docs/gateway/authentication",
+  "probe": "https://kilo.ai/docs/gateway/authentication",
+  "steps": "领取条件：无需账号(仅免费模型)；防扣费：匿名免费模型不扣费;切勿误选付费模型ID；核实状态：已验证（2026-12-07 官方页核验）"
+ },
+ {
+  "category": "免费Token·每日池",
+  "name": "Requesty｜零价模型(Gemma",
+  "quota": "200次/天(仅免费模型)（每日重置）",
+  "term": "长期",
+  "fit": "数据风险：中高:经第三方网关转发;EU数据驻留;保密禁用",
+  "url": "https://www.requesty.ai/pricing",
+  "probe": "https://www.requesty.ai/pricing",
+  "steps": "领取条件：注册,无需绑卡；防扣费：免费档不扣费;按量档收5%加价；核实状态：已验证（2026-12-07 官方页核验）"
+ },
+ {
+  "category": "免费Token·每日池",
+  "name": "LLM7.io｜gpt-oss",
+  "quota": "免费Token 100000 Token/日(24小时滚动);1次/秒;60次/分;250次/时（滚动24小时）",
+  "term": "长期(条款明示额度可随时下调)",
+  "fit": "数据风险：高:网关代理第三方,训练政策未确立;保密禁用",
+  "url": "https://github.com/chigwell/llm7.io/blob/HEAD/TERMS.md",
+  "probe": "https://github.com/chigwell/llm7.io/blob/HEAD/TERMS.md",
+  "steps": "领取条件：在dash.llm7.io注册领Token；防扣费：免费Token不扣费；核实状态：已验证（2026-12-07 官方页核验）"
+ },
+ {
+  "category": "免费Token·每日池",
+  "name": "Poe API(Quora)｜Poe平台模型",
+  "quota": "免费版约300积分/日(API与聊天共用同一积分池)（每24小时重置,不结转）",
+  "term": "长期(官方不公布确切免费量)",
+  "fit": "数据风险：高:经Poe转发各厂商;隐私政策称API机器人开发者可存储并训练,无退出说明;保密禁用",
+  "url": "https://api.poe.com/v1",
+  "probe": "https://api.poe.com/v1",
+  "steps": "领取条件：注册建Key；防扣费：积分用完即停;加购积分约$30/百万；核实状态：待控制台复核(确切积分量以账号页为准)（2026-12-07 官方页核验）"
+ },
+ {
+  "category": "免费Token·签到额度",
+  "name": "MonkeyCode(长亭/百智云)｜平台内模型(Pro 100M/天、Ultra 300M/天为付费档)",
+  "quota": "每日签到100积分;新用户注册送5000积分(2026-11-11起)。基础版每日Token额度已于2026-11-11取消（每日签到(积分长期有效,社区口径)）",
+  "term": "以控制台为准",
+  "fit": "数据风险：中:数据经百智云平台处理;保密资料脱敏",
+  "url": "https://monkeycode-ai.com/pricing",
+  "probe": "https://monkeycode-ai.com/pricing",
+  "steps": "领取条件：注册登录后在钱包/积分区点每日签到；防扣费：签到积分不扣费;Pro/Ultra为付费档勿误开；核实状态：已验证（2026-12-07 官方页核验）"
+ },
+ {
+  "category": "免费Token·长期免费",
+  "name": "智谱 BigModel GLM Flash｜GLM-4.7-Flash",
+  "quota": "标价免费(限流以账号为准);新用户2000万永久额度口径仍在（持续可用）",
+  "term": "长期",
+  "fit": "数据风险：低(厂商直连)",
+  "url": "https://docs.bigmodel.cn/cn/guide/start/pricing",
+  "probe": "https://docs.bigmodel.cn/cn/guide/start/pricing",
+  "steps": "领取条件：注册建Key；防扣费：旗舰模型付费别选错;代码ID用glm-4.7-flash；核实状态：已验证(免费清单细节待控制台复核,定价页JS渲染)（2026-12-07 官方页核验）"
+ },
+ {
+  "category": "免费Token·长期免费",
+  "name": "硅基流动免费模型｜Qwen/Qwen2.5-7B-Instruct",
+  "quota": "指定模型¥0(输入/输出/缓存)（持续可用(免费名单会轮换)）",
+  "term": "长期(以模型广场为准)",
+  "fit": "数据风险：中:聚合平台,数据经硅基+模型厂商两方;保密资料脱敏;免费模型输入输出可能用于训练",
+  "url": "https://www.siliconflow.cn/models/Qwen%2FQwen2.5-7B-Instruct",
+  "probe": "https://www.siliconflow.cn/models/Qwen%2FQwen2.5-7B-Instruct",
+  "steps": "领取条件：注册实名建Key;新用户另有¥16/$1赠金；防扣费：¥0模型不扣费;Pro前缀为付费版;欠费402；核实状态：已验证（2026-12-07 官方页核验）"
+ },
+ {
+  "category": "免费Token·长期免费",
+  "name": "讯飞星火 Spark 小模型｜Spark-X2.5-1.7B",
+  "quota": "X2.5-1.7B推理0元(未承诺永久);X2.6-4B等限时免费0元（0元窗口内可用;非每日Token重置）",
+  "term": "X2.6-4B至2026-12-31 10:00;X2.5-1.7B未标注截止",
+  "fit": "数据风险：低(厂商直连)",
+  "url": "https://xinhuo.xfyun.cn/sparkapi",
+  "probe": "https://xinhuo.xfyun.cn/sparkapi",
+  "steps": "领取条件：登录星辰MaaS开通模型/建应用；防扣费：0元窗口内不扣费;Spark-X2.6可领10亿见O6；核实状态：已验证(QPS待控制台复核)（2026-12-07 官方页核验）"
+ },
+ {
+  "category": "免费Token·长期免费",
+  "name": "快手 KAT-Coder-Air｜KAT-Coder-Air V1",
+  "quota": "永久免费API(Pro新客2000万Token口径多源)（持续可用）",
+  "term": "长期",
+  "fit": "数据风险：低(厂商直连)",
+  "url": "https://www.streamlake.com/product/kat-coder",
+  "probe": "https://www.streamlake.com/product/kat-coder",
+  "steps": "领取条件：实名开通万擎建推理点；防扣费：编程模型;开通后看价格表0元再用；核实状态：已验证(限速与Pro额度待控制台复核)（2026-12-07 官方页核验）"
+ },
+ {
+  "category": "免费Token·长期免费",
+  "name": "白山智算免费模型｜bge-m3",
+  "quota": "多款模型0元;注册实名150元券(300元首调用券2026-03-16起暂停)（持续可用）",
+  "term": "长期",
+  "fit": "数据风险：中:聚合平台;保密资料脱敏",
+  "url": "http://ai.baishan.com/website/model-api",
+  "probe": "http://ai.baishan.com/website/model-api",
+  "steps": "领取条件：注册实名；防扣费：券面官方公告确认;邀新200元/人仍有效；核实状态：已验证(0元模型清单待控制台复核)（2026-12-07 官方页核验）"
+ },
+ {
+  "category": "免费Token·长期免费",
+  "name": "腾讯混元 Lite｜Hunyuan Lite",
+  "quota": "2024年官方宣布全面免费;当前公开页未再确认旧API仍可免费调用（持续可用(存疑)）",
+  "term": "混元功能正迁移TokenHub,原平台停新购",
+  "fit": "数据风险：低(厂商直连)",
+  "url": "https://cloud.tencent.com/document/product/1823/130053",
+  "probe": "https://cloud.tencent.com/document/product/1823/130053",
+  "steps": "领取条件：腾讯云开通；防扣费：控制台确认Lite可开通再用；核实状态：待控制台复核（2026-12-07 官方页核验）"
+ },
+ {
+  "category": "免费Token·长期免费",
+  "name": "StepFun Model Lab 实验模型｜step-5-preview",
+  "quota": "免费开放(并发1,不保证在线);stepaudio-3-realtime/chat-preview定价页标限时免费（持续可用(实验期)）",
+  "term": "以官方页为准",
+  "fit": "数据风险：低(厂商直连)",
+  "url": "https://platform.stepfun.com",
+  "probe": "https://platform.stepfun.com",
+  "steps": "领取条件：注册；防扣费：实验模型不保证在线,勿作生产依赖；核实状态：已验证(B档试验用)（2026-12-07 官方页核验）"
+ },
+ {
+  "category": "免费Token·限时活动",
+  "name": "硅基流动 Xing4.1-Preview 限时免费｜XingChenAGI/Xing4.1-Preview(285B M",
+  "quota": "免费调用(¥0)（活动期内持续可用）",
+  "term": "2026-12-15止;12-16至12-20享2折",
+  "fit": "数据风险：中:数据经硅基+天翼两方;保密资料脱敏",
+  "url": "https://www.siliconflow.cn/news/aa52fbe4-3577-4929-8934-b4f3d4981e91",
+  "probe": "https://www.siliconflow.cn/news/aa52fbe4-3577-4929-8934-b4f3d4981e91",
+  "steps": "领取条件：硅基账号(实名后免费模型可用)；防扣费：¥0不扣费;12-16后转2折付费,注意停用或接受扣费；核实状态：已验证（2026-12-07 官方页核验）"
+ },
+ {
+  "category": "免费Token·限时活动",
+  "name": "天翼AI星辰 Xing4.1-Preview 10亿券｜Xing4.1-Preview",
+  "quota": "10亿Token资源包券(每账号限领一次,仅主账号)（领后10天内核销;核销后30天有效;100 RPM/200万TPM）",
+  "term": "领取窗口2026-11-27至2026-12-15 23:59",
+  "fit": "数据风险：中:厂商直连;保密资料脱敏",
+  "url": "https://www.teleai.com.cn/",
+  "probe": "https://www.teleai.com.cn/",
+  "steps": "领取条件：实名领券兑换；防扣费：开通后付费开关默认开启,资源包用尽自动转按量扣余额;核销后立刻手动关闭；核实状态：已验证（2026-12-07 官方页核验）"
+ },
+ {
+  "category": "免费Token·限时活动",
+  "name": "Kimi for Science 科研支持计划｜Kimi API(入选者)",
+  "quota": "入选者最高$20000 API额度(约70亿Token),申请评审制（一次性授予(以计划条款为准)）",
+  "term": "首期申请2026-12-08截止;后续批次陆续开放",
+  "fit": "数据风险：低(厂商直连)",
+  "url": "https://kimi.ai/news/kimi-for-science-program",
+  "probe": "https://kimi.ai/news/kimi-for-science-program",
+  "steps": "领取条件：面向自然科学/工程/交叉学科研究者与团队申请,可重复提交(以最后一次为准)；防扣费：入选后额度用完即停(以条款为准)；核实状态：已验证(申请制非普惠池)（2026-12-07 官方页核验）"
+ },
+ {
+  "category": "免费Token·限时活动",
+  "name": "智谱杭州全城 Coding 计划(ZCode)｜GLM(ZCode客户端内)",
+  "quota": "ZCode新用户可领1亿Token体验额度;另有周末赠送等不定期活动（客户端体验额度）",
+  "term": "2026-12-09结束(活动2026-09-10至12-09)",
+  "fit": "数据风险：低(厂商客户端)",
+  "url": "以ZCode客户端公告为准",
+  "probe": "以ZCode客户端公告为准",
+  "steps": "领取条件：杭州市/上城区联合活动;ZCode新用户；防扣费：客户端内额度,不导出API；核实状态：待控制台复核(地区活动)（2026-12-07 官方页核验）"
+ },
+ {
+  "category": "免费Token·限时活动",
+  "name": "华为 CodeArts 码道 每日签到｜CodeArts客户端模型",
+  "quota": "签到积分:体验/轻享50/日;畅享/优享100/日;尊享150/日;体验计划¥0/月含500积分/月（每日签到,当日有效）",
+  "term": "2026-12-31 23:59:59止",
+  "fit": "数据风险：低(厂商客户端)",
+  "url": "https://support.huaweicloud.com/offers-codeartsagent/codeartsagent_offers_0004.html",
+  "probe": "https://support.huaweicloud.com/offers-codeartsagent/codeartsagent_offers_0004.html",
+  "steps": "领取条件：升级积分制个人计划后在限时福利-每日领取；防扣费：积分仅客户端内使用,不可导出API；核实状态：已验证（2026-12-07 官方页核验）"
+ },
+ {
+  "category": "免费Token·限时活动",
+  "name": "京东云 JoyClaw/JoyMaaS｜JoyClaw模型",
+  "quota": "JoyClaw限时每日赠10000积分(官方产品页);JoyMaaS领取Token额度(数值未公开)（每日赠送）",
+  "term": "以官方页为准",
+  "fit": "数据风险：中:聚合平台;保密资料脱敏",
+  "url": "https://www.jdcloud.com",
+  "probe": "https://www.jdcloud.com",
+  "steps": "领取条件：注册；防扣费：积分换算比不明,先按待复核处理；核实状态：待控制台复核（2026-12-07 官方页核验）"
+ },
+ {
+  "category": "免费Token·周月池",
+  "name": "Token Harbor｜deepseek-v4.1-flash:free",
+  "quota": "免费档滚动7天重置(大小未公布);60 RPM（滚动7天）",
+  "term": "无公布截止",
+  "fit": "数据风险：高:转售聚合层,上游可能用免费路由内容训练;保密禁用",
+  "url": "https://tokenharbor.ai/pricing",
+  "probe": "https://tokenharbor.ai/pricing",
+  "steps": "领取条件：注册建Key免绑卡；防扣费：免费档不扣费；核实状态：已验证（2026-12-07 官方页核验）"
+ },
+ {
+  "category": "免费Token·周月池",
+  "name": "Cohere Trial｜Command系列",
+  "quota": "1000次/月;Chat 20次/分;Rerank 10次/分（每月重置）",
+  "term": "试用不得生产商业",
+  "fit": "数据风险：低(厂商直连)",
+  "url": "https://docs.cohere.com/docs/rate-limits",
+  "probe": "https://docs.cohere.com/docs/rate-limits",
+  "steps": "领取条件：注册自动Trial Key；防扣费：试用Key不扣费；核实状态：已验证（2026-12-07 官方页核验）"
+ },
+ {
+  "category": "免费Token·周月池",
+  "name": "腾讯 EdgeOne Makers｜Hy3",
+  "quota": "内置模型50万Token/月（每月重置）",
+  "term": "商业化后配额可能调整",
+  "fit": "数据风险：低(厂商直连)",
+  "url": "https://cloud.tencent.com/product/makers",
+  "probe": "https://cloud.tencent.com/product/makers",
+  "steps": "领取条件：腾讯云账号建项目；防扣费：同账号项目共享；核实状态：已验证（2026-12-07 官方页核验）"
+ },
+ {
+  "category": "免费Token·周月池",
+  "name": "书生·端砚墨点计划(上海AI实验室)｜书生-S2",
+  "quota": "测试期每月赠送墨点(官方未公布每月墨点数,登录后看余额;第三方实测10墨点/月);1墨点最多抵5000万Token(DeepSeek-V4-Flash基准)（按自然月发放清零,不滚存）",
+  "term": "测试期,官方未公布结束时间",
+  "fit": "数据风险：中:科研平台,数据政策未核实;保密资料脱敏",
+  "url": "https://discovery.intern-ai.org.cn/token-plan/home",
+  "probe": "https://discovery.intern-ai.org.cn/token-plan/home",
+  "steps": "领取条件：注册即领,免绑卡;最多10个Key;Key只显示一次；防扣费：墨点余额不足直接拒绝请求,不扣成负数;无充值入口即不扣费；核实状态：已验证(每月墨点数待登录确认)（2026-12-07 官方页核验）"
+ },
+ {
+  "category": "免费Token·周月池",
+  "name": "Runcrate｜DeepSeek-V4.1-Flash",
+  "quota": "5个开放模型周额度(额度量未公布,控制台可见)（每周一00:00 UTC重置）",
+  "term": "长期",
+  "fit": "数据风险：高:免费请求由第三方模型厂商处理;保密禁用",
+  "url": "https://runcrate.ai/inference/free",
+  "probe": "https://runcrate.ai/inference/free",
+  "steps": "领取条件：GitHub登录免卡(账号≥30天);Google注册需绑卡；防扣费：只走GitHub路线;Google路线/开Extra usage后超额可能自动扣款；核实状态：已验证（2026-12-07 官方页核验）"
+ },
+ {
+  "category": "免费Token·周月池",
+  "name": "Gonka Broker｜目录模型(MiniMax M2约100万",
+  "quota": "每月至少100万Token(按模型价格折算)（每月1日重置,不结转）",
+  "term": "长期",
+  "fit": "数据风险：高:推理在去中心化GPU网络外部节点执行;保密禁用",
+  "url": "https://gonkabroker.com/free-llm-api/",
+  "probe": "https://gonkabroker.com/free-llm-api/",
+  "steps": "领取条件：无需绑卡;需真实非VoIP手机号短信验证,一号一份；防扣费：不用完不扣费,不充值即停；核实状态：已验证（2026-12-07 官方页核验）"
+ },
+ {
+  "category": "免费Token·周月池",
+  "name": "AxForge｜qwen3.8-27b",
+  "quota": "每30天300万免费Token（每30天重置）",
+  "term": "长期",
+  "fit": "数据风险：低:官方称提示词/补全仅内存处理不落盘不入日志不训练;欧盟托管",
+  "url": "https://axforge.ai/pricing/",
+  "probe": "https://axforge.ai/pricing/",
+  "steps": "领取条件：需绑卡验证(不扣费)；防扣费：超额从预付余额扣,无余额拒绝;领前确认无自动充值；核实状态：已验证(国际卡门槛)（2026-12-07 官方页核验）"
+ },
+ {
+  "category": "免费Token·周月池",
+  "name": "Vercel AI Gateway｜free-tier模型子集",
+  "quota": "$5/月免费额度(零加价,按厂商标价)（每月重置）",
+  "term": "长期;购买credits后月度免费永久停止",
+  "fit": "数据风险：中高:经第三方网关转发;ZDR为付费附加项,无ZDR时保密禁用",
+  "url": "https://vercel.com/docs/ai-gateway/pricing",
+  "probe": "https://vercel.com/docs/ai-gateway/pricing",
+  "steps": "领取条件：Team账号+支付方式；防扣费：预付制;切勿购买credits否则失去免费层;免费模型限速429；核实状态：已验证（2026-12-07 官方页核验）"
+ },
+ {
+  "category": "免费Token·周月池",
+  "name": "IBM watsonx.ai Lite｜watsonx模型目录",
+  "quota": "30万Token/月+20容量单元小时/月;2请求/秒（每月1日重置,超限当月停服）",
+  "term": "长期;30天不活跃Lite服务会被删",
+  "fit": "数据风险：低:IBM称不使用用户数据改进模型不转发第三方",
+  "url": "https://cloud.ibm.com/catalog/services/watsonxai-runtime",
+  "probe": "https://cloud.ibm.com/catalog/services/watsonxai-runtime",
+  "steps": "领取条件：IBM Cloud账号(通常需支付信息);大陆个人资格未确认；防扣费：云账号绑卡;超限停服不自动扣费(以账单设置确认)；核实状态：已验证(资格待确认)（2026-12-07 官方页核验）"
+ },
+ {
+  "category": "免费Token·周月池",
+  "name": "Coze 扣子(个人免费版)｜扣子平台内模型/工作流",
+  "quota": "每日登录积分60新积分/日(2026-11-05单位换算25旧=1新);新用户60积分有效30天（每日登录发放）",
+  "term": "长期(企业版旧计划2026-12-31下线)",
+  "fit": "数据风险：中:字节平台内处理",
+  "url": "https://www.coze.cn",
+  "probe": "https://www.coze.cn",
+  "steps": "领取条件：注册；防扣费：个人/团队版积分用尽即停;企业版扣现金余额；核实状态：已验证(官方定价页未直开,据官方公告转载)（2026-12-07 官方页核验）"
+ },
+ {
+  "category": "免费Token·签到额度",
+  "name": "MiniMax Code｜MiniMax Code模型",
+  "quota": "签到400积分/天,连签1000（每日签到,30天有效）",
+  "term": "活动以客户端为准",
+  "fit": "数据风险：低",
+  "url": "https://code.minimax.cn/docs/changelog",
+  "probe": "https://code.minimax.cn/docs/changelog",
+  "steps": "领取条件：登录签到；防扣费：不能导出API；核实状态：已验证（2026-12-07 官方页核验）"
+ },
+ {
+  "category": "免费Token·签到额度",
+  "name": "WorkBuddy｜WorkBuddy模型",
+  "quota": "每日签到100积分;另每月1号基础500积分;连签第7天大额奖励(社区口径)（每日签到）",
+  "term": "以客户端为准",
+  "fit": "数据风险：低",
+  "url": "以客户端为准",
+  "probe": "以客户端为准",
+  "steps": "领取条件：登录签到；防扣费：不能导出API；核实状态：已验证(多源)（2026-12-07 官方页核验）"
+ },
+ {
+  "category": "免费Token·签到额度",
+  "name": "TRAE国内版｜TRAE模型",
+  "quota": "免费用户每日签到100积分;会员200/天;每月登录送500;新用户一次性1500（按自然日重置;签到积分发放起31个自然日有效）",
+  "term": "以客户端为准",
+  "fit": "数据风险：低",
+  "url": "以客户端为准",
+  "probe": "以客户端为准",
+  "steps": "领取条件：登录签到；防扣费：不能导出API；核实状态：已验证(多源)（2026-12-07 官方页核验）"
+ },
+ {
+  "category": "免费Token·签到额度",
+  "name": "移动云 MobileClaw｜DeepSeek-V4.1 Flash",
+  "quota": "每日登录100万Token;每月1000万;新人2500万（每日登录领取后30天有效）",
+  "term": "活动到2026-12-31",
+  "fit": "数据风险：低",
+  "url": "以移动云活动页为准",
+  "probe": "以移动云活动页为准",
+  "steps": "领取条件：实名登录客户端；防扣费：仅客户端内使用；核实状态：已验证(多源)（2026-12-07 官方页核验）"
+ },
+ {
+  "category": "免费Token·签到额度",
+  "name": "智谱 ZCode｜GLM-5.3-Flash",
+  "quota": "无长期每日签到;新用户Start Plan体验5天内每天800万Token(GLM-5.4 300万+GLM-5.3-Flash 500万);另有不定期周末限时卡（体验额度每天刷新5天到期;限时卡按活动窗口清零）",
+  "term": "无公布截止",
+  "fit": "数据风险：低",
+  "url": "以ZCode客户端公告为准",
+  "probe": "以ZCode客户端公告为准",
+  "steps": "领取条件：登录客户端；防扣费：必须切免费通道选Flash；核实状态：已验证（2026-12-07 官方页核验）"
+ },
+ {
+  "category": "免费Token·签到额度",
+  "name": "商汤小浣熊｜小浣熊模型",
+  "quota": "免费版300积分/日;升级版500/日+10000/月（每日00:00自动发放默认当天24:00清零;当天登录一次有效期延长到7天）",
+  "term": "以客户端为准",
+  "fit": "数据风险：低",
+  "url": "以客户端为准",
+  "probe": "以客户端为准",
+  "steps": "领取条件：登录；防扣费：不能导出API；核实状态：已验证(多源)（2026-12-07 官方页核验）"
+ },
+ {
+  "category": "免费Token·签到额度",
+  "name": "京东 JoyCode｜JoyCode模型",
+  "quota": "Team档限时¥0/人/月含10000资源点/席位(2026-11-16官方定价页口径)（每月）",
+  "term": "无公布截止日",
+  "fit": "数据风险：低",
+  "url": "https://www.jdcloud.com",
+  "probe": "https://www.jdcloud.com",
+  "steps": "领取条件：注册；防扣费：IDE/客户端池,非通用API；核实状态：待控制台复核(官方定价页需复核)（2026-12-07 官方页核验）"
+ },
+ {
+  "category": "免费Token·签到额度",
+  "name": "OpenCode Zen 免费模型｜Big Pickle",
+  "quota": "免费模型¥0(限时活动)（活动期）",
+  "term": "以官方页为准",
+  "fit": "数据风险：中:部分免费模型会留存数据改进;保密禁用",
+  "url": "https://opencode.ai/zen",
+  "probe": "https://opencode.ai/zen",
+  "steps": "领取条件：需OpenCode客户端(2026-09起免费聊天模型锁定客户端,外部API调用403)；防扣费：Zen本体为按量付费($20存款+自动充值);只用免费模型勿开自动充值；核实状态：已验证(客户端限定)（2026-12-07 官方页核验）"
+ },
+ {
+  "category": "免费Token·一次性额度",
+  "name": "阿里云百炼｜Qwen",
+  "quota": "每模型通常100万Token(70+模型合计7000万+);qwen4-max/qwen3.8-max有额度,qwen-max/qwen3.7-max系列无（开通起90天）",
+  "term": "90天",
+  "fit": "数据风险：低(厂商直连)",
+  "url": "https://help.aliyun.com/zh/model-studio/new-free-quota",
+  "probe": "https://help.aliyun.com/zh/model-studio/new-free-quota",
+  "steps": "领取条件：实名首次开通,仅华北2(北京)；防扣费：用完默认转按量付费;必须手动开免费额度用完即停;夜间22:00-08:00四折是折扣非免费；核实状态：已验证(模型级名单以定价表为准)（2026-12-07 官方页核验）"
+ },
+ {
+  "category": "免费Token·一次性额度",
+  "name": "百度千帆｜ERNIE",
+  "quota": "17服务各100万Token（首次开通自动发放,每笔3个月）",
+  "term": "3个月",
+  "fit": "数据风险：低(厂商直连)",
+  "url": "https://cloud.baidu.com/doc/qianfan/s/Imi2rpirg",
+  "probe": "https://cloud.baidu.com/doc/qianfan/s/Imi2rpirg",
+  "steps": "领取条件：首次开通自动发放；防扣费：仅17指定服务在线推理;表外模型计费；核实状态：已验证（2026-12-07 官方页核验）"
+ },
+ {
+  "category": "免费Token·一次性额度",
+  "name": "腾讯 TokenHub｜Hy3",
+  "quota": "语言/多模态模型各100万Token（领取后1年有效）",
+  "term": "2026-12-31前领取",
+  "fit": "数据风险：低(厂商直连)",
+  "url": "https://cloud.tencent.com/document/product/1823/130053",
+  "probe": "https://cloud.tencent.com/document/product/1823/130053",
+  "steps": "领取条件：实名开通后领取(国内站无冻结门槛)；防扣费：优先扣免费;未开后付费则用尽即停；核实状态：已验证(共享/独立扣减口径待控制台复核)（2026-12-07 官方页核验）"
+ },
+ {
+  "category": "免费Token·一次性额度",
+  "name": "移动云 MoMA｜自营模型(部分除外)",
+  "quota": "2500万Token（领取后30天）",
+  "term": "活动到2026-12-31",
+  "fit": "数据风险：低(厂商直连)",
+  "url": "https://ecloud.10086.cn/op-help-center/doc/article/92837",
+  "probe": "https://ecloud.10086.cn/op-help-center/doc/article/92837",
+  "steps": "领取条件：实名模型广场领取,同一身份限1次；防扣费：限流3000 Token/分;用完自动停不扣费；核实状态：已验证（2026-12-07 官方页核验）"
+ },
+ {
+  "category": "免费Token·一次性额度",
+  "name": "讯飞 Spark-X2.6｜Spark-X2.6",
+  "quota": "免费领10亿Token额度（开通后31天内有效,每用户一次）",
+  "term": "领取以详情页为准(有源称先到先得收口12-20,未获官方直证)",
+  "fit": "数据风险：低(厂商直连)",
+  "url": "https://maas.xfyun.cn/modelSquare",
+  "probe": "https://maas.xfyun.cn/modelSquare",
+  "steps": "领取条件：登录开通领取；防扣费：X2.6本体非永久免费;领取后看额度页与账单；核实状态：已验证(收口日与QPS待控制台复核)（2026-12-07 官方页核验）"
+ },
+ {
+  "category": "免费Token·一次性额度",
+  "name": "微信小程序云开发成长计划｜CloudBase模型",
+  "quota": "10亿Token+10万生图（6个月有效）",
+  "term": "报名至2026-12-31",
+  "fit": "数据风险：低",
+  "url": "https://mp.weixin.qq.com/",
+  "probe": "https://mp.weixin.qq.com/",
+  "steps": "领取条件：个人可申请,限小程序/CloudBase场景；防扣费：场景限定,非通用API池；核实状态：已验证(模型抵扣以CloudBase控制台为准)（2026-12-07 官方页核验）"
+ },
+ {
+  "category": "免费Token·一次性额度",
+  "name": "华为云 MaaS 免费服务｜openPangu-2.0-Pro/Flash",
+  "quota": "每预置模型200万Token（领取后可用(有效期官方文档未明示)）",
+  "term": "以控制台为准",
+  "fit": "数据风险：中:含第三方模型,数据经华为+厂商;保密资料脱敏",
+  "url": "https://support.huaweicloud.com/flexus-solution-aislt/flexus_solution_004.html",
+  "probe": "https://support.huaweicloud.com/flexus-solution-aislt/flexus_solution_004.html",
+  "steps": "领取条件：在线推理-预置服务-免费服务页逐个领取额度；防扣费：额度用完需开通付费服务才继续;仅西南-贵阳一区域商用API；核实状态：已验证(有效期与适用范围待控制台复核)（2026-12-07 官方页核验）"
+ },
+ {
+  "category": "免费Token·一次性额度",
+  "name": "华为云 AgentArts｜预置模型",
+  "quota": "激活赠200万Token(基础版限时免费)（一次性）",
+  "term": "以控制台为准",
+  "fit": "数据风险：中",
+  "url": "https://support.huaweicloud.com/usermanual-agentarts0/agentarts_05_0186.html",
+  "probe": "https://support.huaweicloud.com/usermanual-agentarts0/agentarts_05_0186.html",
+  "steps": "领取条件：激活AgentArts；防扣费：用完需开通MaaS付费模型；核实状态：已验证（2026-12-07 官方页核验）"
+ },
+ {
+  "category": "免费Token·一次性额度",
+  "name": "网易有道智云体验金｜大模型API/有道TokenPlan(适用范围待确认)",
+  "quota": "新用户100元体验金(注册10+实名40+加客服微信50)（一次性体验金）",
+  "term": "以活动页为准",
+  "fit": "数据风险：低",
+  "url": "https://ai.youdao.com/new/newuser-promotion.s",
+  "probe": "https://ai.youdao.com/new/newuser-promotion.s",
+  "steps": "领取条件：注册+实名+加客服微信；防扣费：预付体验金制,用完不自动扣银行卡；核实状态：已验证(体验金可否抵大模型API待控制台确认)（2026-12-07 官方页核验）"
+ },
+ {
+  "category": "免费Token·一次性额度",
+  "name": "UCloud 星图(原UModelVerse)｜GLM-5",
+  "quota": "新用户50万Token(限时赠送,有效期未公开)（一次性）",
+  "term": "以控制台为准",
+  "fit": "数据风险：中高:聚合平台;保密资料脱敏",
+  "url": "https://www.ucloud.cn",
+  "probe": "https://www.ucloud.cn",
+  "steps": "领取条件：实名后建Key;海外模型默认不展示需客服开通；防扣费：预付制；核实状态：待控制台复核（2026-12-07 官方页核验）"
+ },
+ {
+  "category": "免费Token·一次性额度",
+  "name": "天翼云息壤｜息壤模型",
+  "quota": "50万Token（14天有效,可叠加未到期额度并重置有效期）",
+  "term": "以活动页为准",
+  "fit": "数据风险：中",
+  "url": "https://www.ctyun.cn/developer/article/858027579121733",
+  "probe": "https://www.ctyun.cn/developer/article/858027579121733",
+  "steps": "领取条件：新老用户均可领；防扣费：到期后需开通按量或Token Plan；核实状态：已验证(多源含官方社区)（2026-12-07 官方页核验）"
+ },
+ {
+  "category": "免费Token·一次性额度",
+  "name": "国家超算 SCNet MaaS特惠第三期｜GLM-5.3-Flash",
+  "quota": "新客1000万Token量包,可开API Key（30天有效）",
+  "term": "活动至2026-12-31",
+  "fit": "数据风险：低",
+  "url": "https://www.scnet.cn/home/subject/maas/index.html",
+  "probe": "https://www.scnet.cn/home/subject/maas/index.html",
+  "steps": "领取条件：新客领取；防扣费：用尽自动扣现金余额;领取后先确认余额与扣费设置；核实状态：已验证(B档)（2026-12-07 官方页核验）"
+ },
+ {
+  "category": "免费Token·一次性额度",
+  "name": "Scaleway Generative APIs｜目录模型",
+  "quota": "首100万Token免费+60分钟音频转写（一次性(官方FAQ未给重置周期)）",
+  "term": "以控制台为准",
+  "fit": "数据风险：低:厂商称不训练处理后不保留(DPA未直读,保密使用前复核)",
+  "url": "https://www.scaleway.com/en/docs/generative-apis/faq/",
+  "probe": "https://www.scaleway.com/en/docs/generative-apis/faq/",
+  "steps": "领取条件：需绑卡+KYC;巴黎托管；防扣费：第1000001个Token起自动计费,无硬停阈值只有告警;须设账单告警；核实状态：已验证（2026-12-07 官方页核验）"
+ },
+ {
+  "category": "免费Token·一次性额度",
+  "name": "Nebius Builder Program｜Token Factory模型",
+  "quota": "$25 Token Factory信用+$25 AI Cloud GPU信用(另Tavily $25/Toloka $50)（发放后90天过期）",
+  "term": "90天",
+  "fit": "数据风险：待复核(训练条款未直读,保密使用前查条款)",
+  "url": "https://dev.nebius.com/builders",
+  "probe": "https://dev.nebius.com/builders",
+  "steps": "领取条件：免费加入,邮箱验证,表单问GitHub资料；防扣费：仅学习/原型,禁止生产与营收用途;普通Token Factory账号需首付$25勿混淆；核实状态：已验证（2026-12-07 官方页核验）"
+ },
+ {
+  "category": "免费Token·一次性额度",
+  "name": "AI21 Labs(Jamba)｜Jamba系列",
+  "quota": "$10试用金,无需绑卡（一次性;有效期官方冲突(文档3个月/定价页7天)）",
+  "term": "以控制台为准",
+  "fit": "数据风险：未核实",
+  "url": "https://docs.ai21.com/docs/usage-cost",
+  "probe": "https://docs.ai21.com/docs/usage-cost",
+  "steps": "领取条件：注册自动发放；防扣费：到期后需绑支付才继续；核实状态：已验证(有效期待控制台复核)（2026-12-07 官方页核验）"
+ },
+ {
+  "category": "免费Token·一次性额度",
+  "name": "Hyperbolic Inference｜11个开源模型",
+  "quota": "电话验证后$1额度（一次性）",
+  "term": "以控制台为准",
+  "fit": "数据风险：未核实",
+  "url": "https://api.hyperbolic.ai/inference/v1",
+  "probe": "https://api.hyperbolic.ai/inference/v1",
+  "steps": "领取条件：电话验证;300 RPM/Key；防扣费：预付制,余额归零即停;自动充值需手动开启;最低$5充值升Pro；核实状态：已验证（2026-12-07 官方页核验）"
+ },
+ {
+  "category": "免费Token·一次性额度",
+  "name": "Novita AI(推荐返利)｜目录模型",
+  "quota": "推荐双方各$10(推荐人上限$500);无自动注册赠金（一次性）",
+  "term": "以活动页为准",
+  "fit": "数据风险：中:聚合平台;保密资料脱敏",
+  "url": "https://blogs.novita.ai/free-llm-api-comparison-2026/",
+  "probe": "https://blogs.novita.ai/free-llm-api-comparison-2026/",
+  "steps": "领取条件：需他人推荐链接注册；防扣费：预付制,余额用完即停；核实状态：已验证（2026-12-07 官方页核验）"
+ },
+ {
+  "category": "免费Token·一次性额度",
+  "name": "Upstage Solar｜solar-pro4",
+  "quota": "$10注册金说法(2026-12-01/12-04复核:官方现行页未再确认通用注册金;仅机构计划确认)（约3个月(旧口径)）",
+  "term": "以控制台为准",
+  "fit": "数据风险：条款冲突:一说不使用输入输出训练,一说2026-11-30生效条款允许用于服务改进与AI研发;保密禁用直至控制台确认",
+  "url": "https://console.upstage.ai/docs/getting-started",
+  "probe": "https://console.upstage.ai/docs/getting-started",
+  "steps": "领取条件：注册；防扣费：用量超信用后可继续并向已绑支付方式收费;先设月度上限；核实状态：待控制台复核(可能已停发)（2026-12-07 官方页核验）"
+ },
+ {
+  "category": "免费Token·一次性额度",
+  "name": "NLP Cloud｜目录模型",
+  "quota": "$15免费额度(Pay-As-You-Go自动到账)（一次性）",
+  "term": "以控制台为准",
+  "fit": "数据风险：未核实",
+  "url": "以官方页为准",
+  "probe": "以官方页为准",
+  "steps": "领取条件：需电话验证(另有说法需绑卡)；防扣费：后付费开票制,风险中高;领前设上限；核实状态：已验证(条件待复核)（2026-12-07 官方页核验）"
+ },
+ {
+  "category": "免费Token·一次性额度",
+  "name": "Kimi 开放平台新人券｜Kimi K3.1 Pro/K3(适用范围口径冲突)",
+  "quota": "国内新用户¥15代金券(大陆手机号+实名)（3个月有效,优先抵扣）",
+  "term": "3个月",
+  "fit": "数据风险：低(厂商直连)",
+  "url": "https://www.kimi.com/help/kimi-api/api-free-trial",
+  "probe": "https://www.kimi.com/help/kimi-api/api-free-trial",
+  "steps": "领取条件：大陆手机号+实名认证；防扣费：旗舰模型调用可能需先充值¥10解锁(K3.1 Pro快速开始口径);国际站需充值≥$1无免费层；核实状态：已验证(抵扣范围待控制台复核)（2026-12-07 官方页核验）"
+ },
+ {
+  "category": "免费Token·一次性额度",
+  "name": "百川智能｜Baichuan4-Turbo/Air",
+  "quota": "80元赠金/3个月(约533万Token按Turbo价折算);1000万Token说法源于2024年发布期未再确认（3个月）",
+  "term": "3个月",
+  "fit": "数据风险：低",
+  "url": "https://platform.baichuan-ai.com/playground",
+  "probe": "https://platform.baichuan-ai.com/playground",
+  "steps": "领取条件：注册；防扣费：赠金用完即停(以控制台为准)；核实状态：待控制台复核(1000万口径降级不可靠)（2026-12-07 官方页核验）"
+ },
+ {
+  "category": "免费Token·一次性额度",
+  "name": "Baseten｜目录模型",
+  "quota": "新工作区起始credits约$30(官方不公布金额)（一次性）",
+  "term": "以账单页为准",
+  "fit": "数据风险：低:官方称不训练客户内容,同步推理零留存",
+  "url": "https://baseten.co/pricing",
+  "probe": "https://baseten.co/pricing",
+  "steps": "领取条件：注册新工作区；防扣费：无免费层;创业计划最高$25K+$2.5K为申请制；核实状态：已验证(金额待账单页复核)（2026-12-07 官方页核验）"
+ },
+ {
+  "category": "免费Token·签到额度",
+  "name": "Loomy(讯飞)｜Loomy平台模型",
+  "quota": "每日登录5000积分;新用户另送5000(永久池)(社区多源一致,官方公开页未见明文)（每日赠送当日清零不累积）",
+  "term": "以客户端为准",
+  "fit": "数据风险：低",
+  "url": "以客户端积分面板为准",
+  "probe": "以客户端积分面板为准",
+  "steps": "领取条件：打开客户端登录-头像-积分详情确认到账；防扣费：积分不扣费；核实状态：待控制台复核（2026-12-07 官方页核验）"
+ },
+ {
+  "category": "免费Token·签到额度",
+  "name": "豆包工作(字节)｜豆包工作模型",
+  "quota": "每日签到200额度;周一翻倍400;累计里程碑另送;30天累计最多8800;新用户另有30天体验套餐（每笔赠额30天有效;当日不领次日作废无补签）",
+  "term": "活动存续口径冲突,以客户端显示为准",
+  "fit": "数据风险：低",
+  "url": "以客户端签到弹窗为准",
+  "probe": "以客户端签到弹窗为准",
+  "steps": "领取条件：电脑版登录-头像-免费用豆包/签到弹窗-立即签到；防扣费：额度不扣费；核实状态：待控制台复核（2026-12-07 官方页核验）"
+ },
+ {
+  "category": "免费Token·签到额度",
+  "name": "AStudio星火(讯飞)｜星火平台模型",
+  "quota": "体验版每日登录100积分;标准版200/天;高级版400/天;新用户另送1000积分(3个月)（每日登录积分约31天有效(社区口径);仅个人账号）",
+  "term": "以客户端为准",
+  "fit": "数据风险：低",
+  "url": "以客户端每日积分弹窗为准",
+  "probe": "以客户端每日积分弹窗为准",
+  "steps": "领取条件：打开客户端登录自动到账,点确认后到积分区核对；防扣费：积分不扣费；核实状态：待控制台复核（2026-12-07 官方页核验）"
+ },
+ {
+  "category": "免费Token·签到额度",
+  "name": "百度DuMate搭子｜DuMate模型",
+  "quota": "每日签到500积分(社区多源一致;官方计费文档未公布数字)（30天有效可累积,当月有上限;PC/手机双端各算一次(社区口径)）",
+  "term": "以活动页为准",
+  "fit": "数据风险：低",
+  "url": "以客户端活动中心为准",
+  "probe": "以客户端活动中心为准",
+  "steps": "领取条件：客户端登录百度账号-礼物图标-活动中心-签到领取；防扣费：积分不扣费；核实状态：待控制台复核（2026-12-07 官方页核验）"
+ },
+ {
+  "category": "免费Token·签到额度",
+  "name": "QuWork｜QuWork模型",
+  "quota": "每日签到100积分;注册送1000(社区/插件实测口径)（服务端次日00:00刷新;有效期官方未公布）",
+  "term": "以客户端为准",
+  "fit": "数据风险：低",
+  "url": "以客户端积分区为准",
+  "probe": "以客户端积分区为准",
+  "steps": "领取条件：客户端登录-积分区-每日奖励领取；防扣费：积分不扣费；核实状态：待控制台复核（2026-12-07 官方页核验）"
+ },
+ {
+  "category": "免费Token·签到额度",
+  "name": "KukuAI库库AI(百度文库)｜库库AI模型",
+  "quota": "每日签到领AI积分(数量官方未公布);连续签到另有百度网盘7天VIP(社区口径)（以活动页为准）",
+  "term": "以活动页为准",
+  "fit": "数据风险：低",
+  "url": "https://kukuai.cn",
+  "probe": "https://kukuai.cn",
+  "steps": "领取条件：登录百度账号-签到领奖-签到；防扣费：积分不扣费；核实状态：待控制台复核（2026-12-07 官方页核验）"
+ },
+ {
+  "category": "免费Token·签到额度",
+  "name": "OfficeAce果办(华为云)｜OfficeAce模型",
+  "quota": "每日奖励领取(与一次性新人礼同一次下发,数量官方未公布)（当日结算,重复领取不重复发放）",
+  "term": "以客户端为准",
+  "fit": "数据风险：低",
+  "url": "以客户端订阅/福利区为准",
+  "probe": "以客户端订阅/福利区为准",
+  "steps": "领取条件：客户端登录华为云账号-福利区-领取每日奖励；防扣费：奖励不扣费；核实状态：待控制台复核（2026-12-07 官方页核验）"
+ },
+ {
+  "category": "免费Token·签到额度",
+  "name": "AtomCode(AtomGit)｜CodingPlan模型(含GLM-5.2等)",
+  "quota": "非签到制:CodingPlan免费权益每日限量发放(Lite 30天每日约1000人;Pro体验版7天每日10:00约100人)（权益7-30天;用量按5小时滚动窗口计）",
+  "term": "以客户端为准",
+  "fit": "数据风险：低",
+  "url": "https://atomcode.atomgit.com/docs/zh/login.html",
+  "probe": "https://atomcode.atomgit.com/docs/zh/login.html",
+  "steps": "领取条件：客户端内输入/login完成AtomGit授权后自动申领；防扣费：免费权益不扣费;站外调用需自备Key；核实状态：已验证(档位名额以客户端为准)（2026-12-07 官方页核验）"
+ },
+ {
+  "category": "免费Token·签到额度",
+  "name": "Codar科搭(SpeedAI)｜Codar模型",
+  "quota": "每日签到(滚动24小时一次,积分数量官方未公布);另有免费模型活动（滚动24小时窗口）",
+  "term": "以客户端为准",
+  "fit": "数据风险：低",
+  "url": "以客户端积分区为准",
+  "probe": "以客户端积分区为准",
+  "steps": "领取条件：客户端登录-积分区-签到；防扣费：积分不扣费；核实状态：待控制台复核（2026-12-07 官方页核验）"
+ },
+ {
+  "category": "免费Token·签到额度",
+  "name": "智谱清言(网页)｜清言模型",
+  "quota": "登录账号每日签到与任务中心积分(数量官方未公布)（以任务中心为准）",
+  "term": "以任务中心为准",
+  "fit": "数据风险：低",
+  "url": "https://chatglm.cn",
+  "probe": "https://chatglm.cn",
+  "steps": "领取条件：网页登录-头像-任务中心-逐个完成每日任务-领取；防扣费：积分不扣费；核实状态：待控制台复核（2026-12-07 官方页核验）"
+ },
+ {
+  "category": "免费Token·签到额度",
+  "name": "Cline Free｜轮换免费模型",
+  "quota": "登录Cline账号后有轮换免费模型,每模型每日限额(数字不公布)（按日重置,模型名单轮换）",
+  "term": "以扩展内为准",
+  "fit": "数据风险：中:官方明文免费使用数据可能用于改进模型;保密禁用",
+  "url": "https://docs.cline.bot/getting-started/free-models",
+  "probe": "https://docs.cline.bot/getting-started/free-models",
+  "steps": "领取条件：编辑器装Cline扩展-登录账号-选FREE标记模型；防扣费：免费模型仅限Cline扩展/CLI,不支持经Cline API使用；核实状态：已验证（2026-12-07 官方页核验）"
+ },
+ {
+  "category": "免费Token·签到额度",
+  "name": "Kiro Free(AWS)｜Kiro模型",
+  "quota": "50 credits/月永久免费档（每月重置）",
+  "term": "长期",
+  "fit": "数据风险：低",
+  "url": "https://kiro.dev/docs/billing/",
+  "probe": "https://kiro.dev/docs/billing/",
+  "steps": "领取条件：注册Kiro账号(付费账单国家名单含China;网络可达性未实测)；防扣费：500试用credits自2026-11-01起只随首次升级付费计划发放(需绑卡),新账号无500试用；核实状态：已验证（2026-12-07 官方页核验）"
+ },
+ {
+  "category": "免费Token·周月池",
+  "name": "Tabbit(美团系浏览器)｜Tabbit AI模型",
+  "quota": "免费档每周AI用量1x;设为默认浏览器解锁Standard档10x周用量+完整Agent模式($0)（按周重置）",
+  "term": "长期",
+  "fit": "数据风险：中",
+  "url": "以官方定价页为准",
+  "probe": "以官方定价页为准",
+  "steps": "领取条件：下载登录注册-系统设置设为默认浏览器-回浏览器确认Standard；防扣费：$0档不扣费;伪造默认浏览器标记解锁属违规,须真实设置；核实状态：已验证(官方定价页经指南转述)（2026-12-07 官方页核验）"
+ },
+ {
+  "category": "免费Token·一次性额度",
+  "name": "Google Cloud Welcome credit｜Vertex AI等Google Cloud服务",
+  "quota": "$300 Welcome credit,90天,试用期不扣费（一次性90天）",
+  "term": "90天",
+  "fit": "数据风险：低",
+  "url": "https://docs.cloud.google.com/free/docs/free-cloud-features",
+  "probe": "https://docs.cloud.google.com/free/docs/free-cloud-features",
+  "steps": "领取条件：仅限从未付费新客户;注册必须提供信用卡等有效付款方式；防扣费：不升级则试用账单账户关闭资源停止;绑卡门槛高；核实状态：已验证(大陆实操待复核)（2026-12-07 官方页核验）"
  }
 ]
