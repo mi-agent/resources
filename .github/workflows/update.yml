@@ -12,11 +12,13 @@ jobs:
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
       - run: pip install openpyxl
+      - name: 每日自动核实（官方页信号 -> 核实层）
+        run: python verify.py
       - run: python build.py
       - name: Commit
         run: |
           git config user.name "tracker-bot"
           git config user.email "bot@users.noreply.github.com"
-          git add free-resources.xlsx providers.csv state.json README.md
+          git add free-resources.xlsx providers.csv state.json README.md verified_overrides.json state_verify.json verified/每日核实报告.md
           git diff --cached --quiet || git commit -m "chore: daily update"
           git push
