@@ -1,8 +1,8 @@
 ﻿provider,region,tier,free_models,card,max_context,base_url,key_url,top_models,rate_limit,status
-NVIDIA NIM,🌐 海外,永久免费层,83,需手机验证,1M,https://integrate.api.nvidia.com/v1,https://build.nvidia.com/settings/api-keys,poolside/laguna-xs-2.1；nvidia/nemotron-3.5-embed-1b；moonshotai/kimi-k2.6,Up to 40 RPM,有效
+NVIDIA NIM,🌐 海外,永久免费层,83,需手机验证,1M,https://integrate.api.nvidia.com/v1,https://build.nvidia.com/settings/api-keys,poolside/laguna-xs-2.1；z-ai/glm-5.3-flash；nvidia/nemotron-3.5-embed-1b,Up to 40 RPM,有效
 ModelScope,🇨🇳 国内,永久免费层,33,需注册,1M,https://api-inference.modelscope.cn/v1,https://modelscope.cn/my/myaccesstoken,deepseek-ai/DeepSeek-V4.1-Flash；nex-agi/Nex-N2.5-mini；nex-agi/Nex-N2.5-Pro,-,有效
 Cloudflare Workers AI,🌐 海外,永久免费层,24,无需信用卡,256K,https://api.cloudflare.com/client/v4/accounts/{account_id}/ai/run,https://dash.cloudflare.com/profile/api-tokens,@cf/thinkingmachines/inkling-2-small；@cf/zai-org/glm-5.3；@cf/deepseek-ai/deepseek-v4.1-flash-1017,-,有效
-OpenRouter,🌐 海外,可更新额度,23,Free tier；累计购买$10后1000次/日,1M,https://openrouter.ai/api/v1,https://openrouter.ai/workspaces/default/keys,NVIDIA: Nemotron 3 Ultra (free)；Crouton Alpha；Baidu: ERNIE-5.5-Flash-Preview (free),,有效
+OpenRouter,🌐 海外,可更新额度,22,Free tier；累计购买$10后1000次/日,1M,https://openrouter.ai/api/v1,https://openrouter.ai/workspaces/default/keys,NVIDIA: Nemotron 3 Ultra (free)；Crouton Alpha；NVIDIA: Nemotron 3.5 Super VL (free),,有效
 Kilo Code,🌐 海外,每日免费池,18,无需信用卡(匿名200次/小时),1M,https://api.kilo.ai/api/gateway,https://app.kilo.ai/profile,Kilo Auto Free,匿名200次/小时·可能路由训练型厂商,有效
 OpenCode Zen,🌐 海外,永久免费层,18,需注册,4M,https://opencode.ai/zen/v1,https://opencode.ai/auth,MiMo-V2.6-Flash Free；DeepSeek V4.1 Flash Free；Iceman Free,,有效
 Google Gemini,🌐 海外,永久免费层,14,无需信用卡,1M,https://generativelanguage.googleapis.com/v1beta,https://aistudio.google.com/app/apikey,Gemini 4 Hydrogen；Gemini 3.8 Flash；Gemini 3.7 Flash,Varies by model and acc..,有效
@@ -22,8 +22,8 @@ Requesty,🌐 海外,每日免费池,4,"注册,无需绑卡",,-,https://www.requ
 讯飞星火 Spark 小模型,🇨🇳 国内,永久免费层,4,登录星辰MaaS开通模型/建应用,,-,https://xinhuo.xfyun.cn/sparkapi,Spark-X2.5-1.7B；Spark-X2.6-4B；Spark-X2.6-1.7B,X2.6-4B/X2.6-1.7B/X2.5-4B限时免费0元(官方未公布截止);X2.5-1.7B标免费(未承诺永久),有效
 书生·端砚墨点计划(上海AI实验室),🇨🇳 国内,周/月免费池,4,"注册即领,免绑卡;最多10个Key;Key只显示一次",,-,https://discovery.intern-ai.org.cn/token-plan/home,书生-S2；Atria-Dawn-Preview；Agents-A1(0墨点限时免费),"测试期每月赠送墨点(官方未公布每月墨点数,登录后看余额;第三方实测10墨点/月)",有效
 Runcrate,🌐 海外,周/月免费池,4,GitHub登录免卡(账号≥30天);Google注册需绑卡,,-,https://runcrate.ai/inference/free,DeepSeek-V4.1-Flash；GLM-5.3/Flash；Qwen3.8-Flash,"5个开放模型周额度(额度量未公布,控制台可见)",有效
-Pollinations,🌐 海外,每日免费池,3,无需信用卡,,https://text.pollinations.ai/,https://pollinations.ai/,Pollinations,100条/日·缓存公开,有效
 Kiro AI,🌐 海外,月免费池,3,需注册,,https://kiro.dev,https://kiro.dev/,Kiro Free,50 credits/月,有效
+Pollinations,🌐 海外,每日免费池,3,无需信用卡,,https://text.pollinations.ai/,https://pollinations.ai/,Pollinations,100条/日·缓存公开,有效
 SEA-LION(AI Singapore),🌐 海外,每日免费池,3,Google登录领1个Trial Key,,-,https://docs.sea-lion.ai,Qwen-SEA-LION-v4.5-27B；Llama-SEA-LION-v3.5-70B；SEA-Guard,"10次/分钟/用户,无公布日额度",有效
 阿里云百炼,🇨🇳 国内,一次性额度,3,"实名首次开通,仅华北2(北京)",,-,https://help.aliyun.com/zh/model-studio/new-free-quota,Qwen；DeepSeek；Kimi等(逐模型查定价表),每模型通常100万Token(70+模型合计7000万+);qwen4-max/,有效
 SiliconFlow,🇨🇳 国内,永久免费层+限时活动,2,需实名认证,0,https://api.siliconflow.cn/v1,https://cloud.siliconflow.cn/account/ak,XingChenAGI/Xing4.1-Preview；Qwen/Qwen2.5-7B-Instruct；Qwen/Qwen3-8B,免费至2026-12-15,有效

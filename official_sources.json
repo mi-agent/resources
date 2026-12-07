@@ -1,0 +1,746 @@
+{
+ "七牛云 Conatus Free": {
+  "urls": [
+   "https://www.qiniu.com/ai/free-models/conatus-2026"
+  ],
+  "aliases": [
+   "Conatus Free"
+  ],
+  "manual": true
+ },
+ "商汤 SenseNova Token Plan": {
+  "urls": [
+   "https://www.sensetime.com/cn/faq"
+  ],
+  "aliases": [
+   "SenseNova Token Plan"
+  ],
+  "manual": true
+ },
+ "AMD Radeon Cloud Token Factory": {
+  "urls": [
+   "https://amd-aim.github.io/radeon-cloud-docs/guides/token-factory/"
+  ],
+  "aliases": [
+   "AMD Radeon Cloud Token Factory"
+  ],
+  "manual": true
+ },
+ "魔搭 ModelScope": {
+  "urls": [
+   "https://modelscope.cn/docs/magicube/intro"
+  ],
+  "aliases": [
+   "ModelScope"
+  ]
+ },
+ "NVIDIA NIM": {
+  "urls": [
+   "https://build.nvidia.com",
+   "https://build.nvidia.com/settings/api-keys"
+  ],
+  "aliases": [
+   "NVIDIA NIM"
+  ]
+ },
+ "Groq": {
+  "urls": [
+   "https://console.groq.com/docs/rate-limits",
+   "https://console.groq.com/keys"
+  ],
+  "aliases": [
+   "Groq"
+  ]
+ },
+ "OpenRouter :free": {
+  "urls": [
+   "https://openrouter.ai/docs/faq"
+  ],
+  "aliases": [
+   "OpenRouter ",
+   "free"
+  ]
+ },
+ "Cloudflare Workers AI": {
+  "urls": [
+   "https://developers.cloudflare.com/workers-ai/platform/pricing/",
+   "https://dash.cloudflare.com/profile/api-tokens"
+  ],
+  "aliases": [
+   "Cloudflare Workers AI"
+  ]
+ },
+ "Google Gemini 免费层": {
+  "urls": [
+   "https://ai.google.dev/gemini-api/docs/pricing"
+  ],
+  "aliases": [
+   "Google Gemini "
+  ]
+ },
+ "模力方舟 Moark": {
+  "urls": [
+   "https://moark.ai/docs/getting-started"
+  ],
+  "aliases": [
+   "Moark"
+  ],
+  "manual": true
+ },
+ "火山方舟协作奖励": {
+  "urls": [
+   "https://www.volcengine.com/product/ark"
+  ],
+  "aliases": []
+ },
+ "阶跃星辰 StepFun": {
+  "urls": [
+   "https://platform.stepfun.com"
+  ],
+  "aliases": [
+   "StepFun"
+  ]
+ },
+ "OpenAI 数据共享": {
+  "urls": [
+   "https://help.openai.com/en/articles/10306912-sharing-feedback-evaluation-and-fine-tuning-data-and-api-inputs-and-outputs-with-openai"
+  ],
+  "aliases": [
+   "OpenAI "
+  ]
+ },
+ "Agnes AI(Sapiens AI)": {
+  "urls": [
+   "https://agnes-ai.com/en/docs/pricing"
+  ],
+  "aliases": [
+   "Agnes AI",
+   "Sapiens AI"
+  ]
+ },
+ "OVHcloud AI Endpoints": {
+  "urls": [
+   "https://docs.ovhcloud.com/en/guides/public-cloud/ai-machine-learning/ai-endpoints-getting-started",
+   "https://www.ovhcloud.com/en/public-cloud/ai-endpoints/catalog/"
+  ],
+  "aliases": [
+   "OVHcloud AI Endpoints"
+  ]
+ },
+ "Pollinations Classic": {
+  "urls": [
+   "https://raw.githubusercontent.com/pollinations/pollinations/master/APIDOCS.md"
+  ],
+  "aliases": [
+   "Pollinations Classic"
+  ]
+ },
+ "Inpherio": {
+  "urls": [
+   "https://inpherio.co.uk/free-models"
+  ],
+  "aliases": [
+   "Inpherio"
+  ],
+  "manual": true
+ },
+ "SEA-LION(AI Singapore)": {
+  "urls": [
+   "https://docs.sea-lion.ai"
+  ],
+  "aliases": [
+   "AI Singapore",
+   "SEA-LION"
+  ],
+  "manual": true
+ },
+ "Aion Labs": {
+  "urls": [
+   "https://www.aionlabs.ai/docs/rate-limits/",
+   "https://www.aionlabs.ai/app/api-keys/"
+  ],
+  "aliases": [
+   "Aion Labs"
+  ]
+ },
+ "Kilo Gateway": {
+  "urls": [
+   "https://kilo.ai/docs/gateway/authentication"
+  ],
+  "aliases": [
+   "Kilo Gateway"
+  ]
+ },
+ "Requesty": {
+  "urls": [
+   "https://www.requesty.ai/pricing"
+  ],
+  "aliases": [
+   "Requesty"
+  ],
+  "manual": true
+ },
+ "LLM7.io": {
+  "urls": [
+   "https://github.com/chigwell/llm7.io/blob/HEAD/TERMS.md",
+   "https://token.llm7.io"
+  ],
+  "aliases": [
+   "LLM7.io"
+  ]
+ },
+ "Poe API(Quora)": {
+  "urls": [
+   "https://api.poe.com/v1"
+  ],
+  "aliases": [
+   "Poe API",
+   "Quora"
+  ]
+ },
+ "MonkeyCode(长亭/百智云)": {
+  "urls": [
+   "https://monkeycode-ai.com/pricing"
+  ],
+  "aliases": [
+   "MonkeyCode"
+  ]
+ },
+ "智谱 BigModel GLM Flash": {
+  "urls": [
+   "https://docs.bigmodel.cn/cn/guide/start/pricing"
+  ],
+  "aliases": [
+   "BigModel GLM Flash"
+  ]
+ },
+ "硅基流动免费模型": {
+  "urls": [
+   "https://www.siliconflow.cn/models/Qwen%2FQwen2.5-7B-Instruct"
+  ],
+  "aliases": []
+ },
+ "讯飞星火 Spark 小模型": {
+  "urls": [
+   "https://xinhuo.xfyun.cn/sparkapi"
+  ],
+  "aliases": [
+   "Spark "
+  ],
+  "manual": true
+ },
+ "快手 KAT-Coder-Air": {
+  "urls": [
+   "https://www.streamlake.com/product/kat-coder"
+  ],
+  "aliases": [
+   "KAT-Coder-Air"
+  ],
+  "manual": true
+ },
+ "白山智算免费模型": {
+  "urls": [
+   "http://ai.baishan.com/website/model-api"
+  ],
+  "aliases": [],
+  "manual": true
+ },
+ "StepFun Model Lab 实验模型": {
+  "urls": [
+   "https://platform.stepfun.com"
+  ],
+  "aliases": [
+   "StepFun Model Lab "
+  ],
+  "manual": true
+ },
+ "硅基流动 Xing4.1-Preview 限时免费": {
+  "urls": [
+   "https://www.siliconflow.cn/news/aa52fbe4-3577-4929-8934-b4f3d4981e91"
+  ],
+  "aliases": [
+   "Xing4.1-Preview "
+  ]
+ },
+ "天翼AI星辰 Xing4.1-Preview 10亿券": {
+  "urls": [
+   "https://www.teleai.com.cn/"
+  ],
+  "aliases": [
+   "Xing4.1-Preview 10"
+  ],
+  "manual": true
+ },
+ "Kimi for Science 科研支持计划": {
+  "urls": [
+   "https://kimi.ai/news/kimi-for-science-program"
+  ],
+  "aliases": [
+   "Kimi for Science "
+  ]
+ },
+ "华为 CodeArts 码道 每日签到": {
+  "urls": [
+   "https://support.huaweicloud.com/offers-codeartsagent/codeartsagent_offers_0004.html"
+  ],
+  "aliases": [
+   "CodeArts "
+  ]
+ },
+ "京东云 JoyClaw/JoyMaaS": {
+  "urls": [
+   "https://www.jdcloud.com"
+  ],
+  "aliases": [
+   "JoyClaw",
+   "JoyMaaS"
+  ]
+ },
+ "火山方舟 Coding Plan 新模型折扣": {
+  "urls": [
+   "https://ark.volcengine.com/region:cn-beijing/docs/coding-plan-personal-feature-release"
+  ],
+  "aliases": [
+   "Coding Plan "
+  ]
+ },
+ "Token Harbor": {
+  "urls": [
+   "https://tokenharbor.ai/pricing"
+  ],
+  "aliases": [
+   "Token Harbor"
+  ],
+  "manual": true
+ },
+ "Cohere Trial": {
+  "urls": [
+   "https://docs.cohere.com/docs/rate-limits"
+  ],
+  "aliases": [
+   "Cohere Trial"
+  ]
+ },
+ "腾讯 EdgeOne Makers": {
+  "urls": [
+   "https://cloud.tencent.com/product/makers"
+  ],
+  "aliases": [
+   "EdgeOne Makers"
+  ],
+  "manual": true
+ },
+ "书生·端砚墨点计划(上海AI实验室)": {
+  "urls": [
+   "https://discovery.intern-ai.org.cn/token-plan/home"
+  ],
+  "aliases": [],
+  "manual": true
+ },
+ "Runcrate": {
+  "urls": [
+   "https://runcrate.ai/inference/free"
+  ],
+  "aliases": [
+   "Runcrate"
+  ],
+  "manual": true
+ },
+ "Gonka Broker": {
+  "urls": [
+   "https://gonkabroker.com/free-llm-api/",
+   "https://app.gonkabroker.com/signup"
+  ],
+  "aliases": [
+   "Gonka Broker"
+  ]
+ },
+ "AxForge": {
+  "urls": [
+   "https://axforge.ai/pricing/"
+  ],
+  "aliases": [
+   "AxForge"
+  ],
+  "manual": true
+ },
+ "Vercel AI Gateway": {
+  "urls": [
+   "https://vercel.com/docs/ai-gateway/pricing"
+  ],
+  "aliases": [
+   "Vercel AI Gateway"
+  ],
+  "manual": true
+ },
+ "IBM watsonx.ai Lite": {
+  "urls": [
+   "https://cloud.ibm.com/catalog/services/watsonxai-runtime"
+  ],
+  "aliases": [
+   "IBM watsonx.ai Lite"
+  ],
+  "manual": true
+ },
+ "Coze 扣子(个人免费版)": {
+  "urls": [
+   "https://www.coze.cn"
+  ],
+  "aliases": [
+   "Coze "
+  ]
+ },
+ "MiniMax Code": {
+  "urls": [
+   "https://code.minimax.cn/docs/changelog"
+  ],
+  "aliases": [
+   "MiniMax Code"
+  ]
+ },
+ "京东 JoyCode": {
+  "urls": [
+   "https://www.jdcloud.com"
+  ],
+  "aliases": [
+   "JoyCode"
+  ]
+ },
+ "OpenCode Zen 免费模型": {
+  "urls": [
+   "https://opencode.ai/zen"
+  ],
+  "aliases": [
+   "OpenCode Zen "
+  ]
+ },
+ "阿里云百炼": {
+  "urls": [
+   "https://help.aliyun.com/zh/model-studio/new-free-quota"
+  ],
+  "aliases": [],
+  "manual": true
+ },
+ "百度千帆": {
+  "urls": [
+   "https://cloud.baidu.com/doc/qianfan/s/Imi2rpirg"
+  ],
+  "aliases": [],
+  "manual": true
+ },
+ "腾讯 TokenHub": {
+  "urls": [
+   "https://cloud.tencent.com/document/product/1823/130053"
+  ],
+  "aliases": [
+   "TokenHub"
+  ],
+  "manual": true
+ },
+ "移动云 MoMA": {
+  "urls": [
+   "https://ecloud.10086.cn/op-help-center/doc/article/92837"
+  ],
+  "aliases": [
+   "MoMA"
+  ],
+  "manual": true
+ },
+ "讯飞 Spark-X2.6": {
+  "urls": [
+   "https://maas.xfyun.cn/modelSquare"
+  ],
+  "aliases": [
+   "Spark-X2.6"
+  ],
+  "manual": true
+ },
+ "微信小程序云开发成长计划": {
+  "urls": [
+   "https://mp.weixin.qq.com/"
+  ],
+  "aliases": []
+ },
+ "华为云 MaaS 免费服务": {
+  "urls": [
+   "https://support.huaweicloud.com/flexus-solution-aislt/flexus_solution_004.html"
+  ],
+  "aliases": [
+   "MaaS "
+  ],
+  "manual": true
+ },
+ "华为云 AgentArts": {
+  "urls": [
+   "https://support.huaweicloud.com/usermanual-agentarts0/agentarts_05_0186.html"
+  ],
+  "aliases": [
+   "AgentArts"
+  ],
+  "manual": true
+ },
+ "网易有道智云体验金": {
+  "urls": [
+   "https://ai.youdao.com/new/newuser-promotion.s"
+  ],
+  "aliases": [],
+  "manual": true
+ },
+ "UCloud 星图(原UModelVerse)": {
+  "urls": [
+   "https://www.ucloud.cn"
+  ],
+  "aliases": [
+   "UCloud ",
+   "UModelVerse"
+  ]
+ },
+ "天翼云息壤": {
+  "urls": [
+   "https://www.ctyun.cn/developer/article/858027579121733"
+  ],
+  "aliases": [],
+  "manual": true
+ },
+ "国家超算 SCNet MaaS特惠第三期": {
+  "urls": [
+   "https://www.scnet.cn/home/subject/maas/index.html"
+  ],
+  "aliases": [
+   "SCNet MaaS"
+  ],
+  "manual": true
+ },
+ "Scaleway Generative APIs": {
+  "urls": [
+   "https://www.scaleway.com/en/docs/generative-apis/faq/"
+  ],
+  "aliases": [
+   "Scaleway Generative APIs"
+  ],
+  "manual": true
+ },
+ "Nebius Builder Program": {
+  "urls": [
+   "https://dev.nebius.com/builders"
+  ],
+  "aliases": [
+   "Nebius Builder Program"
+  ],
+  "manual": true
+ },
+ "AI21 Labs(Jamba)": {
+  "urls": [
+   "https://docs.ai21.com/docs/usage-cost"
+  ],
+  "aliases": [
+   "AI21 Labs",
+   "Jamba"
+  ],
+  "manual": true
+ },
+ "Hyperbolic Inference": {
+  "urls": [
+   "https://api.hyperbolic.ai/inference/v1"
+  ],
+  "aliases": [
+   "Hyperbolic Inference"
+  ]
+ },
+ "Novita AI(推荐返利)": {
+  "urls": [
+   "https://blogs.novita.ai/free-llm-api-comparison-2026/"
+  ],
+  "aliases": [
+   "Novita AI"
+  ],
+  "manual": true
+ },
+ "Kimi 开放平台新人券": {
+  "urls": [
+   "https://www.kimi.com/help/kimi-api/api-free-trial"
+  ],
+  "aliases": [
+   "Kimi "
+  ],
+  "manual": true
+ },
+ "百川智能": {
+  "urls": [
+   "https://platform.baichuan-ai.com/playground",
+   "https://platform.baichuan-ai.com/prices"
+  ],
+  "aliases": [],
+  "manual": true
+ },
+ "Baseten": {
+  "urls": [
+   "https://baseten.co/pricing"
+  ],
+  "aliases": [
+   "Baseten"
+  ],
+  "manual": true
+ },
+ "KukuAI库库AI(百度文库)": {
+  "urls": [
+   "https://kukuai.cn"
+  ],
+  "aliases": [
+   "KukuAI"
+  ]
+ },
+ "AtomCode(AtomGit)": {
+  "urls": [
+   "https://atomcode.atomgit.com/docs/zh/login.html"
+  ],
+  "aliases": [
+   "AtomCode",
+   "AtomGit"
+  ]
+ },
+ "智谱清言(网页)": {
+  "urls": [
+   "https://chatglm.cn"
+  ],
+  "aliases": []
+ },
+ "Cline Free": {
+  "urls": [
+   "https://docs.cline.bot/getting-started/free-models"
+  ],
+  "aliases": [
+   "Cline Free"
+  ]
+ },
+ "GitHub Copilot Free": {
+  "urls": [
+   "https://docs.github.com/en/copilot/about-github-copilot/subscription-plans-for-github-copilot"
+  ],
+  "aliases": [
+   "GitHub Copilot Free"
+  ]
+ },
+ "Kiro Free(AWS)": {
+  "urls": [
+   "https://kiro.dev/docs/billing/"
+  ],
+  "aliases": [
+   "AWS",
+   "Kiro Free"
+  ]
+ },
+ "Google Cloud Welcome credit": {
+  "urls": [
+   "https://docs.cloud.google.com/free/docs/free-cloud-features"
+  ],
+  "aliases": [
+   "Google Cloud Welcome credit"
+  ]
+ },
+ "ModelScope": {
+  "urls": [
+   "https://modelscope.cn/my/myaccesstoken"
+  ],
+  "aliases": [
+   "ModelScope"
+  ]
+ },
+ "OpenRouter": {
+  "urls": [
+   "https://openrouter.ai/workspaces/default/keys"
+  ],
+  "aliases": [
+   "OpenRouter"
+  ]
+ },
+ "Kilo Code": {
+  "urls": [
+   "https://app.kilo.ai/profile"
+  ],
+  "aliases": [
+   "Kilo Code"
+  ]
+ },
+ "OpenCode Zen": {
+  "urls": [
+   "https://opencode.ai/auth"
+  ],
+  "aliases": [
+   "OpenCode Zen"
+  ]
+ },
+ "Google Gemini": {
+  "urls": [
+   "https://aistudio.google.com/app/apikey"
+  ],
+  "aliases": [
+   "Google Gemini"
+  ]
+ },
+ "Cohere": {
+  "urls": [
+   "https://dashboard.cohere.com/api-keys"
+  ],
+  "aliases": [
+   "Cohere"
+  ]
+ },
+ "Agnes AI": {
+  "urls": [
+   "https://platform.agnes-ai.com/settings/apiKeys"
+  ],
+  "aliases": [
+   "Agnes AI"
+  ]
+ },
+ "Z AI (Zhipu AI)": {
+  "urls": [
+   "https://open.bigmodel.cn/usercenter/apikeys"
+  ],
+  "aliases": [
+   "Z AI ",
+   "Zhipu AI"
+  ]
+ },
+ "Pollinations": {
+  "urls": [
+   "https://pollinations.ai/"
+  ],
+  "aliases": [
+   "Pollinations"
+  ]
+ },
+ "Kiro AI": {
+  "urls": [
+   "https://kiro.dev/"
+  ],
+  "aliases": [
+   "Kiro AI"
+  ]
+ },
+ "SiliconFlow": {
+  "urls": [
+   "https://cloud.siliconflow.cn/account/ak"
+  ],
+  "aliases": [
+   "SiliconFlow"
+  ]
+ },
+ "NLP Cloud": {
+  "urls": [
+   "https://nlpcloud.io/"
+  ],
+  "aliases": [
+   "NLP Cloud"
+  ]
+ },
+ "Hyperbolic": {
+  "urls": [
+   "https://hyperbolic.xyz/"
+  ],
+  "aliases": [
+   "Hyperbolic"
+  ]
+ }
+}
