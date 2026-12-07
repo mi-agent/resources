@@ -1,6 +1,6 @@
 # 免费 LLM API 一览（自动更新）
 
-生成：2026-12-07　上游数据：2026-12-06　有效提供商 57 个，免费模型 359 个
+生成：2026-12-07　上游数据：2026-12-06　有效提供商 56 个，免费模型 358 个
 
 | 提供商 | 地区 | 类型 | 免费模型 | 信用卡/验证 | 获取 Key |
 |---|---|---|---|---|---|
@@ -33,8 +33,8 @@
 | 阿里云百炼 | 🇨🇳 国内 | 一次性额度 | 3 | 实名首次开通,仅华北2(北京) | [获取](https://help.aliyun.com/zh/model-studio/new-free-quota) |
 | SiliconFlow | 🇨🇳 国内 | 永久免费层+限时活动 | 2 | 需实名认证 | [获取](https://cloud.siliconflow.cn/account/ak) |
 | Cline | 🌐 海外 | 客户端限定免费 | 2 | 需注册 | - |
-| Hyperbolic | 🌐 海外 | 一次性额度 | 2 | 需注册 | [获取](https://hyperbolic.xyz/) |
 | NLP Cloud | 🌐 海外 | 一次性额度 | 2 | 需注册(后付费,须设上限) | [获取](https://nlpcloud.io/) |
+| Hyperbolic | 🌐 海外 | 一次性额度 | 2 | 需注册 | [获取](https://hyperbolic.xyz/) |
 | 商汤 SenseNova Token Plan | 🇨🇳 国内 | 每日免费池 | 2 | 注册建Key(最多20个) | [获取](https://www.sensetime.com/cn/faq) |
 | 快手 KAT-Coder-Air | 🇨🇳 国内 | 一次性额度 | 2 | 实名开通万擎(资源包手动领取) | [获取](https://www.streamlake.com/product/kat-coder) |
 | 白山智算免费模型 | 🇨🇳 国内 | 永久免费层 | 2 | 注册实名 | [获取](http://ai.baishan.com/website/model-api) |
@@ -49,7 +49,6 @@
 | 天翼AI星辰 Xing4.1-Preview 10亿券 | 🇨🇳 国内 | 限时活动 | 1 | 实名领券兑换 | [获取](https://www.teleai.com.cn/) |
 | Vercel AI Gateway | 🌐 海外 | 周/月免费池 | 1 | Team账号+支付方式 | [获取](https://vercel.com/docs/ai-gateway/pricing) |
 | IBM watsonx.ai Lite | 🌐 海外 | 周/月免费池 | 1 | IBM Cloud账号(通常需支付信息);大陆个人资格未确认 | [获取](https://cloud.ibm.com/catalog/services/watsonxai-runtime) |
-| 移动云 MoMA | 🇨🇳 国内 | 一次性额度 | 1 | 实名模型广场领取,同一身份限1次 | [获取](https://ecloud.10086.cn/op-help-center/doc/article/92837) |
 | 讯飞 Spark-X2.6 | 🇨🇳 国内 | 一次性额度 | 1 | 登录开通领取 | [获取](https://maas.xfyun.cn/modelSquare) |
 | 华为云 AgentArts | 🇨🇳 国内 | 一次性额度 | 1 | 激活AgentArts | [获取](https://support.huaweicloud.com/usermanual-agentarts0/agentarts_05_0186.html) |
 | 网易有道智云体验金 | 🇨🇳 国内 | 一次性额度 | 1 | 注册+实名+加客服微信 | [获取](https://ai.youdao.com/new/newuser-promotion.s) |
@@ -81,7 +80,7 @@
 
 ## 最近变更
 
-- 2026-12-07 **数据源不可用** OpenRouter：本次未做模型级对比，保留上次快照
+- 2026-12-07 **免费模型消失** 3 个：Perch AI|crouton-alpha、Perch AI|deepseek-v4.1-flash-1017、Perch AI|glm-5.3-flash
 - 2026-12-07 **核实层移除** Mistral AI：官方免费 API 已取消（2026-12-07 官方页复核）
 - 2026-12-07 **核实层移除** Together AI：无免费层/注册金（官方页复核）
 - 2026-12-07 **核实层移除** Chutes.ai：无免费层，调用返回 402（实测）
