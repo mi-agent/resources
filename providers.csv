@@ -28,8 +28,8 @@ SEA-LION(AI Singapore),🌐 海外,每日免费池,3,Google登录领1个Trial Ke
 阿里云百炼,🇨🇳 国内,一次性额度,3,"实名首次开通,仅华北2(北京)",,-,https://help.aliyun.com/zh/model-studio/new-free-quota,Qwen；DeepSeek；Kimi等(逐模型查定价表),每模型通常100万Token(70+模型合计7000万+);qwen4-max/,有效
 SiliconFlow,🇨🇳 国内,永久免费层+限时活动,2,需实名认证,0,https://api.siliconflow.cn/v1,https://cloud.siliconflow.cn/account/ak,XingChenAGI/Xing4.1-Preview；Qwen/Qwen2.5-7B-Instruct；Qwen/Qwen3-8B,免费至2026-12-15,有效
 Cline,🌐 海外,客户端限定免费,2,需注册,0,-,,Nemotron 3.5 Lightning；cline-free/nemotron-3.5-super-vl,,未探测
-Hyperbolic,🌐 海外,一次性额度,2,需注册,,https://api.hyperbolic.xyz/v1,https://hyperbolic.xyz/,Hyperbolic,$1体验金,有效
 NLP Cloud,🌐 海外,一次性额度,2,"需注册(后付费,须设上限)",,https://api.nlpcloud.io/v1,https://nlpcloud.io/,NLP Cloud,$15体验金,有效
+Hyperbolic,🌐 海外,一次性额度,2,需注册,,https://api.hyperbolic.xyz/v1,https://hyperbolic.xyz/,Hyperbolic,$1体验金,有效
 商汤 SenseNova Token Plan,🇨🇳 国内,每日免费池,2,注册建Key(最多20个),,-,https://www.sensetime.com/cn/faq,SenseNova 6.8 Flash Lite；U1 Fast,每模型每5小时1500次,有效
 快手 KAT-Coder-Air,🇨🇳 国内,一次性额度,2,实名开通万擎(资源包手动领取),,-,https://www.streamlake.com/product/kat-coder,KAT-Coder-Air V1；KAT-Coder-Exp-72B,"新户阶梯450万Token(激活150万+首调300万,180天有效);Air永久免费待控制台确认",有效
 白山智算免费模型,🇨🇳 国内,永久免费层,2,注册实名,,-,http://ai.baishan.com/website/model-api,bge-m3；bge-reranker-v2-m3等,多款模型0元;注册实名150元券(300元首调用券2026-03-16起暂停),有效
