@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "source": "三轮官方页核实（V1 2026-12-05 / V2 2026-12-05 / V3 2026-12-07）+ verify.py 每日自动核实",
   "note": "网关目录仅作线索；本文件条目均回厂商官方页核实。remove=官方已证伪的免费说法；correct=修正上游字段；add=上游缺失的已核实提供商。周核实2026-12-07：LongCat/Perch/Glhf/Upstage移除，百川转已验证补入，讯飞10亿直证，智谱/KAT/TokenHub/AI21字段修正。",
   "expiry_rule": "add 条目带 expires 的，到期次日构建自动移除并记入变更日志；correct 的 top_expires 到期后自动剔除该代表模型并切换 tier_after_top_expiry。每日构建自动执行，无需人工。"
