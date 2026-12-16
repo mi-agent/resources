@@ -1,6 +1,6 @@
 # 免费 LLM API 一览（自动更新）
 
-生成：2026-12-15　上游数据：2026-12-14　有效提供商 56 个，免费模型 362 个
+生成：2026-12-16　上游数据：2026-12-15　有效提供商 55 个，免费模型 361 个
 
 | 提供商 | 地区 | 类型 | 免费模型 | 信用卡/验证 | 获取 Key |
 |---|---|---|---|---|---|
@@ -31,10 +31,10 @@
 | Kiro AI | 🌐 海外 | 月免费池 | 3 | 需注册 | [获取](https://kiro.dev/) |
 | SEA-LION(AI Singapore) | 🌐 海外 | 每日免费池 | 3 | Google登录领1个Trial Key | [获取](https://docs.sea-lion.ai) |
 | 阿里云百炼 | 🇨🇳 国内 | 一次性额度 | 3 | 实名首次开通,仅华北2(北京) | [获取](https://help.aliyun.com/zh/model-studio/new-free-quota) |
-| SiliconFlow | 🇨🇳 国内 | 永久免费层+限时活动 | 2 | 需实名认证 | [获取](https://cloud.siliconflow.cn/account/ak) |
+| SiliconFlow | 🇨🇳 国内 | 永久免费层 | 2 | 需实名认证 | [获取](https://cloud.siliconflow.cn/account/ak) |
 | Cline | 🌐 海外 | 客户端限定免费 | 2 | 需注册 | - |
-| NLP Cloud | 🌐 海外 | 一次性额度 | 2 | 需注册(后付费,须设上限) | [获取](https://nlpcloud.io/) |
 | Hyperbolic | 🌐 海外 | 一次性额度 | 2 | 需注册 | [获取](https://hyperbolic.xyz/) |
+| NLP Cloud | 🌐 海外 | 一次性额度 | 2 | 需注册(后付费,须设上限) | [获取](https://nlpcloud.io/) |
 | 商汤 SenseNova Token Plan | 🇨🇳 国内 | 每日免费池 | 2 | 注册建Key(最多20个) | [获取](https://www.sensetime.com/cn/faq) |
 | 快手 KAT-Coder-Air | 🇨🇳 国内 | 一次性额度 | 2 | 实名开通万擎(资源包手动领取) | [获取](https://www.streamlake.com/product/kat-coder) |
 | 白山智算免费模型 | 🇨🇳 国内 | 永久免费层 | 2 | 注册实名 | [获取](http://ai.baishan.com/website/model-api) |
@@ -46,7 +46,6 @@
 | 七牛云 Conatus Free | 🇨🇳 国内 | 每日免费池 | 1 | 注册+实名认证 | [获取](https://www.qiniu.com/ai/free-models/conatus-2026) |
 | AMD Radeon Cloud Token Factory | 🌐 海外 | 每日免费池 | 1 | 注册验证建rc- Key | [获取](https://amd-aim.github.io/radeon-cloud-docs/guides/token-factory/) |
 | 模力方舟 Moark | 🇨🇳 国内 | 每日免费池 | 1 | Gitee登录建免费令牌 | [获取](https://moark.ai/docs/getting-started) |
-| 天翼AI星辰 Xing4.1-Preview 10亿券 | 🇨🇳 国内 | 限时活动 | 1 | 实名领券兑换 | [获取](https://www.teleai.com.cn/) |
 | Vercel AI Gateway | 🌐 海外 | 周/月免费池 | 1 | Team账号+支付方式 | [获取](https://vercel.com/docs/ai-gateway/pricing) |
 | IBM watsonx.ai Lite | 🌐 海外 | 周/月免费池 | 1 | IBM Cloud账号(通常需支付信息);大陆个人资格未确认 | [获取](https://cloud.ibm.com/catalog/services/watsonxai-runtime) |
 | 讯飞 Spark-X2.6 | 🇨🇳 国内 | 一次性额度 | 1 | 登录开通领取 | [获取](https://maas.xfyun.cn/modelSquare) |
@@ -63,12 +62,10 @@
 
 ## 核实层与到期提醒
 
-官方核实层版本：2026-12-15（三轮官方页核实（V1 2026-12-05 / V2 2026-12-05 / V3 2026-12-07）+ verify.py 每日自动核实）。每日构建自动应用：移除已证伪 15 家、修正 12 家、补入已核实 37 家；到期条目自动下架并记入变更日志。完整报告见 verified/ 文件夹。
+官方核实层版本：2026-12-16（三轮官方页核实（V1 2026-12-05 / V2 2026-12-05 / V3 2026-12-07）+ verify.py 每日自动核实）。每日构建自动应用：移除已证伪 15 家、修正 12 家、补入已核实 37 家；到期条目自动下架并记入变更日志。完整报告见 verified/ 文件夹。
 
 | 到期日 | 条目 | 处理 |
 |---|---|---|
-| 2026-12-15 | SiliconFlow · XingChenAGI/Xing4.1-Preview | 免费期结束自动剔除 |
-| 2026-12-15 | 天翼AI星辰 Xing4.1-Preview 10亿券 | 活动到期自动移除 |
 | 2026-12-31 | 七牛云 Conatus Free | 活动到期自动移除 |
 | 2026-12-31 | 华为 CodeArts 码道 每日签到 | 活动到期自动下架 |
 | 2026-12-31 | 国家超算 SCNet MaaS特惠第三期 | 活动到期自动移除 |
@@ -78,18 +75,18 @@
 
 ## 最近变更
 
-- 2026-12-15 **免费模型消失** 2 个：Google Gemini|lyria-realtime-exp、NVIDIA NIM|mistral-large-4-1t-a52b
-- 2026-12-15 **新增免费模型** 3 个：Google Gemini|lyria-4、NVIDIA NIM|qwen4-35b-a3b、OpenRouter|toolcall-fast
-- 2026-12-15 **核实层移除** Mistral AI：官方免费 API 已取消（2026-12-07 官方页复核）
-- 2026-12-15 **核实层移除** Together AI：无免费层/注册金（官方页复核）
-- 2026-12-15 **核实层移除** Chutes.ai：无免费层，调用返回 402（实测）
-- 2026-12-15 **核实层移除** GitHub Models：已于 2026-07-30 退役
-- 2026-12-15 **核实层移除** Ollama Cloud：免费额度已取消
-- 2026-12-15 **核实层移除** Fireworks：无免费层（官方页复核）
-- 2026-12-15 **核实层移除** DeepSeek：官方 API 无公开免费额度
-- 2026-12-15 **核实层移除** Anthropic：无免费 API 层
-- 2026-12-15 **核实层移除** OpenAI：无免费 API 层（数据共享活动已结束）
-- 2026-12-15 **核实层移除** Grok (xAI)：无现行免费 API 层
-- 2026-12-15 **核实层移除** Modal：$30 为计算额度，非 LLM API 免费池
-- 2026-12-15 **核实层移除** Perch AI：无公开API(官方定价页明示Direct API access未包含，内部端点非公开API)；Crouton Alpha预览已于2026-11-09结束（2026-12-07官方页核实）
-- 2026-12-15 **核实层移除** Glhf.chat：站点不可达(HTTP 526，本地探测连续失败57次)，免费说法无官方现行页支撑（2026-12-07复核）
+- 2026-12-16 **新增免费模型** 1 个：OpenRouter|lyria-4
+- 2026-12-16 **核实层移除** Mistral AI：官方免费 API 已取消（2026-12-07 官方页复核）
+- 2026-12-16 **核实层移除** Together AI：无免费层/注册金（官方页复核）
+- 2026-12-16 **核实层移除** Chutes.ai：无免费层，调用返回 402（实测）
+- 2026-12-16 **核实层移除** GitHub Models：已于 2026-07-30 退役
+- 2026-12-16 **核实层移除** Ollama Cloud：免费额度已取消
+- 2026-12-16 **核实层移除** Fireworks：无免费层（官方页复核）
+- 2026-12-16 **核实层移除** DeepSeek：官方 API 无公开免费额度
+- 2026-12-16 **核实层移除** Anthropic：无免费 API 层
+- 2026-12-16 **核实层移除** OpenAI：无免费 API 层（数据共享活动已结束）
+- 2026-12-16 **核实层移除** Grok (xAI)：无现行免费 API 层
+- 2026-12-16 **核实层移除** Modal：$30 为计算额度，非 LLM API 免费池
+- 2026-12-16 **核实层移除** Perch AI：无公开API(官方定价页明示Direct API access未包含，内部端点非公开API)；Crouton Alpha预览已于2026-11-09结束（2026-12-07官方页核实）
+- 2026-12-16 **核实层移除** Glhf.chat：站点不可达(HTTP 526，本地探测连续失败57次)，免费说法无官方现行页支撑（2026-12-07复核）
+- 2026-12-16 **核实层移除** Upstage：无通用注册金/免费层(官方现行页仅后付费与预付credits，免费仅机构审核计划)；credits用尽自动扣已登记支付方式（2026-12-07官方页核实）

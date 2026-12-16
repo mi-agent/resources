@@ -26,10 +26,10 @@ Pollinations,🌐 海外,每日免费池,3,无需信用卡,,https://text.pollina
 Kiro AI,🌐 海外,月免费池,3,需注册,,https://kiro.dev,https://kiro.dev/,Kiro Free,50 credits/月,有效
 SEA-LION(AI Singapore),🌐 海外,每日免费池,3,Google登录领1个Trial Key,,-,https://docs.sea-lion.ai,Qwen-SEA-LION-v4.5-27B；Llama-SEA-LION-v3.5-70B；SEA-Guard,"10次/分钟/用户,无公布日额度",有效
 阿里云百炼,🇨🇳 国内,一次性额度,3,"实名首次开通,仅华北2(北京)",,-,https://help.aliyun.com/zh/model-studio/new-free-quota,Qwen；DeepSeek；Kimi等(逐模型查定价表),每模型通常100万Token(70+模型合计7000万+);qwen4-max/,有效
-SiliconFlow,🇨🇳 国内,永久免费层+限时活动,2,需实名认证,0,https://api.siliconflow.cn/v1,https://cloud.siliconflow.cn/account/ak,XingChenAGI/Xing4.1-Preview；Qwen/Qwen2.5-7B-Instruct；Qwen/Qwen3-8B,免费至2026-12-15,有效
+SiliconFlow,🇨🇳 国内,永久免费层,2,需实名认证,0,https://api.siliconflow.cn/v1,https://cloud.siliconflow.cn/account/ak,Qwen/Qwen2.5-7B-Instruct；Qwen/Qwen3-8B,¥0,有效
 Cline,🌐 海外,客户端限定免费,2,需注册,0,-,,Nemotron 3.5 Lightning；cline-free/nemotron-3.5-super-vl,,未探测
-NLP Cloud,🌐 海外,一次性额度,2,"需注册(后付费,须设上限)",,https://api.nlpcloud.io/v1,https://nlpcloud.io/,NLP Cloud,$15体验金,有效
 Hyperbolic,🌐 海外,一次性额度,2,需注册,,https://api.hyperbolic.xyz/v1,https://hyperbolic.xyz/,Hyperbolic,$1体验金,有效
+NLP Cloud,🌐 海外,一次性额度,2,"需注册(后付费,须设上限)",,https://api.nlpcloud.io/v1,https://nlpcloud.io/,NLP Cloud,$15体验金,有效
 商汤 SenseNova Token Plan,🇨🇳 国内,每日免费池,2,注册建Key(最多20个),,-,https://www.sensetime.com/cn/faq,SenseNova 6.8 Flash Lite；U1 Fast,每模型每5小时1500次,有效
 快手 KAT-Coder-Air,🇨🇳 国内,一次性额度,2,实名开通万擎(资源包手动领取),,-,https://www.streamlake.com/product/kat-coder,KAT-Coder-Air V1；KAT-Coder-Exp-72B,"新户阶梯450万Token(激活150万+首调300万,180天有效);Air永久免费待控制台确认",有效
 白山智算免费模型,🇨🇳 国内,永久免费层,2,注册实名,,-,http://ai.baishan.com/website/model-api,bge-m3；bge-reranker-v2-m3等,多款模型0元;注册实名150元券(300元首调用券2026-03-16起暂停),有效
@@ -41,7 +41,6 @@ AxForge,🌐 海外,周/月免费池,2,需绑卡验证(不扣费),,-,https://axf
 七牛云 Conatus Free,🇨🇳 国内,每日免费池,1,注册+实名认证,,https://api.qnaigc.com/v1,https://www.qiniu.com/ai/free-models/conatus-2026,qiniu/conatus-free,"每日1亿Token(单笔充值>100元升10亿/日,不建议为此充值)",有效
 AMD Radeon Cloud Token Factory,🌐 海外,每日免费池,1,注册验证建rc- Key,,-,https://amd-aim.github.io/radeon-cloud-docs/guides/token-factory/,平台选定模型(如DeepSeek-V4-Flash),"每日pts上限(典型30RPM/Key,具体上限看控制台)",有效
 模力方舟 Moark,🇨🇳 国内,每日免费池,1,Gitee登录建免费令牌,,-,https://moark.ai/docs/getting-started,模型广场精选模型,每账号100次/天(全模型合计),有效
-天翼AI星辰 Xing4.1-Preview 10亿券,🇨🇳 国内,限时活动,1,实名领券兑换,,-,https://www.teleai.com.cn/,Xing4.1-Preview,"10亿Token资源包券(每账号限领一次,仅主账号)",有效
 Vercel AI Gateway,🌐 海外,周/月免费池,1,Team账号+支付方式,,-,https://vercel.com/docs/ai-gateway/pricing,free-tier模型子集,"$5/月免费额度(零加价,按厂商标价)",有效
 IBM watsonx.ai Lite,🌐 海外,周/月免费池,1,IBM Cloud账号(通常需支付信息);大陆个人资格未确认,,-,https://cloud.ibm.com/catalog/services/watsonxai-runtime,watsonx模型目录,30万Token/月+20容量单元小时/月;2请求/秒,有效
 讯飞 Spark-X2.6,🇨🇳 国内,一次性额度,1,登录开通领取,,-,https://maas.xfyun.cn/modelSquare,Spark-X2.6,"零门槛领取10亿tokens(官方已证实;收口日未公布,尽早领取)",有效
