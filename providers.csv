@@ -1,8 +1,8 @@
 ﻿provider,region,tier,free_models,card,max_context,base_url,key_url,top_models,rate_limit,status
-NVIDIA NIM,🌐 海外,永久免费层,84,需手机验证,1M,https://integrate.api.nvidia.com/v1,https://build.nvidia.com/settings/api-keys,moonshotai/kimi-k3.1-pro；poolside/laguna-xs-2.1；z-ai/glm-5.3-flash,Up to 40 RPM,有效
+NVIDIA NIM,🌐 海外,永久免费层,85,需手机验证,1M,https://integrate.api.nvidia.com/v1,https://build.nvidia.com/settings/api-keys,moonshotai/kimi-k3.1-pro；poolside/laguna-xs-2.1；z-ai/glm-5.3-flash,Up to 40 RPM,有效
 ModelScope,🇨🇳 国内,永久免费层,33,需注册,1M,https://api-inference.modelscope.cn/v1,https://modelscope.cn/my/myaccesstoken,deepseek-ai/DeepSeek-V4.1-Flash；nex-agi/Nex-N2.5-mini；nex-agi/Nex-N2.5-Pro,-,有效
-Cloudflare Workers AI,🌐 海外,永久免费层,24,无需信用卡,256K,https://api.cloudflare.com/client/v4/accounts/{account_id}/ai/run,https://dash.cloudflare.com/profile/api-tokens,@cf/thinkingmachines/inkling-2-small；@cf/zai-org/glm-5.3；@cf/deepseek-ai/deepseek-v4.1-flash-1017,-,有效
-OpenRouter,🌐 海外,可更新额度,24,Free tier；累计购买$10后1000次/日,1M,https://openrouter.ai/api/v1,https://openrouter.ai/workspaces/default/keys,Meta: Muse Ember 1.1 (free)；Crouton Alpha；NVIDIA: Nemotron 3 Ultra (free),,有效
+Cloudflare Workers AI,🌐 海外,永久免费层,25,无需信用卡,256K,https://api.cloudflare.com/client/v4/accounts/{account_id}/ai/run,https://dash.cloudflare.com/profile/api-tokens,@cf/deepseek-ai/deepseek-v4.1-flash-1214；@cf/deepseek-ai/deepseek-v4.1-flash-1017；@cf/thinkingmachines/inkling-2-small,-,有效
+OpenRouter,🌐 海外,可更新额度,25,Free tier；累计购买$10后1000次/日,1M,https://openrouter.ai/api/v1,https://openrouter.ai/workspaces/default/keys,Crouton Alpha；NVIDIA: Nemotron 3 Ultra (free)；NVIDIA: Nemotron 3.5 Super VL (free),,有效
 OpenCode Zen,🌐 海外,永久免费层,20,需注册,4M,https://opencode.ai/zen/v1,https://opencode.ai/auth,Flint 1.1 Free；Muse Ember 1.1 Free；MiMo-V2.6-Flash Free,,有效
 Kilo Code,🌐 海外,每日免费池,18,无需信用卡(匿名200次/小时),1M,https://api.kilo.ai/api/gateway,https://app.kilo.ai/profile,Kilo Auto Free,匿名200次/小时·可能路由训练型厂商,有效
 Google Gemini,🌐 海外,永久免费层,14,无需信用卡,1M,https://generativelanguage.googleapis.com/v1beta,https://aistudio.google.com/app/apikey,Gemini 4 Hydrogen；Gemini 3.8 Flash；Gemini 3.7 Flash,Varies by model and acc..,有效
