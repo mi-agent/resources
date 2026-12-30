@@ -1,6 +1,6 @@
 # 免费 LLM API 一览（自动更新）
 
-生成：2026-12-29　上游数据：2026-12-28　有效提供商 43 个，免费模型 104 个
+生成：2026-12-30　上游数据：2026-12-29　有效提供商 43 个，免费模型 104 个
 
 | 提供商 | 地区 | 类型 | 免费模型 | 信用卡/验证 | 获取 Key |
 |---|---|---|---|---|---|
@@ -18,11 +18,11 @@
 | Kiro AI | 🌐 海外 | 月免费池 | 3 | 需注册 | [获取](https://kiro.dev/) |
 | SEA-LION(AI Singapore) | 🌐 海外 | 每日免费池 | 3 | Google登录领1个Trial Key | [获取](https://docs.sea-lion.ai) |
 | 阿里云百炼 | 🇨🇳 国内 | 一次性额度 | 3 | 实名首次开通,仅华北2(北京) | [获取](https://help.aliyun.com/zh/model-studio/new-free-quota) |
-| Cohere | 🌐 海外 | 免费层-S | 2 | 多源确认 | [获取](https://dashboard.cohere.com/api-keys) |
 | Hyperbolic | 🌐 海外 | 一次性额度 | 2 | 需注册 | [获取](https://hyperbolic.xyz/) |
-| NLP Cloud | 🌐 海外 | 一次性额度 | 2 | 需注册(后付费,须设上限) | [获取](https://nlpcloud.io/) |
-| Z AI (Zhipu AI) | 🇨🇳 国内 | 免费层-S | 2 | 多源确认 | [获取](https://open.bigmodel.cn/usercenter/apikeys) |
 | Cloudflare Workers AI | 🌐 海外 | 免费层-S | 2 | 多源确认 | [获取](https://dash.cloudflare.com/profile/api-tokens) |
+| NLP Cloud | 🌐 海外 | 一次性额度 | 2 | 需注册(后付费,须设上限) | [获取](https://nlpcloud.io/) |
+| Cohere | 🌐 海外 | 免费层-S | 2 | 多源确认 | [获取](https://dashboard.cohere.com/api-keys) |
+| Z AI (Zhipu AI) | 🇨🇳 国内 | 免费层-S | 2 | 多源确认 | [获取](https://open.bigmodel.cn/usercenter/apikeys) |
 | 商汤 SenseNova Token Plan | 🇨🇳 国内 | 每日免费池 | 2 | 注册建Key(最多20个) | [获取](https://www.sensetime.com/cn/faq) |
 | 快手 KAT-Coder-Air | 🇨🇳 国内 | 一次性额度 | 2 | 实名开通万擎(资源包手动领取) | [获取](https://www.streamlake.com/product/kat-coder) |
 | 白山智算免费模型 | 🇨🇳 国内 | 永久免费层 | 2 | 注册实名 | [获取](http://ai.baishan.com/website/model-api) |
@@ -50,7 +50,7 @@
 
 ## 核实层与到期提醒
 
-官方核实层版本：2026-12-29（三轮官方页核实（V1 2026-12-05 / V2 2026-12-05 / V3 2026-12-07）+ verify.py 每日自动核实）。每日构建自动应用：移除已证伪 15 家、修正 12 家、补入已核实 37 家；到期条目自动下架并记入变更日志。完整报告见 verified/ 文件夹。
+官方核实层版本：2026-12-30（三轮官方页核实（V1 2026-12-05 / V2 2026-12-05 / V3 2026-12-07）+ verify.py 每日自动核实）。每日构建自动应用：移除已证伪 15 家、修正 12 家、补入已核实 37 家；到期条目自动下架并记入变更日志。完整报告见 verified/ 文件夹。
 
 | 到期日 | 条目 | 处理 |
 |---|---|---|
@@ -63,18 +63,18 @@
 
 ## 最近变更
 
+- 2026-12-30 **核实层移除** Together AI：无免费层/注册金（官方页复核）
+- 2026-12-30 **核实层移除** GitHub Models：已于 2026-07-30 退役
+- 2026-12-30 **核实层移除** Fireworks：无免费层（官方页复核）
+- 2026-12-30 **核实层移除** DeepSeek：官方 API 无公开免费额度
+- 2026-12-30 **核实层移除** Anthropic：无免费 API 层
+- 2026-12-30 **核实层移除** OpenAI：无免费 API 层（数据共享活动已结束）
+- 2026-12-30 **核实层移除** Modal：$30 为计算额度，非 LLM API 免费池
+- 2026-12-30 **核实层移除** Upstage：无通用注册金/免费层(官方现行页仅后付费与预付credits，免费仅机构审核计划)；credits用尽自动扣已登记支付方式（2026-12-07官方页核实）
+- 2026-12-30 **核实层到期** 天翼AI星辰 Xing4.1-Preview 10亿券：免费活动已于 2026-12-15 结束，自动移除
+- 2026-12-30 **限时活动结束** 硅基流动 Xing4.1-Preview 限时免费｜XingChenAGI/Xing4.1-Preview(285B M：活动截止 2026-12-15，自动下架
+- 2026-12-30 **限时活动结束** 天翼AI星辰 Xing4.1-Preview 10亿券｜Xing4.1-Preview：活动截止 2026-12-15，自动下架
+- 2026-12-30 **限时活动结束** Kimi for Science 科研支持计划｜Kimi API(入选者)：活动截止 2026-12-08，自动下架
+- 2026-12-30 **限时活动结束** 智谱杭州全城 Coding 计划(ZCode)｜GLM(ZCode客户端内)：活动截止 2026-12-09，自动下架
 - 2026-12-29 **核实层移除** Together AI：无免费层/注册金（官方页复核）
 - 2026-12-29 **核实层移除** GitHub Models：已于 2026-07-30 退役
-- 2026-12-29 **核实层移除** Fireworks：无免费层（官方页复核）
-- 2026-12-29 **核实层移除** DeepSeek：官方 API 无公开免费额度
-- 2026-12-29 **核实层移除** Anthropic：无免费 API 层
-- 2026-12-29 **核实层移除** OpenAI：无免费 API 层（数据共享活动已结束）
-- 2026-12-29 **核实层移除** Modal：$30 为计算额度，非 LLM API 免费池
-- 2026-12-29 **核实层移除** Upstage：无通用注册金/免费层(官方现行页仅后付费与预付credits，免费仅机构审核计划)；credits用尽自动扣已登记支付方式（2026-12-07官方页核实）
-- 2026-12-29 **核实层到期** 天翼AI星辰 Xing4.1-Preview 10亿券：免费活动已于 2026-12-15 结束，自动移除
-- 2026-12-29 **限时活动结束** 硅基流动 Xing4.1-Preview 限时免费｜XingChenAGI/Xing4.1-Preview(285B M：活动截止 2026-12-15，自动下架
-- 2026-12-29 **限时活动结束** 天翼AI星辰 Xing4.1-Preview 10亿券｜Xing4.1-Preview：活动截止 2026-12-15，自动下架
-- 2026-12-29 **限时活动结束** Kimi for Science 科研支持计划｜Kimi API(入选者)：活动截止 2026-12-08，自动下架
-- 2026-12-29 **限时活动结束** 智谱杭州全城 Coding 计划(ZCode)｜GLM(ZCode客户端内)：活动截止 2026-12-09，自动下架
-- 2026-12-28 **核实层移除** Together AI：无免费层/注册金（官方页复核）
-- 2026-12-28 **核实层移除** GitHub Models：已于 2026-07-30 退役
