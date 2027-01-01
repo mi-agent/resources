@@ -1,6 +1,5 @@
 ﻿provider,region,tier,free_models,card,max_context,base_url,key_url,top_models,rate_limit,status
 OpenRouter,🌐 海外,免费层-S,9,Free tier；累计购买$10后1000次/日,,https://openrouter.ai/api/v1,https://openrouter.ai/workspaces/default/keys,OpenRouter,-,有效
-腾讯 TokenHub,🇨🇳 国内,一次性额度,6,实名开通后领取(国内站无冻结门槛),,-,https://cloud.tencent.com/document/product/1823/130053,Hy3；DeepSeek；GLM,"每模型100万Token(有效期1年,主账号共享;未开后付费则用尽即停)",有效
 Groq,🌐 海外,免费层-S,5,多源确认,,https://api.groq.com/openai/v1,https://console.groq.com/keys,Groq,-,有效
 百度千帆,🇨🇳 国内,一次性额度,5,首次开通自动发放,,-,https://cloud.baidu.com/doc/qianfan/s/Imi2rpirg,ERNIE；DeepSeek；Qwen3,17服务各100万Token,有效
 华为云 MaaS 免费服务,🇨🇳 国内,一次性额度,5,在线推理-预置服务-免费服务页逐个领取额度,,-,https://support.huaweicloud.com/flexus-solution-aislt/flexus_solution_004.html,openPangu-2.0-Pro/Flash；GLM；DeepSeek,每预置模型200万Token,有效
@@ -13,10 +12,10 @@ Kiro AI,🌐 海外,月免费池,3,需注册,,https://kiro.dev,https://kiro.dev/
 Pollinations,🌐 海外,每日免费池,3,无需信用卡,,https://text.pollinations.ai/,https://pollinations.ai/,Pollinations,100条/日·缓存公开,有效
 SEA-LION(AI Singapore),🌐 海外,每日免费池,3,Google登录领1个Trial Key,,-,https://docs.sea-lion.ai,Qwen-SEA-LION-v4.5-27B；Llama-SEA-LION-v3.5-70B；SEA-Guard,"10次/分钟/用户,无公布日额度",有效
 阿里云百炼,🇨🇳 国内,一次性额度,3,"实名首次开通,仅华北2(北京)",,-,https://help.aliyun.com/zh/model-studio/new-free-quota,Qwen；DeepSeek；Kimi等(逐模型查定价表),每模型通常100万Token(70+模型合计7000万+);qwen4-max/,有效
-Hyperbolic,🌐 海外,一次性额度,2,需注册,,https://api.hyperbolic.xyz/v1,https://hyperbolic.xyz/,Hyperbolic,$1体验金,有效
-Cloudflare Workers AI,🌐 海外,免费层-S,2,多源确认,,https://api.cloudflare.com/client/v4/accounts/REDACTED/ai/run,https://dash.cloudflare.com/profile/api-tokens,Cloudflare Workers AI,-,有效
 NLP Cloud,🌐 海外,一次性额度,2,"需注册(后付费,须设上限)",,https://api.nlpcloud.io/v1,https://nlpcloud.io/,NLP Cloud,$15体验金,有效
 Z AI (Zhipu AI),🇨🇳 国内,免费层-S,2,多源确认,,https://open.bigmodel.cn/api/paas/v4,https://open.bigmodel.cn/usercenter/apikeys,GLM-4.7-Flash；GLM-4.6V-Flash；GLM-4.1V-Thinking-Flash,免费,有效
+Cloudflare Workers AI,🌐 海外,免费层-S,2,多源确认,,https://api.cloudflare.com/client/v4/accounts/REDACTED/ai/run,https://dash.cloudflare.com/profile/api-tokens,Cloudflare Workers AI,-,有效
+Hyperbolic,🌐 海外,一次性额度,2,需注册,,https://api.hyperbolic.xyz/v1,https://hyperbolic.xyz/,Hyperbolic,$1体验金,有效
 Cohere,🌐 海外,免费层-S,2,多源确认,,https://api.cohere.ai/v1,https://dashboard.cohere.com/api-keys,Cohere,-,有效
 商汤 SenseNova Token Plan,🇨🇳 国内,每日免费池,2,注册建Key(最多20个),,-,https://www.sensetime.com/cn/faq,SenseNova 6.8 Flash Lite；U1 Fast,每模型每5小时1500次,有效
 快手 KAT-Coder-Air,🇨🇳 国内,一次性额度,2,实名开通万擎(资源包手动领取),,-,https://www.streamlake.com/product/kat-coder,KAT-Coder-Air V1；KAT-Coder-Exp-72B,"新户阶梯450万Token(激活150万+首调300万,180天有效);Air永久免费待控制台确认",有效
@@ -26,16 +25,13 @@ Token Harbor,🌐 海外,周/月免费池,2,注册建Key免绑卡,,-,https://tok
 腾讯 EdgeOne Makers,🇨🇳 国内,周/月免费池,2,腾讯云账号建项目,,-,https://cloud.tencent.com/product/makers,Hy3；DeepSeek等内置模型,内置模型50万Token/月(12-12配额切换不含模型额度;免费版用尽当周期暂停),有效
 AxForge,🌐 海外,周/月免费池,2,需绑卡验证(不扣费),,-,https://axforge.ai/pricing/,qwen3.8-27b；glm-5.3-flash等,每30天300万免费Token,有效
 百川智能,🇨🇳 国内,一次性额度,2,注册(赠金注册后3个月有效),,-,https://platform.baichuan-ai.com/prices,Baichuan4-Turbo；Baichuan4-Air,新注册赠80元(官方等价Baichuan2-Turbo 1000万Tokens;按4-Turbo价约533万),有效
-七牛云 Conatus Free,🇨🇳 国内,每日免费池,1,注册+实名认证,,https://api.qnaigc.com/v1,https://www.qiniu.com/ai/free-models/conatus-2026,qiniu/conatus-free,"每日1亿Token(单笔充值>100元升10亿/日,不建议为此充值)",有效
 AMD Radeon Cloud Token Factory,🌐 海外,每日免费池,1,注册验证建rc- Key,,-,https://amd-aim.github.io/radeon-cloud-docs/guides/token-factory/,平台选定模型(如DeepSeek-V4-Flash),"每日pts上限(典型30RPM/Key,具体上限看控制台)",有效
 模力方舟 Moark,🇨🇳 国内,每日免费池,1,Gitee登录建免费令牌,,-,https://moark.ai/docs/getting-started,模型广场精选模型,每账号100次/天(全模型合计),有效
 Vercel AI Gateway,🌐 海外,周/月免费池,1,Team账号+支付方式,,-,https://vercel.com/docs/ai-gateway/pricing,free-tier模型子集,"$5/月免费额度(零加价,按厂商标价)",有效
 IBM watsonx.ai Lite,🌐 海外,周/月免费池,1,IBM Cloud账号(通常需支付信息);大陆个人资格未确认,,-,https://cloud.ibm.com/catalog/services/watsonxai-runtime,watsonx模型目录,30万Token/月+20容量单元小时/月;2请求/秒,有效
-讯飞 Spark-X2.6,🇨🇳 国内,一次性额度,1,登录开通领取,,-,https://maas.xfyun.cn/modelSquare,Spark-X2.6,"零门槛领取10亿tokens(官方已证实;收口日未公布,尽早领取)",有效
 华为云 AgentArts,🇨🇳 国内,一次性额度,1,激活AgentArts,,-,https://support.huaweicloud.com/usermanual-agentarts0/agentarts_05_0186.html,预置模型,激活赠200万Token(基础版限时免费),有效
 网易有道智云体验金,🇨🇳 国内,一次性额度,1,注册+实名+加客服微信,,-,https://ai.youdao.com/new/newuser-promotion.s,大模型API/有道TokenPlan(适用范围待确认),新用户100元体验金(注册10+实名40+加客服微信50),有效
 天翼云息壤,🇨🇳 国内,一次性额度,1,新老用户均可领,,-,https://www.ctyun.cn/developer/article/858027579121733,息壤模型,50万Token,有效
-国家超算 SCNet MaaS特惠第三期,🇨🇳 国内,一次性额度,1,新客领取,,-,https://www.scnet.cn/home/subject/maas/index.html,GLM-5.3-Flash,"新客1000万Token量包,可开API Key",有效
 Scaleway Generative APIs,🌐 海外,一次性额度,1,需绑卡+KYC;巴黎托管,,-,https://www.scaleway.com/en/docs/generative-apis/faq/,目录模型,首100万Token免费+60分钟音频转写,有效
 Nebius Builder Program,🌐 海外,一次性额度,1,"免费加入,邮箱验证,表单问GitHub资料",,-,https://dev.nebius.com/builders,Token Factory模型,$25 Token Factory信用+$25 AI Cloud GPU信用(另,有效
 AI21 Labs(Jamba),🌐 海外,一次性额度,1,注册自动发放,,-,https://docs.ai21.com/docs/usage-cost,Jamba系列,"$10试用金,3个月有效,无需绑卡(过期后需绑账单信息)",有效
